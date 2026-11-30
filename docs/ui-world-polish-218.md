@@ -1,0 +1,2 @@
+# Update 218
+Battle-only subtle alpha contour, single inventory target header, reduced outside menu borders excluding world view, constant outdoor horizontal rider hip position, owned desert mounts selectable at Luca, visible reed-only riverbank encounters. Cave battle image is a new reference-derived derivative; original generated PNG preserved in authoring/cave-218.png. Existing source art and movement frames are unchanged.

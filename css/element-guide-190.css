@@ -1,0 +1,16 @@
+#help .vkElementGuide190{margin-top:16px;border-color:#bda46e;background:linear-gradient(155deg,#17364a,#102333)}
+#help .vkElementGuide190 h2{color:#f3d896;margin:0 0 8px}
+#help .vkElementGuide190 p{line-height:1.5}
+#help .vkElementLegend190{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+#help .vkElementLegend190>span{padding:6px 10px;border:1px solid #819caa55;border-radius:20px;background:#071b2b}
+#help .vkElementLegend190>span:first-child b{color:#83e3b0}
+#help .vkElementLegend190>span:nth-child(2) b{color:#f0a8b1}
+#help .vkElementGrid190{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+#help .vkElementCard190{min-width:0;overflow:hidden;border:1px solid #92acb755;border-top:3px solid var(--vk-element-accent);border-radius:12px;background:#081d2d;box-shadow:0 3px 10px #0002}
+#help .vkElementCard190 h3{display:flex;align-items:center;gap:7px;margin:0;padding:10px 12px;border-bottom:1px solid #809ba733;font:700 17px/1.3 system-ui;color:#f5e8c8}
+#help .vkElementStrong190,#help .vkElementWeak190{padding:9px 12px;font:14px/1.5 system-ui}
+#help .vkElementStrong190{color:#a2edc3}
+#help .vkElementWeak190{color:#f4b8bd;border-top:1px solid #809ba722}
+#help .vkElementFactor190{display:flex;justify-content:space-between;gap:8px;font-size:12px}
+#help .vkElementTarget190{display:inline-block;color:#edf1ee}
+#help .vkElementNote190{color:#c7d4d9;font-size:13px;margin-bottom:0}

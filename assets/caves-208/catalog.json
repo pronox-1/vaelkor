@@ -1,0 +1,299 @@
+{
+  "version": 208,
+  "records": [
+    {
+      "key": "forest",
+      "source": "Gruenwald.png",
+      "size": [
+        1536,
+        768
+      ],
+      "image": "assets/areas-208/forest.webp"
+    },
+    {
+      "key": "waterside",
+      "source": "Flussufer.png",
+      "size": [
+        1536,
+        768
+      ],
+      "image": "assets/areas-208/waterside.webp"
+    },
+    {
+      "key": "desert",
+      "source": "Wueste.png",
+      "size": [
+        1536,
+        768
+      ],
+      "image": "assets/areas-208/desert.webp"
+    },
+    {
+      "key": "snow",
+      "source": "Schnee.png",
+      "size": [
+        1536,
+        768
+      ],
+      "image": "assets/areas-208/snow.webp"
+    },
+    {
+      "key": "swamp",
+      "source": "Sumpf.png",
+      "size": [
+        1536,
+        768
+      ],
+      "image": "assets/areas-208/swamp.webp"
+    },
+    {
+      "key": "volcano",
+      "source": "Vulkan.png",
+      "size": [
+        1536,
+        768
+      ],
+      "image": "assets/areas-208/volcano.webp"
+    },
+    {
+      "key": "start",
+      "source": "Startstadt.png",
+      "size": [
+        1536,
+        768
+      ],
+      "image": "assets/areas-208/start.webp"
+    },
+    {
+      "key": "jungle",
+      "source": "Dschungel.png",
+      "size": [
+        1536,
+        768
+      ],
+      "image": "assets/areas-208/jungle.webp"
+    },
+    {
+      "key": "wall",
+      "source": "VAELKOR_Hoehle_Bild_3.png",
+      "rect": [
+        1436,
+        83,
+        1535,
+        226
+      ],
+      "size": [
+        85,
+        129
+      ],
+      "image": "assets/caves-208/wall.png"
+    },
+    {
+      "key": "crystals",
+      "source": "VAELKOR_Hoehle_Bild_3.png",
+      "rect": [
+        1100,
+        296,
+        1259,
+        467
+      ],
+      "size": [
+        144,
+        151
+      ],
+      "image": "assets/caves-208/crystals.png"
+    },
+    {
+      "key": "stalagmites",
+      "source": "VAELKOR_Hoehle_Bild_3.png",
+      "rect": [
+        914,
+        290,
+        1090,
+        468
+      ],
+      "size": [
+        162,
+        163
+      ],
+      "image": "assets/caves-208/stalagmites.png"
+    },
+    {
+      "key": "rock",
+      "source": "VAELKOR_Hoehle_Bild_3.png",
+      "rect": [
+        1401,
+        310,
+        1535,
+        452
+      ],
+      "size": [
+        117,
+        122
+      ],
+      "image": "assets/caves-208/rock.png"
+    },
+    {
+      "key": "torch",
+      "source": "VAELKOR_Hoehle_Bild_3.png",
+      "rect": [
+        493,
+        512,
+        587,
+        684
+      ],
+      "size": [
+        73,
+        155
+      ],
+      "image": "assets/caves-208/torch.png"
+    },
+    {
+      "key": "barrel",
+      "source": "VAELKOR_Hoehle_Bild_3.png",
+      "rect": [
+        594,
+        526,
+        697,
+        676
+      ],
+      "size": [
+        89,
+        125
+      ],
+      "image": "assets/caves-208/barrel.png"
+    },
+    {
+      "key": "crate",
+      "source": "VAELKOR_Hoehle_Bild_3.png",
+      "rect": [
+        700,
+        533,
+        819,
+        668
+      ],
+      "size": [
+        101,
+        114
+      ],
+      "image": "assets/caves-208/crate.png"
+    },
+    {
+      "key": "chest",
+      "source": "VAELKOR_Hoehle_Bild_3.png",
+      "rect": [
+        823,
+        530,
+        954,
+        665
+      ],
+      "size": [
+        118,
+        112
+      ],
+      "image": "assets/caves-208/chest.png"
+    },
+    {
+      "key": "cart",
+      "source": "VAELKOR_Hoehle_Bild_3.png",
+      "rect": [
+        964,
+        513,
+        1089,
+        670
+      ],
+      "size": [
+        114,
+        135
+      ],
+      "image": "assets/caves-208/cart.png"
+    },
+    {
+      "key": "mushrooms",
+      "source": "VAELKOR_Hoehle_Bild_3.png",
+      "rect": [
+        1191,
+        746,
+        1326,
+        892
+      ],
+      "size": [
+        116,
+        114
+      ],
+      "image": "assets/caves-208/mushrooms.png"
+    },
+    {
+      "key": "bones",
+      "source": "VAELKOR_Hoehle_Bild_3.png",
+      "rect": [
+        1350,
+        765,
+        1528,
+        894
+      ],
+      "size": [
+        141,
+        106
+      ],
+      "image": "assets/caves-208/bones.png"
+    },
+    {
+      "key": "beam",
+      "source": "VAELKOR_Hoehle_Bild_3.png",
+      "rect": [
+        16,
+        509,
+        177,
+        680
+      ],
+      "size": [
+        152,
+        149
+      ],
+      "image": "assets/caves-208/beam.png"
+    },
+    {
+      "key": "lamp",
+      "source": "VAELKOR_Hoehle_Bild_3.png",
+      "rect": [
+        377,
+        520,
+        456,
+        662
+      ],
+      "size": [
+        66,
+        122
+      ],
+      "image": "assets/caves-208/lamp.png"
+    },
+    {
+      "key": "water",
+      "source": "VAELKOR_Hoehle_Bild_3.png",
+      "rect": [
+        30,
+        810,
+        181,
+        944
+      ],
+      "size": [
+        151,
+        134
+      ],
+      "image": "assets/caves-208/water.png"
+    }
+  ],
+  "entranceSourceRect": [
+    15,
+    145,
+    310,
+    376
+  ],
+  "floorSourceRect": [
+    790,
+    526,
+    838,
+    574
+  ]
+}

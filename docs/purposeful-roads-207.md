@@ -1,0 +1,17 @@
+# VAELKOR 207 – Ruhige, zielgerichtete Wege
+
+Das Wegenetz in Haupt-Wildniskarten und Seitenkarten wird aus tatsächlichen Zielen neu aufgebaut: vorhandene Kartenausgänge, Gebäudetüren, Heilorte, permanente interaktive Orte und vorhandene Brücken. Es werden keine zusätzlichen Ausgänge oder zufälligen Wegenden erfunden. Eine Seitenkarte ohne weiteres Ziel erhält nur einen kurzen Eingangspfad. Beute und Questgegenstände bleiben erreichbar, erzeugen aber keine zusätzlichen Wegschleifen.
+
+Der Planer verbindet zuerst die Hauptzugänge und anschließend kurze Nebenäste. Richtungswechsel kosten deutlich mehr als einzelne gerade Schritte. Dadurch umgehen längere gerade Teilstücke ein Hindernis, statt sich kachelweise daran entlangzuschlängeln. Alte beliebige Wegreste werden nicht wieder angeschlossen. Straßen im Stadtkern behalten ihre bewährten Anschlüsse und Gebäudeanordnung.
+
+Wasser, geschützte Objektfüße und sichtbare Gebäudekörper sind für die Routenplanung gesperrt. Die vorhandene Flussbrücke wird verwendet; es entsteht kein zusätzlicher Flussübergang. Optionale Pflanzen und Dekoration im neuen Wegverlauf werden freigehalten. Gebäude, Truhen, Questgegenstände und Heilorte bleiben bestehen. Gebäudetüren und wichtige Orte erhalten zusätzlich einen kurzen sichtbaren Anschluss bis an ihr Fundament, damit zwischen Weg und Eingang keine Graslücke entsteht.
+
+Die Wildnispfade bekommen eine einheitlich schmalere Oberfläche: gedeckte Erdtöne je Biom, feine Körnung, vereinzelte kleine Steine und weiche Ränder ohne grüne Flecken im Wegkern. Die Darstellung folgt der geplanten Mittellinie, nicht breiten quadratischen Torflächen. Auf Sand liegen die Pfade weiterhin sichtbar über dem Ufer; das neue Schilf bleibt begehbar. Das Steinpflaster wird in durchgehenden, versetzten Reihen mit leichten Licht- und Schattenkanten gezeichnet. Die Reihen starten nicht mehr an jeder 16-Pixel-Kachel neu.
+
+Bestehende Spielstände werden beim nächsten Laden einer Wildniskarte einmalig umgestellt. Flussverlauf, Saatwert, Gebäude, Beute und gespeicherter Spielerstand bleiben erhalten. Eine gespeicherte Zielsignatur verhindert wiederholte Umbauten. Fehlerhafte Weg-Metadaten werden verworfen und aus den vorhandenen Zielen neu erstellt. Scheitert ein neuer Plan, bleibt die bisher spielbare Karte mit der bestehenden Reparatur als Rückfallebene erhalten.
+
+Die Suche verwendet eine Prioritätswarteschlange; Richtung und Position bilden den Suchzustand. Die Darstellung verwendet pro Rasterzelle vorberechnete Linienlisten und den bestehenden Geländecache. Es findet keine Routenberechnung pro Animationsframe statt. Skriptbündel halten die Zahl der Startanfragen trotz des neuen Planermoduls konstant. Akzeptierte Figuren- und Reittieranimationen sowie Kampf- und Standortboni bleiben unverändert; bestehende Bilddateien werden nicht bearbeitet.
+
+Der Vergleichsbericht road-area-207.json verwendet identische Saatwerte und Kartenziele vor/nach dem Patch. Die geringere Wegkachelzahl enthält sowohl entfernte Wegreste als auch schmalere Eingangskorridore; sie ist kein Vergleich von Reisezeiten.
+
+Prüfung: vollständige automatisierte Spieltests, gezielte Planer-/Altspielstandtests und ein Lauf mit 100 Ausgangskarten über alle sieben vorhandenen Biome und verknüpfte Seitenkarten. Die Vorschauen stammen vom tatsächlichen Gelände- und Objektzeichner auf Native Canvas; sie sind keine Smartphone-/Browser-GPU-Aufnahmen.

@@ -1,0 +1,7 @@
+{
+  "reason": "User-requested normal and Legendary prestige, progressive XP thresholds and explicit Legendary gold rewards. Old prestige level loss is removed; the verified old run is checkpointed before reset.",
+  "files": {
+    "script-02.js": "990f341ee21ab77fb09c8a1ceb5a4f47b2490a0bd74f34e3e56ec887fc635999",
+    "script-21.js": "ed38469724753a0040fbffb880463fe02d40a195187d345626398c46ef0b1dfb"
+  }
+}

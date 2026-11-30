@@ -235,3 +235,23 @@ body[data-ui-motion="reduced"] #fusionOverlay .v9HandCard .vkCardEnergy{animatio
  padding:0!important;margin:0!important;transform:none!important;
 }
 #fusionOverlay .fusionShell .fusionCardFace.vkDesignCard.vkModularCard.vkDesignCard--synchro>strong.vkCardName{left:12%;top:25%;width:68%;height:11%;font-size:clamp(8px,3.8cqw,15px)!important}
+
+/* v213: one complete effect area and the same stat symbols in every card family. */
+#fusionOverlay .vkModularCard .vkCardValue{display:none!important}
+#fusionOverlay .vkModularCard .vkCardEffect{left:11%;width:78%;top:73.5%;height:21.5%;padding:0}
+#fusionOverlay .vkModularCard .vkCardEffectText{font-size:clamp(9.5px,4.4cqw,16px)!important;line-height:1.08!important}
+#fusionOverlay .vkCardEffectLine213{display:block;margin:0}
+.vkInlineStat213{display:inline-flex;align-items:center;vertical-align:-.16em;line-height:1;white-space:nowrap}
+.vkInlineStat213>.vkStatusIcon{width:1.1em!important;height:1em!important;flex:0 0 1.1em!important}
+#fusionOverlay .vkEnergySymbol213{display:inline-flex;vertical-align:middle}
+#fusionOverlay .vkEnergySymbol213>.vkStatusIcon{width:.75em!important;height:.9em!important;flex:none!important}
+.vkSrOnly213{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important}
+#fusionOverlay .fusionShell .fusionCardFace.vkDesignCard.vkModularCard>strong.vkCardName{font-size:clamp(10.5px,4.5cqw,18px)!important}
+#fusionOverlay .fusionShell .fusionCardFace.vkDesignCard.vkModularCard.vkDesignCard--synchro>strong.vkCardName{font-size:clamp(10.5px,4.5cqw,18px)!important}
+
+/* v215: spend the removed details toolbar on readable cards, not blank padding. */
+#fusionOverlay .v9Battle .v9HandScroll{align-items:flex-start!important;padding:0 4px 8px!important;min-height:calc(var(--battle-card-w,168px) * 520 / 340 + 18px)!important}
+#fusionOverlay .v9Battle .v9Hand{align-items:flex-start!important;margin:0!important;padding:0!important}
+#fusionOverlay .v9Battle .vkReadCards{display:none!important}
+/* A tiny two-column catalog cannot hold complete multi-effect text at the readable size. */
+@media(max-width:374px){#fusionOverlay .fusionShell:not(.v9Battle) .fusionGrid,#fusionOverlay .fusionShell:not(.v9Battle) .fusionDeckList,#fusionOverlay .fusionShell:not(.v9Battle) .fusionDeckLayout .fusionDeckList{grid-template-columns:minmax(0,1fr)!important}}

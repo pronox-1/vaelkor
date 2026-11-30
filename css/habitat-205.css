@@ -1,0 +1,7 @@
+/* Two fixed-height, compact badges prevent layout jumps when the active creature changes. */
+#fusionOverlay .vkHabitat205{margin:0 0 4px;font:500 .875rem/1.25 system-ui;text-align:center;color:#c8dce2}
+#fusionOverlay .vkHabitatPlace205{min-height:1.25em;color:#d6c393}
+#fusionOverlay .vkHabitatSides205{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;min-height:1.5em;align-items:center}
+#fusionOverlay .vkHabitatBonus205{display:block;font-size:.875rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#fusionOverlay .vkHabitatBonus205.positive{color:#8ee0ac}#fusionOverlay .vkHabitatBonus205.negative{color:#ffb4a3}#fusionOverlay .vkHabitatBonus205.neutral{color:#b4c5cc}
+.vkHabitatTable205{max-width:100%;overflow:auto}.vkHabitatHelp205 table{width:100%;border-collapse:collapse;font-size:.875rem}.vkHabitatHelp205 th,.vkHabitatHelp205 td{padding:8px;text-align:left;border-bottom:1px solid #72959b55;vertical-align:top}.vkHabitatHelp205 thead{color:#edcf91}

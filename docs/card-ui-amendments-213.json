@@ -1,0 +1,8 @@
+{
+  "reason": "User-requested deck fullscreen control and shared stat symbols in UI text; battle rules and movement remain unchanged.",
+  "files": {
+    "script-02.js": "513fd91810d206a261ef715d61042ea253e8d5af4c404937c41167a6f7f62abf",
+    "script-16.js": "cd037cfe514b263f234f4b4dd51be567696800cb411e22aeecaf27e9b328a3a9",
+    "script-17.js": "1776d2c8a2977525fc6bc3a558916077aa2c034b8d684bc53bd78531e4c9d5c5"
+  }
+}

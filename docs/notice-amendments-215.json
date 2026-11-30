@@ -1,0 +1,43 @@
+{
+  "reason": "User-requested old-notice dismissal and timer cancellation before combat and training; combat rules unchanged. Prior baseline213 retained separately.",
+  "files": {
+    "script-02.js": "6733f83114167a60398d92dadb9392bcf2e98b91f6c4aba7425b1c69adbe0590",
+    "script-17.js": "97815d1d8b864b60ca464b2a7764a539fe56f3c6d820564d70a8fa3b348d181c"
+  },
+  "reviewedDiff": {
+    "script-02.js": [
+      "--- script-02.js\n",
+      "+++ script-02.js\n",
+      "@@ -408,7 +408,7 @@\n",
+      " }",
+      " function teleport(){if(!data.teleporters)return;if(battle)return;data.teleporters--;data.zone=1;data.trainerCleared=!!data.clearedZones[1];data.x=12;data.y=26;data.team.forEach(m=>m.hp=maxhp(m));save();gameNotice('\ud83c\udf00 Du bist zur\u00fcck an der Basis!')}",
+      " let gameNoticeTimer=null;",
+      "-function hideGameNotice(){clearTimeout(gameNoticeTimer);gameNoticeTimer=null;$('gameNotice').style.display='none'}",
+      "+function hideGameNotice(){clearTimeout(gameNoticeTimer);gameNoticeTimer=null;$('gameNotice').style.display='none';window.VaelkorMobile142?.positionNotice()}",
+      " function gameNotice(message){",
+      "  const panel=$('gameNotice');",
+      "  const mapFrame=document.querySelector('#world .mapwrap');",
+      "@@ -968,6 +968,7 @@\n",
+      "  const c=DD.BYID[id];return !c?.teamAttack||data.team.some(m=>m.uid===c.ownerUid);",
+      " }",
+      " function beginFusionFight(ctx){",
+      "+ hideGameNotice();",
+      "  syncFusion();fusionContext=ctx;let team=data.team.slice(0,4);if(!team.length)team=data.team.slice(0,4).map(m=>({...m,hp:Math.max(1,m.hp)}));",
+      "  let foes=(ctx.trainer&&ctx.team?.length?ctx.team:[ctx.enemy]).slice(0,4);",
+      "  const teamAttackCards=fusionTeamAttackCards(data.team);"
+    ],
+    "script-17.js": [
+      "--- script-17.js\n",
+      "+++ script-17.js\n",
+      "@@ -53,7 +53,7 @@\n",
+      "  const b={hero:{team:types.map((t,i)=>unit(t,i)),active,energy:isSyn?6:3,energyBonus:isSyn?3:0,ward:0,switchUsed:false,synergyDeck:synergies.slice(),synergyCooldowns:{}},enemy:{team:[enemy],active:0,energy:0,ward:0,hand:[],cardDeck:[],cardDiscard:[],plan:[],synergyDeck:[],synergyCooldowns:{},trainingDamage:isSyn?2:8},deck:starterDeckForPractice(initialHand),hand:initialHand.slice(),discard:[],handLimit:Math.max(5,initialHand.length),round:1,log:['\ud83c\udf93 \u00dcbungskampf \u00b7 Leihteam und \u00dcbungskarten \u00b7 keine Belohnungen und keine Verluste.'],winner:null,discardPhase:false,synergyMaterialMode:'save',guide:{kind,steps,index:0,completed:false,before,auto:!!options.auto,returnTo:options.returnTo||(options.auto?'world':'help'),lastFocus:-1}};",
+      "  if(window.VaelkorStats)b.guide.steps=VaelkorStats.tutorialSteps(kind,b.guide.steps,b);",
+      "  if(window.VaelkorRoundCombat186)b.guide.steps=VaelkorRoundCombat186.trainingSteps(b,isSyn);",
+      "- fusionContext={tutorial:true,training:true,lesson:kind,enemy:enemy.m,trainer:false,legend:false};battle=fusionContext;fusionBattle=b;fusionTeamExpanded=false;fusionSelected=null;fusionOverlay.hidden=false;document.getElementById('battleoverlay').classList.add('hidden');renderFusionBattle();return true;",
+      "+ fusionContext={tutorial:true,training:true,lesson:kind,enemy:enemy.m,trainer:false,legend:false};battle=fusionContext;hideGameNotice();fusionBattle=b;fusionTeamExpanded=false;fusionSelected=null;fusionOverlay.hidden=false;document.getElementById('battleoverlay').classList.add('hidden');renderFusionBattle();return true;",
+      " }",
+      " function starterDeckForPractice(hand){const base=[...hand];const normals=DD.CARDS.filter(c=>syn.isCombat(c)&&!c.element&&c.rarity==='common');let n=0;while(base.length<16){const c=normals[n++%normals.length];if(base.filter(id=>id===c.id).length<3)base.push(c.id)}return fusionEnemyShuffle(base.slice(hand.length));}",
+      " function normalized(action,b=fusionBattle){return action.startsWith('cast:')?'card:'+b.hand[Number(action.slice(5))]:action}"
+    ]
+  }
+}

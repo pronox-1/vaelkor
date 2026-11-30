@@ -1,0 +1,7 @@
+{
+  "reason": "User requested instance-based wild levels with hidden prestige offset, home-only travel/heal control removal, and lower follower interaction priority.",
+  "files": {
+    "script-02.js": "b4ef03be118809d1f091b32830cb871b47eba2d05477129f762a18798737906b",
+    "script-06.js": "24b33b851fdfed7efd61c25aa581a12f3ef16622bfede2074a8db41972d46241"
+  }
+}

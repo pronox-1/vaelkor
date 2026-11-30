@@ -66,8 +66,8 @@ vkApplyCard=function(b,c,sideName){
  else if(c.effect==='reflect'){actor.reflect=Math.max(actor.reflect||0,Math.round(support(c,u,'shield')*.75));addShield(actor,u,Math.round(support(c,u,'shield')*.5));}
  else if(c.effect==='dodge')actor.dodge=Math.min(3,(Number(actor.dodge)||0)+c.power);
  else if(c.effect==='draw'){
-  if(sideName==='hero')fusionDraw(b,Math.min(c.power,10-b.hand.length));
-  else{actor.hand=actor.hand||[];for(let i=0;i<c.power&&actor.hand.length<10;i++){if(!actor.cardDeck?.length)actor.cardDeck=fusionEnemyShuffle((actor.cardDiscard||[]).splice(0));if(!actor.cardDeck.length)break;actor.hand.push(actor.cardDeck.pop())}}
+  actor.nextDraw192=Math.min(10,(actor.nextDraw192||0)+c.power);
+  b.log.push(prefix+' · Nächster eigener Zug: +'+c.power+' Karten.');
  }else if(c.effect==='handboost'){if(sideName==='hero')b.handLimit=Math.min(9,b.handLimit+c.power);else actor.handLimit=Math.min(9,(actor.handLimit||5)+c.power);}
  else if(c.effect==='cleanse'){u.dot=null;u.rootTurns=0;actor.weakened=0;actor.weakenStrength=0;actor.stun=0;actor.vulnerable=0;actor.vulnerableScale=0;u.hp=Math.min(u.max,u.hp+Math.max(1,Math.round(support(c,u,'heal')*.4)));}
  else if(c.effect==='renew')u.renew={heal:Math.max(u.renew?.heal||0,Math.max(1,Math.round(support(c,u,'heal')*.65))),turns:2};
@@ -89,7 +89,7 @@ function aiScore(c,b,sideName='enemy'){
  else if(c.effect==='energy_down')value=(window.VaelkorStats?VaelkorStats.roundEnergy(b,sideName==='hero'?'enemy':'hero'):2)>1?(b.round<=3?15:8):-20;
  else if(c.effect==='weave')value=(actor.energyBonus||0)>=3?-20:b.round<=3?15*c.power:4*c.power;
  else if(c.effect==='rally')value=(u.rallyBonus||0)>=10||(!window.VaelkorStats&&u.atk>=30)?-20:c.power*(b.round<=4?5:2);
- else if(c.effect==='draw')value=actor.energy<=c.cost?-20:c.power*4;
+ else if(c.effect==='draw')value=c.power*4;
  else if(c.effect==='handboost')value=(sideName==='hero'?b.handLimit:actor.handLimit||5)>=9?-20:b.round<=3?c.power*8:2;
  else if(c.effect==='reflect')value=(actor.reflect||0)>0?-4:shield*1.05;
  else if(c.effect==='dodge')value=(actor.dodge||0)>=2?-5:c.power*10;
@@ -118,13 +118,13 @@ fusionResolveTurn=function(){
  vkTickDot(b,'enemy');vkTickDot(b,'hero');fusionCheck(b);
  for(const side of[b.hero,b.enemy])if(side.stunGuard>0)side.stunGuard--;
  b.enemy.cardDiscard=(b.enemy.cardDiscard||[]).concat(b.enemy.hand||[]);b.enemy.hand=[];b.enemy.plan=[];
- if(!b.winner){b.round++;b.hero.energy=Math.min(9,3+(b.hero.energyBonus||0));b.hero.switchUsed=false;fusionDraw(b,Math.max(0,b.handLimit-b.hand.length));fusionPlanEnemy(b)}renderFusionBattle();
+ if(!b.winner){b.round++;b.hero.energy=Math.min(9,3+(b.hero.energyBonus||0));b.hero.switchUsed=false;fusionDraw(b,Math.max(0,vkNextDrawCount192(b.hero,b.handLimit)-b.hand.length));fusionPlanEnemy(b)}renderFusionBattle();
 };
 function context(c,b,sideName){if(b)return{b,side:b[sideName],u:fusionActive(b[sideName])};let u=data.team.length?fusionUnit(active()):{atk:5,max:60,hp:60,level:5,element:c.element||'Normal',damageScale:1};u={...u,hp:0};const other={...u,hp:99999,max:99999,element:'Normal'};const mock={hero:{team:[u],active:0,energy:9,ward:0},enemy:{team:[other],active:0,energy:9,ward:0}};return{b:mock,side:mock.hero,u};}
 window.vkCardEffectText=function(c,b=null,sideName='hero'){
  const q=context(c,b,sideName),u=q.u;if(!u)return c.desc||'';const extra=utilityShield(c,u)?' · +'+utilityShield(c,u)+' Schild':'';const heal=support(c,u,'heal'),shield=support(c,u,'shield');
  if(['strike','pierce','dot','drain'].includes(c.effect)){const n=vkRawCardDamage(q.b,c,b?sideName:'hero');return '💥 ca. '+n+' Schaden'+(c.effect==='pierce'?' · 80 % Schilddurchdringung':c.effect==='dot'?' · 2× '+Math.max(1,Math.round(n*.22))+' Nachwirkung':c.effect==='drain'?' · 40 % Lebensentzug':'');}
- return ({mend:'♥ bis '+heal+' Heilung',ward:'🛡 '+shield+' Schild',stun:'⚡ '+Math.round([.30,.35,.40,.50,.60][r(c)]*100)+' % Betäubung · Trefferschaden',weaken:'❄ −'+Math.round((.20+.025*r(c))*100)+' % Schaden für '+c.power+' eigene Runde(n)',weave:'◆ +'+c.power+' Energie für diesen Kampf (max. +3)',energy_down:'◆ −'+c.power+' gegnerische Energie für diesen Kampf (mindestens 1)',rally:'⚔ +'+c.power+' Angriff für diesen Kampf (Bonus max. +10)',reflect:'🛡 '+Math.round(shield*.5)+' Schutz · bis '+Math.round(shield*.75)+' Gegenschaden',dodge:'💨 '+c.power+' Angriff(e) ausweichen',draw:'🃏 '+c.power+' Karten ziehen (bis 9 gleichzeitig)',handboost:'🃏 Starthand +'+c.power+' für diesen Kampf (bis 9)',cleanse:'✦ Negative Effekte entfernen · bis '+Math.round(heal*.4)+' LP',renew:'🌱 2× bis '+Math.round(heal*.65)+' Regeneration',expose:'🎯 +'+Math.round((.20+.03*r(c))*100)+' % Schaden für '+c.power+' Treffer',purge:'✧ Bis '+Math.round(shield*1.3)+' Schild, Angriffsstärkungen und Regeneration entfernen'}[c.effect]||c.desc)+extra;
+ return ({mend:'♥ bis '+heal+' Heilung',ward:'🛡 '+shield+' Schild',stun:'⚡ '+Math.round([.30,.35,.40,.50,.60][r(c)]*100)+' % Betäubung · Trefferschaden',weaken:'❄ −'+Math.round((.20+.025*r(c))*100)+' % Schaden für '+c.power+' eigene Runde(n)',weave:'◆ +'+c.power+' Energie für diesen Kampf (max. +3)',energy_down:'◆ −'+c.power+' gegnerische Energie für diesen Kampf (mindestens 1)',rally:'⚔ +'+c.power+' Angriff für diesen Kampf (Bonus max. +10)',reflect:'🛡 '+Math.round(shield*.5)+' Schutz · bis '+Math.round(shield*.75)+' Gegenschaden',dodge:'💨 '+c.power+' Angriff(e) ausweichen',draw:'Zu Beginn deines nächsten Zuges '+c.power+' zusätzliche Karte(n) ziehen (max. 10 Handkarten).',handboost:'🃏 Starthand +'+c.power+' für diesen Kampf (bis 9)',cleanse:'✦ Negative Effekte entfernen · bis '+Math.round(heal*.4)+' LP',renew:'🌱 2× bis '+Math.round(heal*.65)+' Regeneration',expose:'🎯 +'+Math.round((.20+.03*r(c))*100)+' % Schaden für '+c.power+' Treffer',purge:'✧ Bis '+Math.round(shield*1.3)+' Schild, Angriffsstärkungen und Regeneration entfernen'}[c.effect]||c.desc)+extra;
 };
 const originalFc=fc;fc=function(c){let html=originalFc(c);if(c?.kind==='spell')html=html.replace(/<div class="fusionStats">[\s\S]*?<\/div>/,'<div class="fusionStats"><span>'+fesc(vkCardEffectText(c))+'</span></div>');return html};
 fusionCategory=c=>['strike','pierce','dot','drain','stun'].includes(c.effect)?'attacks':'spells';

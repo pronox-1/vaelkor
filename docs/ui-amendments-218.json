@@ -1,0 +1,6 @@
+{
+  "reason": "User-requested inventory header de-duplication only; item selection, use, HP logic and gold rewards are unchanged.",
+  "files": {
+    "script-21.js": "333baa4cfeb8953a86c8ba089e123ccc450b316e526472aac696003b12dd9274"
+  }
+}

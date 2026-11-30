@@ -27,11 +27,11 @@ function vkWildFlood(start){
  const key=(x,y)=>y*W+x,q=[],seen=new Set(),valid=new Map();
  function allowed(x,y){const k=key(x,y);if(!valid.has(k))valid.set(k,pass(x+.5,y+.5));return valid.get(k);}
  const sx=Math.floor(start.x),sy=Math.floor(start.y);if(!allowed(sx,sy))return seen;q.push([sx,sy]);seen.add(key(sx,sy));
- for(let i=0;i<q.length;i++){const[x,y]=q[i];for(const[dx,dy]of[[1,0],[-1,0],[0,1],[0,-1]]){const nx=x+dx,ny=y+dy,k=key(nx,ny);if(nx<1||ny<1||nx>=W-1||ny>=H-1||seen.has(k)||!allowed(nx,ny))continue;if(![.25,.5,.75].every(f=>pass(x+.5+dx*f,y+.5+dy*f)))continue;seen.add(k);q.push([nx,ny]);}}
+ for(let i=0;i<q.length;i++){const[x,y]=q[i];for(const[dx,dy]of[[1,0],[-1,0],[0,1],[0,-1]]){const nx=x+dx,ny=y+dy,k=key(nx,ny);if(nx<0||ny<0||nx>=W||ny>=H||seen.has(k)||!allowed(nx,ny))continue;if(![.25,.5,.75].every(f=>pass(x+.5+dx*f,y+.5+dy*f)))continue;seen.add(k);q.push([nx,ny]);}}
  return seen;
 }
 let vkWildReachCache=null;
-function vkWildReach(start){const k=Math.floor(start.y)*W+Math.floor(start.x),cache=vkWildReachCache;if(cache&&cache.map===map&&cache.objects===objects&&cache.buildings===townBuildings&&cache.seen.has(k))return cache.seen;const seen=vkWildFlood(start);vkWildReachCache={map,objects,buildings:townBuildings,seen};return seen;}
+function vkWildReach(start){const k=Math.floor(start.y)*W+Math.floor(start.x),cache=vkWildReachCache;if(cache&&cache.map===map&&cache.objects===objects&&cache.objectCount===objects.length&&cache.houseCount===wildBuildings102.length&&cache.buildings===townBuildings&&cache.seen.has(k))return cache.seen;const seen=vkWildFlood(start);vkWildReachCache={map,objects,objectCount:objects.length,houseCount:wildBuildings102.length,buildings:townBuildings,seen};return seen;}
 function vkWildConnect(goal,start){
  const gx=Math.floor(goal.x),gy=Math.floor(goal.y),reachable=vkTrailRoadComponent(start),key=(x,y)=>y*W+x;
  if(reachable.has(key(gx,gy)))return;
@@ -132,21 +132,43 @@ function vkTrailUpgrade(plan){
  vkTrailDecor={};vkTrailDecorate(plan);vkTrailVersion=3;invalidateScene();requestWorldDraw96();
 }
 
-function vkNormalize136(){if(!townMode)return;for(const o of objects)if(/laterne|lantern/.test(o.asset||'')){o.type='vkDecor';o.asset='abenteuer_laterne';o.w=18/T;}const fountain=townProps.find(o=>o.kind==='fountain')||objects.find(o=>/dorfbrunnen/.test(o.asset||''));if(!fountain)return;objects=objects.filter(o=>!(/laterne|lantern/.test(o.asset||'')&&Math.hypot(o.x-fountain.x,o.y-fountain.y)<7));}
+// Final outdoor road repair runs on restored scenes too, after late scenery placement.
+let vkRoadRepairSignature201='';
+function vkRepairWildernessRoads201(){
+ if(interior||townMode||vkWildSpec?.type==='property')return;
+ const buildings=wildBuildings102.filter(b=>b.object102&&!b.propertyArena126&&!b.nursery134&&!b.stable150);
+ const signature=[vkWildCurrentId,seed,map,objects.length,...buildings.flatMap(b=>[b.object102.x,b.object102.y,b.object102.w])].join('|');
+ if(vkRoadRepairSignature201===signature)return;
+ const bodies=buildings.map(b=>{const o=b.object102,width=vkExteriorWidth200(o),a=o.type==='biomeDecor'?vkExpansionAsset(o.biome||vkWorldBiome().key,o.asset):null,im=o.type==='vkDecor'?vkNewAtlasImages[o.asset]:null,height=a?width*(a.rect[3]-4)/(a.rect[2]-4):im?.naturalWidth?width*im.naturalHeight/im.naturalWidth:Math.min(5,width);return{b,o,l:o.x-width/2+.2,r:o.x+width/2-.2,t:o.y-height+.3,bottom:o.y-.35};});
+ const under=(x,y)=>bodies.some(v=>x>v.l&&x<v.r&&y>v.t&&y<v.bottom);
+ const hard=vkWildHard;
+ try{
+  vkWildHard=(x,y)=>hard(x,y)||under(x,y);
+  for(let y=1;y<H-1;y++)for(let x=1;x<W-1;x++)if(cell(x,y)===types.PATH&&(under(x+.5,y+.5)||bodies.some(v=>x+.5>v.l&&x+.5<v.r&&y+.5>v.t&&y+.5<v.o.y+.4&&!pass(x+.5,y+.5))))map[y][x]=types.GRASS;
+  objects=objects.filter(o=>{if(!o.block||o.wildHouse102||o.chest102||o.poi||o.playerPlaced||o.moonshine134)return true;const f=collisionFootprint(o);for(let y=Math.floor(f.cy-f.ry-.4);y<=Math.ceil(f.cy+f.ry+.4);y++)for(let x=Math.floor(o.x-f.rx-.4);x<=Math.ceil(o.x+f.rx+.4);x++)if([types.PATH,types.BRIDGE].includes(cell(x,y))&&Math.abs(x+.5-o.x)<f.rx+.55&&Math.abs(y+.5-f.cy)<f.ry+.55)return false;return true;});
+  vkWildReachCache=null;const anchor=Object.values(vkWildExits)[0]||p;
+  for(const b of buildings){vkWildConnect(vkDoorPoint101(b),anchor);if(b.returnPoint102)vkWildConnect(b.returnPoint102,anchor);}
+  // Rejoin every orphan road strip, not only registered doors.
+  for(let attempt=0;attempt<12;attempt++){const main=vkTrailRoadComponent(anchor);let orphan=null;for(let y=1;y<H-1&&!orphan;y++)for(let x=1;x<W-1;x++)if([types.PATH,types.BRIDGE].includes(cell(x,y))&&!main.has(y*W+x)&&pass(x+.5,y+.5)&&!vkWildHard(x+.5,y+.5)){orphan={x:x+.5,y:y+.5};break;}if(!orphan)break;vkWildConnect(orphan,anchor);}
+ }finally{vkWildHard=hard;vkWildReachCache=null;vkSpotIndex145=null;}
+ vkRoadRepairSignature201=signature;invalidateScene();
+}
+
+function vkNormalize136(){if(!vkRiverEligible203()&&!vkPurposeRoads207())vkRepairWildernessRoads201();vkRiverPrepare203();if(vkRoadEligible207()&&!vkRoadState207)vkPurposeRoads207();if(!townMode)return;for(const o of objects)if(/laterne|lantern/.test(o.asset||'')){o.type='vkDecor';o.asset='abenteuer_laterne';o.w=18/T;}const fountain=townProps.find(o=>o.kind==='fountain')||objects.find(o=>/dorfbrunnen/.test(o.asset||''));if(!fountain)return;objects=objects.filter(o=>!(/laterne|lantern/.test(o.asset||'')&&Math.hypot(o.x-fountain.x,o.y-fountain.y)<7));}
 const vkWildEngine={
  beginAsync:()=>{vkHold147=true;window.parent.VaelkorGraphics147?.beginScene();},endAsync:()=>{vkHold147=false;requestWorldDraw96();},yieldAsync:()=>vkYield147(),renderAsync:()=>vkRenderScene147(),
- async generateAsync(spec){vkQualityVersion130=0;vkWildSpec=spec;vkWildCurrentId=spec.id;vkWildExits={};vkTrailVersion=0;vkTrailDecor={};level=spec.level;vkTownVersion=0;vkNatureVersion=0;vkHouseVersion=0;vkLandscapeFeatures=[];if(spec.type==='property')vkBuildProperty(spec.seed);else {wildBuildings102=[];healPoints102=[];await vkRunSteps147(vkBuildSteps147(spec.seed,false));await vkYield147();vkAdventurePopulate102();await vkYield147();invalidateScene();requestWorldDraw96();}if(spec.type==='side'){guardian=null;healPoints102=[];}else if(spec.cleared&&guardian)guardian.defeated=true;await vkYield147();vkTownUpgrade(spec);await vkYield147();vkGenerateLandscape(spec);}, async prepareAsync(plan,restored=false){
+ async generateAsync(spec){vkRoadState207=null;vkRoadBuckets207=null;vkRiverState203=null;vkRiverTiles203.clear();vkQualityVersion130=0;vkWildSpec=spec;vkWildCurrentId=spec.id;vkWildExits={};vkTrailVersion=0;vkTrailDecor={};level=spec.level;vkTownVersion=0;vkNatureVersion=0;vkHouseVersion=0;vkLandscapeFeatures=[];if(spec.type==='property')vkBuildProperty(spec.seed);else {wildBuildings102=[];healPoints102=[];await vkRunSteps147(vkBuildSteps147(spec.seed,false));await vkYield147();vkAdventurePopulate102();await vkYield147();invalidateScene();requestWorldDraw96();}if(spec.type==='side'){guardian=null;healPoints102=[];}else if(spec.cleared&&guardian)guardian.defeated=true;await vkYield147();vkTownUpgrade(spec);await vkYield147();vkGenerateLandscape(spec);}, async prepareAsync(plan,restored=false){
   if(!restored)vkWildExits=vkWildExitGeometry(plan);
   if(plan.type==='side'){
    for(const o of objects)if(o.chest102&&!o.chest102.startsWith(plan.id+'|'))o.chest102=plan.id+'|'+o.chest102;
    for(const b of wildBuildings102)if(!b.lootId102.startsWith(plan.id+'|'))b.lootId102=plan.id+'|'+b.lootId102;
   }
-  await vkYield147();vkTownUpgrade(plan);await vkYield147();await vkRunSteps147(vkHouseAccessSteps147(plan));await vkYield147();vkEnsureRestStop(plan);await vkYield147();await vkRunSteps147(vkTrailSteps147(plan));vkTownClearRoadPlants();await vkYield147();vkPropertyArena(plan);await vkYield147();vkNPCWorldPrepare134(plan);vkSuppliedTemple127(plan);vkWarmTown129();await vkYield147();vkWorldQuality130(plan);await vkYield147();vkNormalize136();vkWarmScene135();
+  await vkYield147();vkTownUpgrade(plan);await vkYield147();await vkRunSteps147(vkHouseAccessSteps147(plan));await vkYield147();vkEnsureRestStop(plan);await vkYield147();await vkRunSteps147(vkTrailSteps147(plan));vkTownClearRoadPlants();await vkYield147();vkPropertyArena(plan);await vkYield147();vkNPCWorldPrepare134(plan);vkSuppliedTemple127(plan);vkWarmTown129();await vkYield147();await vkRunSteps147(vkFinalQualitySteps197(plan));await vkYield147();vkNormalize136();vkWarmScene135();
   invalidateScene();requestWorldDraw96();
  },
  async upgradeAsync(plan){await this.prepareAsync(plan,true);},
- capture(){return{version:1,qualityVersion:vkQualityVersion130,level,seed,map,objects,mapTheme,riverSide,entryX,exitX,roadCells,townMode,townBuildings,guardian,spawn:{...(interior&&returnPoint?returnPoint:p)},exits:vkWildExits,healPoints:healPoints102,townVersion:vkTownVersion,landscapeVersion:vkNatureVersion,houseVersion:vkHouseVersion,landscapeFeatures:vkLandscapeFeatures,facing:heroFacing,transitionVersion:vkTrailVersion,transitionDecor:vkTrailDecor,wildBuildings:wildBuildings102.map(({object102,...b})=>({...b,objectIndex:objects.indexOf(object102)}))};},
- generate(spec){vkQualityVersion130=0;vkWildSpec=spec;vkWildCurrentId=spec.id;vkWildExits={};vkTrailVersion=0;vkTrailDecor={};level=spec.level;vkTownVersion=0;vkNatureVersion=0;vkHouseVersion=0;vkLandscapeFeatures=[];if(spec.type==='property')vkBuildProperty(spec.seed);else vkLegacyBuildWL(spec.seed,false);if(spec.type==='side'){guardian=null;healPoints102=[];}else if(spec.cleared&&guardian)guardian.defeated=true;vkTownUpgrade(spec);vkGenerateLandscape(spec);},
+ capture(){return{roads207:vkRoadState207,river203:vkRiverState203,version:1,qualityVersion:vkQualityVersion130,level,seed,map,objects,mapTheme,riverSide,entryX,exitX,roadCells,townMode,townBuildings,guardian,spawn:{...(interior&&returnPoint?returnPoint:p)},exits:vkWildExits,healPoints:healPoints102,townVersion:vkTownVersion,landscapeVersion:vkNatureVersion,houseVersion:vkHouseVersion,landscapeFeatures:vkLandscapeFeatures,facing:heroFacing,transitionVersion:vkTrailVersion,transitionDecor:vkTrailDecor,wildBuildings:wildBuildings102.map(({object102,...b})=>({...b,objectIndex:objects.indexOf(object102)}))};},
+ generate(spec){vkRoadState207=null;vkRoadBuckets207=null;vkRiverState203=null;vkRiverTiles203.clear();vkQualityVersion130=0;vkWildSpec=spec;vkWildCurrentId=spec.id;vkWildExits={};vkTrailVersion=0;vkTrailDecor={};level=spec.level;vkTownVersion=0;vkNatureVersion=0;vkHouseVersion=0;vkLandscapeFeatures=[];if(spec.type==='property')vkBuildProperty(spec.seed);else vkLegacyBuildWL(spec.seed,false);if(spec.type==='side'){guardian=null;healPoints102=[];}else if(spec.cleared&&guardian)guardian.defeated=true;vkTownUpgrade(spec);vkGenerateLandscape(spec);},
  prepare(plan){
   vkWildExits=vkWildExitGeometry(plan);
   if(plan.type==='side'){
@@ -159,11 +181,12 @@ const vkWildEngine={
  upgrade:plan=>{vkTownUpgrade(plan);vkFixHouseAccess(plan);vkEnsureRestStop(plan);vkTrailUpgrade(plan);vkTownClearRoadPlants();vkPropertyArena(plan);vkNPCWorldPrepare134(plan);vkSuppliedTemple127(plan);vkWarmTown129();vkWorldQuality130(plan);vkNormalize136();vkWarmScene135();},
  restore(scene,plan){
   if(scene?.version!==1||scene.map?.length!==H||scene.map.some(row=>row.length!==W)||!Array.isArray(scene.objects)||scene.objects.length>1500)throw Error('Ungültige gespeicherte Karte');
-  vkQualityVersion130=scene.qualityVersion||0;vkHouseVersion=scene.houseVersion||0;vkTownVersion=scene.townVersion||0;vkNatureVersion=scene.landscapeVersion||1;vkLandscapeFeatures=scene.landscapeFeatures||[];
+  vkRoadState207=vkRoadKit207?.valid(scene.roads207,plan.id,W,H)?scene.roads207:null;vkRoadBuckets207=null;
+  vkRiverState203=vkRiverKit203?.valid(scene.river203,plan.id,W,H)?scene.river203:null;vkRiverTiles203.clear();vkQualityVersion130=scene.qualityVersion||0;vkHouseVersion=scene.houseVersion||0;vkTownVersion=scene.townVersion||0;vkNatureVersion=scene.landscapeVersion||1;vkLandscapeFeatures=scene.landscapeFeatures||[];
   if(!vkWildService()?.currentId&&scene.facing)heroFacing=scene.facing;vkTrailVersion=scene.transitionVersion||0;vkTrailDecor=scene.transitionDecor||{};
-  vkWildSpec=plan;vkWildCurrentId=plan.id;level=scene.level;seed=scene.seed;map=scene.map;objects=scene.objects;mapTheme=scene.mapTheme;riverSide=scene.riverSide;entryX=scene.entryX;exitX=scene.exitX;roadCells=scene.roadCells;townMode=scene.townMode;townBuildings=scene.townBuildings;guardian=scene.guardian;if(plan.cleared&&guardian)guardian.defeated=true;vkWildExits=scene.exits;healPoints102=scene.healPoints;wildBuildings102=scene.wildBuildings.map(({objectIndex,...b})=>({...b,object102:objects[objectIndex]}));
+  vkWildSpec=plan;vkWildCurrentId=plan.id;level=scene.level;seed=scene.seed;map=scene.map;objects=scene.objects;mapTheme=scene.mapTheme;riverSide=scene.riverSide;entryX=scene.entryX;exitX=scene.exitX;roadCells=scene.roadCells;townMode=scene.townMode;townBuildings=scene.townBuildings;guardian=scene.guardian;if(plan.cleared&&guardian)guardian.defeated=true;vkWildExits=scene.exits;healPoints102=scene.healPoints;wildBuildings102=scene.wildBuildings.map(({objectIndex,...b})=>({...b,object102:b.cave208?objects.find(o=>o.cave208):objects[objectIndex]}));
   if(objects.some(o=>o.chest102))vkNewAtlasImages.loot_chest102=vkRoomImage91(CHEST_ASSET102);
-  interior=null;returnPoint=null;p={...scene.spawn};target={...p};animFrom=null;animElapsed=STEP_MS;walkDistance=0;heroAnimation92.phase=0;steps=0;encounters=0;rng=randomGen(seed);vkExpansionEnsure(vkWorldBiome().key);invalidateScene();requestWorldDraw96();
+  interior=null;returnPoint=null;p={...scene.spawn};target={...p};animFrom=null;animElapsed=STEP_MS;walkDistance=0;heroAnimation92.phase=0;steps=0;encounters=0;rng=randomGen(seed);vkExpansionEnsure(vkWorldBiome().key);vkRiverReindex203();invalidateScene();requestWorldDraw96();
  },
  validate(plan){
   if(!pass(p.x,p.y))throw Error('Ungültiger Kartenstart');

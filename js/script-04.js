@@ -189,7 +189,15 @@ const original=new WeakMap(),last=new WeakMap(),attributeState=new WeakMap(),cac
 let language='de',pending=false,matcher=null,compiled=0,visited=0,flushes=0,fullScans=0;
 const SKIP=new Set(['SCRIPT','STYLE','TEXTAREA','NOSCRIPT','CODE','SVG','CANVAS','IMG','PICTURE','IFRAME']);
 const escape=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
-function compile(){for(const[de,en]of [...dictionary])if(de.length<65&&de!==de.toUpperCase())dictionary.set(de.toUpperCase(),en.toUpperCase());sorted.length=0;sorted.push(...dictionary.entries());sorted.sort((a,b)=>b[0].length-a[0].length);matcher=new RegExp(sorted.filter(([de,en])=>de&&de!==en).map(([de])=>(/^[\p{L}\p{N}]/u.test(de)?'(?<![\\p{L}\\p{N}])':'')+escape(de)+(/[\p{L}\p{N}]$/u.test(de)?'(?![\\p{L}\\p{N}])':'')).join('|'),'gu');compiled++;cache.clear();}
+// Factor shared prefixes before compiling. Longest phrases still win, with the
+// same Unicode word boundaries, without repeating thousands of lookarounds.
+function phrasePattern224(entries){
+ const tree={next:new Map(),end:false},word=c=>/[\p{L}\p{N}]/u.test(c);
+ for(const[de,en]of entries){if(!de||de===en)continue;let node=tree;for(const c of de){if(!node.next.has(c))node.next.set(c,{next:new Map(),end:false});node=node.next.get(c);}node.end=word([...de].at(-1))?'(?![\\p{L}\\p{N}])':true;}
+ function branch(node){const parts=[...node.next].map(([c,n])=>escape(c)+branch(n));if(node.end)parts.push(node.end===true?'':node.end);return parts.length===1?parts[0]:'(?:'+parts.join('|')+')';}
+ return [...tree.next].map(([c,n])=>(word(c)?'(?<![\\p{L}\\p{N}])':'')+escape(c)+branch(n)).join('|');
+}
+function compile(){for(const[de,en]of [...dictionary])if(de.length<65&&de!==de.toUpperCase())dictionary.set(de.toUpperCase(),en.toUpperCase());sorted.length=0;sorted.push(...dictionary.entries());sorted.sort((a,b)=>b[0].length-a[0].length);matcher=new RegExp(phrasePattern224(sorted),'gu');compiled++;cache.clear();}
 function translate(str){if(typeof str!=='string'||!/[\p{L}]/u.test(str))return str;if(cache.has(str))return cache.get(str);const exact=dictionary.get(str.trim()),out=exact?str.replace(str.trim(),exact):str.replace(matcher,key=>dictionary.get(key)||key);if(cache.size>=1024)cache.delete(cache.keys().next().value);cache.set(str,out);return out;}
 function nodeText(n){const current=n.nodeValue;if(!original.has(n)||last.has(n)&&current!==last.get(n))original.set(n,current);const target=language==='en'?translate(original.get(n)):original.get(n);last.set(n,target);if(current!==target)n.nodeValue=target;}
 function attrs(el){let state=attributeState.get(el);if(!state){state={};attributeState.set(el,state);}for(const attr of ['title','aria-label','placeholder','alt']){if(!el.hasAttribute?.(attr))continue;const current=el.getAttribute(attr),old=state[attr];const base=!old||current!==old.last?current:old.base,target=language==='en'?translate(base):base;state[attr]={base,last:target};if(current!==target)el.setAttribute(attr,target);}}

@@ -1,0 +1,3 @@
+/* Keep the viewport and hand footprint stable across card/HP redraws. */
+#fusionOverlay:has(.v9Battle),#fusionOverlay .v9Battle,#fusionOverlay .v9HandScroll{overflow-anchor:none!important}
+#fusionOverlay .v9Battle .v9HandScroll{box-sizing:border-box;min-height:calc(var(--battle-card-w,126px) * 520 / 340 + 38px + var(--vk-hand-space,0px))!important}

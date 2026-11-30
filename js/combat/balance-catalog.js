@@ -29,5 +29,6 @@
  DD.register(syn);synCatalog.push(...syn);
  // Existing plant/rock combinations gain the same root identity. Existing saves keep IDs.
  for(const c of synCatalog)if(['syn87-021','syn87-022','syn87-048'].includes(c.id))c.synergyEffects=['root'];
+ for(const c of DD.CARDS)if(c.effect==='draw')c.desc='Zu Beginn deines nächsten Zuges '+c.power+' zusätzliche Karte(n) ziehen (max. 10 Handkarten).';
  return{added:cards.length,addedSynchro:syn.length};}
  return{register,preferences,labels};});

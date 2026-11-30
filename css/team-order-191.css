@@ -1,0 +1,8 @@
+.vkTeamOrder191{display:flex;align-items:center;justify-content:flex-end;gap:5px;margin:0 0 6px;color:#b9cdd9;font:12px/1.3 system-ui}
+.vkTeamOrder191 button{display:inline-flex;align-items:center;justify-content:center;width:34px;min-width:34px;height:32px;min-height:32px;padding:0!important;border:1px solid #849ca6;border-radius:8px;background:#163447;color:#f2d79f;font:700 19px/1 system-ui;touch-action:manipulation}
+.vkTeamOrder191 button:disabled{opacity:.32}
+.vkTeamOrder191 button:focus-visible{outline:2px solid #f1d38b;outline-offset:2px}
+#fusionOverlay .vkTeamSlot191{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px;min-width:0}
+#fusionOverlay .vkTeamSlot191>.v9Monster{width:100%;min-width:0}
+#fusionOverlay .vkTeamSlot191>.vkTeamOrder191{display:flex;flex-direction:column;gap:4px;margin:0}
+#fusionOverlay .vkTeamSlot191 .vkTeamOrder191 button{width:32px;min-width:32px;height:30px;min-height:30px}

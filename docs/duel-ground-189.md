@@ -1,0 +1,11 @@
+# VAELKOR 189 – gemeinsame Kampfebene
+
+Die Kreaturen in der Kampfansicht sind gegenüber Version 188 nochmals 10 Prozent kleiner. Der Größenfaktor gegenüber dem ursprünglichen Feld beträgt jetzt 0,81 statt 0,90. Die linke Kreatur steht bei 40 statt 44 Prozent ihrer Feldhälfte, die rechte bei 60 statt 56 Prozent. Alle 478 Normal-/Shiny-Quellen verwenden weiterhin die geprüften Sockelanker und ihre bisherige Blickrichtung. Die neuen Maße halten auch bei schmalen Bildschirmhälften Abstand zum Rand.
+
+Die beiden einzelnen ovalen Plattformen sind entfernt. Eine durchgehende, schlichte Bodenebene verläuft unter beiden Kreaturen und über den Zwischenraum. Höhe des Bildfelds, Kartenmaße, Statusbereiche und Kampfregeln bleiben bestehen.
+
+Die alten blauen Sockel sind teilweise in den Originalbildern enthalten. Anstelle einer erneuten Bildfreistellung verwendet ausschließlich die Kampfansicht einen kleinen SVG-Filter. Er behandelt nur dunkle, deutlich blaue Farbtöne in einem anhand des bisherigen Ankers begrenzten unteren Bildstreifen. Oberhalb dieses Streifens greift der Filter nicht ein; helle blaue Körper- und Fußfarben sind grundsätzlich ausgespart. Ein separat geprüfter, hellerer cyanfarbener Sockelrest beim pinken Shiny-Sternendrachen erhält eine enge Sonderbehandlung. Originaldateien, Bildabmessungen, Ausschnitte und Anker bleiben erhalten. Menüs verwenden ihre bisherigen Bilder und Geometrien.
+
+Die Verankerung des Bildcontainers verwendet die unabhängige CSS-Eigenschaft translate. Dadurch können die kürzlich ergänzten Angriffs- und Trefferbewegungen den transform-Wert verwenden, ohne durch eine wichtige CSS-Verankerung blockiert zu werden. Die Spiegelung bleibt am inneren Bild.
+
+Prüfung: alle Normal-/Shiny-Quellen und beide Seiten über mehrere Bildschirmbreiten, genaue weitere Größenreduktion, Randabstand, gemeinsame Ebene statt Einzelplattformen, gleichbleibende Menüs und Handkarten. Native SVG-Pixelvergleiche kontrollieren den unveränderten oberen Bildbereich und die hellen blauen Füße ausgewählter blauer Kreaturen. Eine native SVG-/Canvas-Vorschau enthält normale und Shiny-Paare auf der gemeinsamen Ebene. Sie ist kein Browser-Screenshot. Ein interaktiver Browser-/Smartphone-GPU-Test ist in dieser Umgebung nicht verfügbar.

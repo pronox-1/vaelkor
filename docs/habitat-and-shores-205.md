@@ -1,0 +1,15 @@
+# VAELKOR 205 – Standortboni und sichere Flussufer
+
+Die bestätigte Tabelle in js/combat/habitat-bonuses.js ist die einzige Quelle für Kampfberechnung, kompakte Anzeige oberhalb des Kampffelds und Hilfeübersicht. Jede aktive Kreatur zeigt Element und +/- 5/10 Prozent an; auch neutrale Werte bleiben sichtbar. Der Bonus gehört zum Element der Kreatur, nicht zu einem separaten Karten-Element. Direkte Angriffe, Synchro und deren Nachwirkungen verwenden denselben Faktor vor der abschließenden Rundung. LP, AP, Heilung, Schild, Energie und Geschwindigkeit werden nicht verändert.
+
+Licht verursacht am Tag fünf Prozent mehr Schaden, Dunkel nachts zehn Prozent mehr. Die bestehenden Begegnungsgewichte bleiben erhalten. Startstadt: keine Standortboni, Tageszeit gilt dennoch. Gewässerrand ersetzt den umgebenden Biom-Bonus. Normale Innenräume und Arena haben keine zusätzlichen Standortboni. Die Höhlenzeile und Erkennung von Innenräumen der Art cave sind vorbereitet; neue Höhleneingänge werden durch diesen Patch nicht erzeugt. Es wird kein neuer Pilz-Elementtyp eingeführt. Die Hauptbiom-Reihenfolge wird durch diese Kampfänderung nicht verändert.
+
+Kampfbereich und Tageszeit werden einmal beim Beginn erfasst und im Kampfobjekt gespeichert. Das gilt für beide Seiten und bleibt über Monsterwechsel, Runden und die Wiederaufnahme eines Turnierkampfs konstant. Training bleibt ohne Standort- und Tageszeitboni. Bestehende gespeicherte Kämpfe bekommen den Kontext einmalig bei ihrer nächsten Anzeige. Monsterdatensätze erhalten keine dauerhaften Boni.
+
+Flussufer: mindestens zwei vollständig sandige Rasterkacheln je Seite bis einschließlich der ersten und letzten Kartenzeile. Schilf bleibt begehbar und nutzt die vorhandenen Begegnungsregeln. Normale Objekte werden nach ihren sichtbaren Grenzen aus dem Uferkorridor entfernt. Geschützte Gebäude, Questgegenstände, Truhen und Heilorte bleiben erhalten und werden beim Verlauf berücksichtigt. Ein Wegwächter auf neuem Wasser wird auf nahe begehbare Fläche versetzt.
+
+Der Verlauf reserviert Wasser und Ufer gemeinsam, verwendet gemeinsame Kartenrandanschlüsse und eine Brücke. Trocken erreichbare Ziele werden nicht erneut über eine reine Straßenkomponente verbunden. Das verhindert zusätzliche Brückenanforderungen. Teleporter auf neuem Wasser erhalten einen nahen trockenen Punkt. Fertige Flusskarten werden beim Wiederbesuch nicht mehr von einer allgemeinen Wegkorrektur verändert. Scheitert eine optionale Gelände-Migration, wird die ursprüngliche begehbare Karte wiederhergestellt statt der Kartenwechsel abgebrochen.
+
+Korridorprüfungen nutzen vorberechnete Flächensummen statt wiederholter Objektabfragen. Der Kampfkontext wird nicht pro Animationsframe abgefragt. Alte Grafiken bleiben bytegleich; der neue Uferatlas liegt ausschließlich unter assets/river-205. Akzeptierte Figuren- und Reittieranimationen bleiben unverändert.
+
+Prüfung: automatisierte echte Spiellogik mit simulierter Oberfläche, native Canvas-Geländevorschau und Download-Integrität. Ein Browser-/Smartphone-GPU-Test ist in dieser Umgebung nicht verfügbar; tatsächliche Bildrate und Darstellung auf dem Nutzergerät sind damit nicht bestätigt.

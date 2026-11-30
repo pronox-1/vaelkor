@@ -35,6 +35,7 @@
  }
  function install(options){
   if(!options.maps?.available)throw Error('Existing map registry is unavailable');
+  const travelStats197={attempts:0,succeeded:0,failed:0,busyRejected:0,failures:[]};
   const maps=options.maps;let owner=null,activeId=null,busy=false,positionTimer=null;
   const schedule=options.schedule||setTimeout,cancel=options.cancel||clearTimeout;
   function cancelPosition(){if(positionTimer!==null){cancel(positionTimer);positionTimer=null;}}
@@ -45,7 +46,7 @@
    const w=world(),m=info(id);
    if(!maps.has(id)){
     const safe=m.type==='main'&&Number.isSafeInteger(Number(m.ordinal))&&Number(m.ordinal)<=Number.MAX_SAFE_INTEGER-1042;
-    maps.create({id,type:m.type,seed:safe?1041+m.level:identity.seedFor(seed(),id),templateId:null,legacy:{zone:m.level}});
+    maps.create({id,type:m.type,seed:safe&&!w.progress217?.generation?1041+m.level:identity.seedFor(seed(),id),templateId:null,legacy:{zone:m.level}});
    }
    let state=maps.getState(id);
    if(!state.wildlands){
@@ -74,7 +75,7 @@
   const clone=value=>JSON.parse(JSON.stringify(value)); // also normalizes iframe objects into the save's realm
   function remember(engine){if(!activeId)return;const scene=clone(engine.capture());scene.level=info(activeId).level;maps.patchState(activeId,{scene});}
   function open(id,engine,entry=null,position=null){
-   world();if(busy)return false;cancelPosition();busy=true;
+   world();if(busy){travelStats197.busyRejected++;return false;}travelStats197.attempts++;cancelPosition();busy=true;
    const previousId=activeId,previous=previousId?clone(engine.capture()):null;
    if(previous)previous.level=info(previousId).level;
    const w=world(),before={zone:w.zone,vkMapId:w.vkMapId,vkWorldX:w.vkWorldX,vkWorldY:w.vkWorldY,trainerCleared:w.trainerCleared,vkWorldFromTop:w.vkWorldFromTop};
@@ -90,15 +91,16 @@
     activeId=id;w.vkMapId=id;w.zone=destination.plan.level;w.vkWorldFromTop=false;
     w.trainerCleared=!!scene.guardian?.defeated;const point=engine.position();w.vkWorldX=point.x;w.vkWorldY=point.y;
     if(options.persist()===false)throw Error('Spielstand konnte nicht gespeichert werden (Speicher voll?).');
-    return true;
+    travelStats197.succeeded++;return true;
    }catch(error){
+    travelStats197.failed++;travelStats197.failures.push({from:previousId,to:id,message:String(error.message)});if(travelStats197.failures.length>16)travelStats197.failures.shift();
     activeId=previousId;Object.assign(w,before);
     if(previous)engine.restore(previous,maps.getState(previousId).wildlands);
     engine.report?.(error);return false;
    }finally{busy=false;}
   }
   async function openAsync(id,engine,entry=null,position=null){
-   world();if(busy)return false;cancelPosition();busy=true;
+   world();if(busy){travelStats197.busyRejected++;return false;}travelStats197.attempts++;cancelPosition();busy=true;
    const previousId=activeId,previous=previousId?clone(engine.capture()):null;
    if(previous)previous.level=info(previousId).level;
    const w=world(),before={zone:w.zone,vkMapId:w.vkMapId,vkWorldX:w.vkWorldX,vkWorldY:w.vkWorldY,trainerCleared:w.trainerCleared,vkWorldFromTop:w.vkWorldFromTop};
@@ -117,8 +119,9 @@
     activeId=id;w.vkMapId=id;w.zone=destination.plan.level;w.vkWorldFromTop=false;
     w.trainerCleared=!!scene.guardian?.defeated;const point=engine.position();w.vkWorldX=point.x;w.vkWorldY=point.y;
     if(options.persist()===false)throw Error('Spielstand konnte nicht gespeichert werden (Speicher voll?).');
-    return true;
+    travelStats197.succeeded++;return true;
    }catch(error){
+    travelStats197.failed++;travelStats197.failures.push({from:previousId,to:id,message:String(error.message)});if(travelStats197.failures.length>16)travelStats197.failures.shift();
     activeId=previousId;Object.assign(w,before);
     if(previous)engine.restore(previous,maps.getState(previousId).wildlands);
     engine.report?.(error);return false;
@@ -136,7 +139,7 @@
    if(!back||back.mapId!==activeId||back.entry!==port)throw Error('Planned exit has no matching return');
    maps.connect(activeId,port,link.mapId,link.entry);return openAsync(link.mapId,engine,link.entry);
   }
-  return Object.freeze({available:true,templates,ensure,open,openAsync,travel,travelAsync,flushPositions,
+  return Object.freeze({available:true,templates,ensure,open,openAsync,travel,travelAsync,flushPositions,transitionStats:()=>({...travelStats197,failures:travelStats197.failures.map(r=>({...r}))}),
    persistPosition(){world();if(positionTimer===null)positionTimer=schedule(()=>{positionTimer=null;options.persist();},750);},
    openLegacy(level,engine,fromTop=false,requestedId=null,requestedPosition=null){
     const w=world(),saved=w.vkMapId;let id=identity.mainId(level);

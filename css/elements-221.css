@@ -1,0 +1,16 @@
+/* Variant B uses one 64px vector master per element, never emoji or a raster enlargement. */
+.vkElementIcon221{display:inline-block;width:1.35em;height:1.35em;min-width:1.35em;flex:0 0 auto;vertical-align:-.25em;object-fit:contain;border:0;padding:0;background:none;box-shadow:none}
+.fusionFilter .vkElementIcon221,.fusionElementFilter button .vkElementIcon221{width:24px;height:24px;min-width:24px;margin-right:3px}
+#fusionOverlay .vkModularCard .vkCardElement img{width:100%;height:100%;object-fit:contain}
+#fusionOverlay .vkModularCard .vkCardElement{background:none}
+#fusionOverlay .vkModularCard[data-vk-card-rarity] .vkCardElement{left:calc(var(--vk-emblem-x,58) / 340 * 100% - 7.35%);top:calc(var(--vk-emblem-y,94) / 520 * 100% - 4.81%);width:14.7%;height:9.62%}
+#fusionOverlay .vkModularFrame{overflow:visible;pointer-events:none}
+
+/*222: fill the measured template aperture; no hidden padding or duplicate caption.*/
+#fusionOverlay .vkModularCard[data-vk-card-rarity] .vkCardElement{left:var(--vk-emblem-left222)!important;top:var(--vk-emblem-top222)!important;width:var(--vk-emblem-width222)!important;height:var(--vk-emblem-height222)!important;background:none!important;padding:0!important;border:0!important}
+#fusionOverlay .vkModularCard .vkCardElement img,#fusionOverlay .vkSynMaterialSocket img{display:block;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:fill!important;margin:0!important;padding:0!important;border:0!important}
+#fusionOverlay .vkSynMaterialSocket{width:var(--vk-socket-w222)!important;height:var(--vk-socket-h222)!important;background:none!important}
+#fusionOverlay .vkModularCard b.vkCardEnergy,#fusionOverlay .fusionShell:not(.v9Battle) .vkModularCard b.vkCardEnergy{top:14.9%!important;height:9.2%!important;font-size:clamp(12px,6.6cqw,25px)!important;line-height:1!important}
+#fusionOverlay .vkModularCard b.vkCardEnergy small{font-size:.55em!important;display:flex;align-items:center}
+/* Synchro energy belongs to its title row, below the material sockets. */
+#fusionOverlay .vkModularCard.vkDesignCard--synchro b.vkCardEnergy,#fusionOverlay .fusionShell:not(.v9Battle) .vkModularCard.vkDesignCard--synchro b.vkCardEnergy{top:27.65%!important}

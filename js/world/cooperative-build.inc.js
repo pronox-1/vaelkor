@@ -181,4 +181,16 @@ function* vkTrailSteps147(plan){
 }
 
 
+
+// The same ordered post-processing as the synchronous compatibility wrappers.
+// Yield only between mutations; input/draw stay held by the transition owner.
+function* vkFinalQualitySteps197(plan){
+ for(const b of wildBuildings102)if(b.settlement149){const o=objects.find(o=>o.settlement149===b.settlement149);if(o)b.object102=o;}
+ yield* vkWorldQualitySteps197(plan);yield;
+ vkEnsureQuestVisibility146(plan);yield;
+ yield* vkSettlementSteps197(plan);vkNPCPaths127.clear();vkWanderPaths149.clear();yield;
+ vkStablePrepare150(plan);yield;
+ vkSouthMeadow180(plan);vkDespawnChests152();
+}
+
 // END VAELKOR COOPERATIVE BUILD v147

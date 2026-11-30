@@ -59,7 +59,7 @@ const heal=document.getElementById('healbutton');if(heal)heal.onclick=()=>{
  if(!village||!Number.isFinite(data.vkWorldX)||!Number.isFinite(data.vkWorldY)||Math.hypot(data.vkWorldX-15,data.vkWorldY-24.5)>3.3){gameNotice('Gehe zum blauen Heilbrunnen auf dem Dorfplatz.');return}
  data.team.forEach(m=>m.hp=maxhp(m));save();gameNotice('Dein Team wurde vollständig geheilt!');
 };
-const previousFinish=finishFusion;finishFusion=function(mode){const lost=fusionBattle&&fusionBattle.winner!=='hero'&&!fusionContext?.tutorial;const result=previousFinish(mode);if(lost){data.zone=1;data.trainerCleared=!!data.clearedZones?.[1];relocate(15.5,26.5);}return result};
+const previousFinish=finishFusion;finishFusion=function(mode){const lost=fusionBattle&&fusionBattle.winner!=='hero'&&!fusionContext?.tutorial;const result=previousFinish(mode);if(lost){if(window.VaelkorEscape188?.returnToHeal())return result;data.zone=1;data.trainerCleared=!!data.clearedZones?.[1];relocate(15.5,26.5);}return result};
 const previousTeleport=teleport;teleport=function(){const before=data.teleporters;const result=previousTeleport();if(data.teleporters<before)relocate(15.5,26.5);return result};
 const previousNext=nextZone;nextZone=function(){const before=data.zone;const result=previousNext();if(data.zone!==before)relocate();return result};
 const previousBack=travelBack;travelBack=function(zone){const before=data.zone;const result=previousBack(zone);if(data.zone!==before)relocate(null,null,true);return result};

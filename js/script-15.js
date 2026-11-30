@@ -97,7 +97,7 @@ function prepareEnemy(b){
   if(fusionContext?.arena140||fusionContext?.traveller149)cards.push(...(fusionContext.arena140||fusionContext.traveller149).cards);e.cardDeck=fusionEnemyShuffle(cards);e.cardDiscard=[];e.hand=[];e.deckSignature=signature;e.deckBlueprint=cards.slice();
  }
  e.cardDiscard=e.cardDiscard||[];if(e.hand?.length)e.cardDiscard.push(...e.hand);e.hand=[];
- for(let i=0;i<(e.handLimit||5);i++){if(!e.cardDeck.length)e.cardDeck=fusionEnemyShuffle(e.cardDiscard.splice(0));if(!e.cardDeck.length)break;e.hand.push(e.cardDeck.pop())}
+ const nextHand192=vkNextDrawCount192(e,e.handLimit||5);for(let i=0;i<nextHand192;i++){if(!e.cardDeck.length)e.cardDeck=fusionEnemyShuffle(e.cardDiscard.splice(0));if(!e.cardDeck.length)break;e.hand.push(e.cardDeck.pop())}
  e.energy=window.VaelkorStats?VaelkorStats.roundEnergy(b,'enemy'):Math.min(9,3+(e.energyBonus||0));
  e.pendingSwitch94=null;
  if(fusionContext?.trainer&&e.team.length>1&&e.energy>=vkMonsterSwitchCost(b,'enemy')){const previous=e.active;let best=previous,bestScore=-Infinity,currentScore=-Infinity;for(let i=0;i<e.team.length;i++){if(e.team[i].hp<=0)continue;e.active=i;const normal=e.hand.map(id=>DD.BYID[id]).filter(c=>!c.element||c.element===e.team[i].element).reduce((n,c)=>n+Math.max(0,VaelkorCards.score(c,b,'enemy')),0);const combos=(e.synergyDeck||[]).map(id=>DD.BYID[id]).filter(c=>availability(b,c,'enemy').ready);const score=normal+(combos.length?Math.max(...combos.map(c=>rawDamage(b,c,'enemy')/c.cost)):0);if(i===previous)currentScore=score;if(score>bestScore){bestScore=score;best=i}}e.active=previous;if(best!==previous&&bestScore>currentScore*1.35+5){e.pendingSwitch94=best;e.plan=[];return}}

@@ -1,0 +1,101 @@
+{
+  "version": 206,
+  "image": "assets/river-206/reeds.webp",
+  "width": 480,
+  "height": 96,
+  "matte": "alpha",
+  "provenance": "Five plant cutouts extracted from the user reference with image editing; clean alpha, normalized sprite cells.",
+  "sourceSHA256": "b88903d066ece3c95b327bbcc09f85af2c7bc9d097e0b953029e0c2bc82b8adc",
+  "parts": [
+    {
+      "id": "river-reeds-206-0",
+      "name": "Bogengras",
+      "rect": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "anchor": [
+        0.5,
+        0.9166666666666666
+      ],
+      "view": "outdoor",
+      "context": "waterside",
+      "passThrough": true,
+      "collision": false
+    },
+    {
+      "id": "river-reeds-206-1",
+      "name": "Rohrkolben",
+      "rect": [
+        96,
+        0,
+        96,
+        96
+      ],
+      "anchor": [
+        0.5,
+        0.9166666666666666
+      ],
+      "view": "outdoor",
+      "context": "waterside",
+      "passThrough": true,
+      "collision": false
+    },
+    {
+      "id": "river-reeds-206-2",
+      "name": "Dichtes Ufergras",
+      "rect": [
+        192,
+        0,
+        96,
+        96
+      ],
+      "anchor": [
+        0.5,
+        0.9166666666666666
+      ],
+      "view": "outdoor",
+      "context": "waterside",
+      "passThrough": true,
+      "collision": false
+    },
+    {
+      "id": "river-reeds-206-3",
+      "name": "Blühendes Schilf",
+      "rect": [
+        288,
+        0,
+        96,
+        96
+      ],
+      "anchor": [
+        0.5,
+        0.9166666666666666
+      ],
+      "view": "outdoor",
+      "context": "waterside",
+      "passThrough": true,
+      "collision": false
+    },
+    {
+      "id": "river-reeds-206-4",
+      "name": "Niedriges Schilf",
+      "rect": [
+        384,
+        0,
+        96,
+        96
+      ],
+      "anchor": [
+        0.5,
+        0.9166666666666666
+      ],
+      "view": "outdoor",
+      "context": "waterside",
+      "passThrough": true,
+      "collision": false
+    }
+  ]
+}

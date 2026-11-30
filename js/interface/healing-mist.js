@@ -1,0 +1,4 @@
+/* Show the same bounded healing mist on visible creature portraits after actual item/location healing. */
+(function(root){'use strict';let previous=new Map(all().map(m=>[String(m.uid),{hp:m.hp,lv:m.lv}]));const before=render;
+render=function(...args){const result=before.apply(this,args),current=new Map(all().map(m=>[String(m.uid),{hp:m.hp,lv:m.lv}])),healed=new Set();for(const [uid,m]of current){const old=previous.get(uid);if(old&&old.lv===m.lv&&m.hp>old.hp)healed.add(uid);}previous=current;if(healed.size&&!fusionBattle&&!battle)for(const node of document.querySelectorAll('.vkMonsterCard195[data-monster-uid195]')){if(!healed.has(node.dataset.monsterUid195)||!node.getClientRects().length)continue;const portrait=node.querySelector('.portrait');if(portrait)root.VaelkorCombatFX186?.healingAt(portrait);}return result;};
+})(globalThis);

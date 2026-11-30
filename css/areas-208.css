@@ -1,0 +1,29 @@
+/* Art only behind the shared monster window; statistics and hand retain their layout. */
+#fusionOverlay .vkAreaBackdrop208{position:absolute;z-index:0;left:0;right:0;top:0;height:var(--vk-duel-window-h193);overflow:hidden;border-radius:3px;background:#233a30;pointer-events:none}
+#fusionOverlay .vkAreaBackdrop208 img{display:block;width:100%;height:122%;object-fit:cover;object-position:center top}
+#fusionOverlay .vkAreaBackdrop208.is-night img{filter:brightness(.46) saturate(.72) hue-rotate(8deg)}
+#fusionOverlay .vkAreaBackdrop208.is-night::after{content:'';position:absolute;inset:0;background:linear-gradient(#13234445,#14243c12 65%,#07112235)}
+#fusionOverlay .vkAreaBackdrop208.is-cave{background:radial-gradient(ellipse at 22% 50%,#71503c65,transparent 45%),radial-gradient(ellipse at 82% 45%,#31577465,transparent 40%),linear-gradient(#201b24,#443332 75%,#685044)}
+#fusionOverlay .vkDuelSides184:has(.vkAreaBackdrop208)>.vkDuelGround189{background:none;border:0}
+#fusionOverlay .vkDuelSide184{position:relative;z-index:1}
+#fusionOverlay .vkDuelSides184:has(.vkAreaBackdrop208) .v9EncounterArt .vk-art-wrap{mix-blend-mode:normal}
+
+/* v209: legacy portrait backgrounds must not cover the shared landscape. */
+#fusionOverlay .v9Battle .vkDuelSides184{isolation:isolate}
+#fusionOverlay .v9Battle .vkAreaBackdrop208{display:block!important;visibility:visible!important;height:var(--vk-duel-window-h193,clamp(144px,40vw,224px));background-size:cover;background-position:center top;background-repeat:no-repeat;z-index:0}
+#fusionOverlay .v9Battle .vkAreaBackdrop208.is-night{filter:brightness(.46) saturate(.72) hue-rotate(8deg)}
+#fusionOverlay .v9Battle .vkDuelStage184 .vkDuelFighter184>.v9EncounterArt,
+#fusionOverlay .v9Battle .vkDuelStage184 .v9EncounterArt>div:not(.vkShieldVisual),
+#fusionOverlay .v9Battle .vkDuelStage184 .v9EncounterArt .vk-art-wrap{background:transparent!important;box-shadow:none!important}
+#fusionOverlay .v9Battle .vkDuelStage184 .v9EncounterArt .vk-art-wrap>img{mix-blend-mode:normal!important}
+
+#fusionOverlay .v9Battle .vkAreaBackdrop208[data-area209]{background-size:max(100%,calc(var(--vk-duel-window-h193,clamp(144px,40vw,224px)) * 2.44)) auto}
+/* v214: upper source crop keeps foreground-corner decorations below the window.
+   Minimum1.22x cover height also works when viewport and source aspect ratios match.
+   Wide fields retain some upper ground rather than framing mainly sky. */
+@media(min-width:760px){
+ #fusionOverlay .v9Battle .vkAreaBackdrop208[data-area209]{background-position:center 25%}
+ #fusionOverlay .vkAreaBackdrop208 img{object-position:center 25%}
+}
+
+#fusionOverlay .v9Battle .vkAreaBackdrop208.is-cave.is-night{filter:brightness(.72) saturate(.9)}

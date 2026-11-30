@@ -1,0 +1,6 @@
+{
+  "reason": "User requested following mounts yield to NPCs and world interactions. Only interaction routing changed after approved rider seat correction218; gait and source art unchanged.",
+  "files": {
+    "js/world/mount-world.inc.js": "d5a00a338f1141e18ed316c247e21090edae784c1b2a8671824b40ce29997d20"
+  }
+}

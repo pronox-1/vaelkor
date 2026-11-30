@@ -46,12 +46,17 @@ function vkOccluders157(){
  const rows=vkBuildOccluders157();vkDepthCacheStats178.builds++;vkOccluderCache178={revision,room:interior,plan,items:plan?.items,itemCount:plan?.items?.length||0,objects,count:objects.length,buildings:townBuildings,buildingCount:townBuildings.length,props:townProps,propCount:townProps.length,town:townMode,seed,level,rows};return rows;
 }
 Object.assign(window.VaelkorPerformance137,{depthCache:()=>({...vkDepthCacheStats178,entries:vkOccluderCache178?.rows.length||0})});
+// Actors live on a separate transparent layer. Foreground alpha removes only
+// actor pixels: scenery is never painted twice over its cached translucent edge.
+let vkActorLayer198=null;
+function vkDepthActorLayer198(){if(!vkActorLayer198){vkActorLayer198=document.createElement('canvas');window.parent.VaelkorGraphics147?.track('world:actor-layer198',{resource:vkActorLayer198,bytes:()=>vkActorLayer198.width*vkActorLayer198.height*4,pinned:true});}if(vkActorLayer198.width!==c.width)vkActorLayer198.width=c.width;if(vkActorLayer198.height!==c.height)vkActorLayer198.height=c.height;return vkActorLayer198;}
 function vkDepthDraw157(base,npcs){
  const wasBase=vkDepthBase157,paintPlayer=player,paintNPC=vkDrawNPC127,paintGuardian=vkDrawGuardian87;vkDepthBase157=true;player=()=>{};vkDrawNPC127=()=>{};vkDrawGuardian87=()=>{};
  try{base();}finally{player=paintPlayer;vkDrawNPC127=paintNPC;vkDrawGuardian87=paintGuardian;vkDepthBase157=wasBase;}
  const actors=[{id:'player',kind:'actor',depth:p.y+.04,bounds:vkActorBounds157(p.x,p.y),paint:paintPlayer},...npcs.map(n=>({id:n.id,kind:'actor',depth:n.y+.04,bounds:vkActorBounds157(n.x,n.y),paint:()=>paintNPC(n)}))];
  if(!interior&&guardian?.present&&!guardian.defeated)actors.push({id:'guardian',kind:'actor',depth:guardian.y+.04,bounds:vkActorBounds157(guardian.x,guardian.y),paint:()=>paintGuardian(guardian.x*T,guardian.y*T)});
  const props=vkOccluders157().filter(o=>actors.some(a=>o.depth>a.depth&&vkOverlap96(o.bounds,a.bounds)));vkDepthQueue157=[...actors,...props].sort((a,b)=>a.depth-b.depth||(a.kind==='prop'?0:1)-(b.kind==='prop'?0:1));
+ if(!interior){const output=ctx,layer=vkDepthActorLayer198(),g=layer.getContext('2d');g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,layer.width,layer.height);g.setTransform(vkRenderScale145,0,0,vkRenderScale145,0,0);g.imageSmoothingEnabled=false;ctx=g;try{for(const entry of vkDepthQueue157){g.save();try{g.globalCompositeOperation=entry.kind==='prop'?'destination-out':'source-over';entry.paint();}finally{g.restore();}}}finally{ctx=output;}ctx.drawImage(layer,0,0,W*T,H*T);return;}
  ctx.save();ctx.beginPath();ctx.rect(0,0,W*T,H*T);ctx.clip();try{for(const entry of vkDepthQueue157)entry.paint();}finally{ctx.restore();}
 }
 window.VaelkorDepth157={snapshot:()=>vkDepthQueue157.map(({id,kind,depth})=>({id,kind,depth})),stableSlices:()=>vkStableSlices157.map(({id,depth})=>({id,depth}))};

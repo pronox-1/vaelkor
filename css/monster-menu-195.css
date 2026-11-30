@@ -1,0 +1,8 @@
+.vkMonsterCard195>.monster{margin:0}
+.vkMonsterCard195>.vkMonsterStatus195{margin:0;border-top:1px solid #69808866}
+.vkMonsterStatus195>summary,.vkMonsterGrowth195>summary{cursor:pointer;padding:10px 12px;color:#eddbab;font:600 14px/1.35 system-ui;outline-offset:-3px}
+.vkMonsterStatus195>summary:focus-visible,.vkMonsterGrowth195>summary:focus-visible{outline:2px solid #efd28d}
+.vkMonsterStatus195>.vkMonsterStats{padding:0 10px 10px}
+.vkMonsterStatus195>.vkMonsterGrowth195{margin:0 10px 10px;border:1px solid #69808866;border-radius:8px;background:#0d2030}
+.vkMonsterGrowth195 .vkGrowthDetails{border:0;margin:0}
+.vkMonsterCard195>.fusionMonsterTile{margin:0!important}

@@ -1,0 +1,8 @@
+{
+  "reason": "User requested horizontal playable exterior size matching smaller vertical view; rider body uses the same factor. Indoor heights and mount artwork/motion unchanged.",
+  "files": {
+    "js/world/original-poses.inc.js": "ba967d70ebd55483bbdc6abf5eac94369699b1a2830ef728e752fd06072535b9",
+    "js/world/walk-cycle.inc.js": "5bb0115774aa9f6553769661529ac757ca9fe7e20a922b7b9870905ef0199f4f",
+    "js/world/mount-world.inc.js": "b955668a028050823657d75f6a5e50cc62a7c5f267c929c54a8ad0c6c2dab2ba"
+  }
+}

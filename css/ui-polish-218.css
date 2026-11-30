@@ -1,0 +1,4 @@
+/* Remove one outer frame from menu shells, retaining the world and inner controls. */
+#fusionOverlay .fusionShell:not(.v9Battle){border:0!important;box-shadow:none!important;border-radius:0!important}
+.wrap>section:not(#world)>.panel,#vkHome>.panel{border:0!important;box-shadow:none!important}
+.vkInvBuff218{font-size:14px;color:#b8dbc4;margin:6px 0}

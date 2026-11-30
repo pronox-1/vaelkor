@@ -1,0 +1,50 @@
+;
+/* js/combat/synchro-limit.js */
+/* One policy for the existing catalogue, booster rolls and old-save conversion. */
+(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.VaelkorSynchroPolicy=api;})(typeof globalThis!=='undefined'?globalThis:this,function(){
+ const tiers=['common','uncommon','rare','epic','legendary'],count=c=>(c.requirements||[]).reduce((n,r)=>n+(Number(r.count)||0),0);
+ function restrict(catalog){const active=catalog.filter(c=>count(c)<=3),retired=catalog.filter(c=>count(c)>3),aliases={};for(const c of retired){const rank=x=>tiers.indexOf(x.rarity),score=x=>(x.element===c.element?100:0)+rank(x)*10+x.synergyEffects.filter(e=>c.synergyEffects.includes(e)).length*5;const replacement=active.slice().sort((a,b)=>score(b)-score(a)||a.id.localeCompare(b.id))[0];if(replacement)aliases[c.id]=replacement.id;}catalog.splice(0,catalog.length,...active);return{aliases,retiredIds:retired.map(c=>c.id)};}
+ function migrate(fusion,data,policy){if(!policy)return false;const ids=new Set(policy.retiredIds),changed=Object.keys(fusion.owned||{}).some(id=>ids.has(id))||(fusion.synergyDeck||[]).some(id=>ids.has(id))||(data.sets||[]).some(set=>(set?.synergyDeck||[]).some(id=>ids.has(id)))||ids.has(fusion.pendingSynergyTutorial);fusion.owned=fusion.owned&&typeof fusion.owned==='object'?fusion.owned:{};const map=ids=>[...new Set((Array.isArray(ids)?ids:[]).map(id=>policy.aliases[id]||id))];for(const[id,to]of Object.entries(policy.aliases)){const n=Math.max(0,Math.floor(Number(fusion.owned[id])||0));if(n){fusion.owned[to]=(Number(fusion.owned[to])||0)+n;}delete fusion.owned[id];}fusion.synergyDeck=map(fusion.synergyDeck);if(policy.aliases[fusion.pendingSynergyTutorial])fusion.pendingSynergyTutorial=policy.aliases[fusion.pendingSynergyTutorial];for(const set of data.sets||[])if(set)set.synergyDeck=map(set.synergyDeck);return changed;}
+ function pool(catalog,tier){for(let i=tiers.indexOf(tier);i>=0;i--){const options=catalog.filter(c=>c.rarity===tiers[i]);if(options.length)return options;}return catalog;}
+ return{maxMaterials:3,count,restrict,migrate,pool};
+});
+
+;
+;
+/* js/combat/balance-catalog.js */
+/* Register extensions before existing deck/save migration; use the shared registry. */
+(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.VaelkorBalanceCatalog=api;})(typeof globalThis!=='undefined'?globalThis:this,function(){
+ const tiers=['common','uncommon','rare','epic','legendary'];
+ const preferences={Feuer:['dot','rally'],Wasser:['renew','ward'],Natur:['mend','root'],Blitz:['stun','weave'],Erde:['root','ward'],Eis:['stun','ward'],Dunkel:['dot','drain'],Licht:['mend','cleanse'],Geist:['drain','weaken'],Stein:['root','ward'],Luft:['dodge','draw'],Gift:['dot','weaken'],Stahl:['ward','pierce'],Drache:['rally','strike'],Psycho:['stun','draw']};
+ const labels={strike:'Angriff',dot:'Nachwirkung',rally:'Stärkung',renew:'Regeneration',ward:'Schutz',mend:'Heilung',root:'Festsetzen',stun:'Betäubung',weave:'Energie',drain:'Lebensentzug',cleanse:'Reinigung',weaken:'Schwächung',dodge:'Ausweichen',draw:'Nachziehen',pierce:'Durchdringung'};
+ function register(DD,normalizer,ELEMENTS,synCatalog){if(DD.BYID['bal2-0-0-attack-1'])return{added:DD.CARDS.filter(c=>c.id.startsWith('bal2-')).length,addedSynchro:DD.CARDS.filter(c=>c.id.startsWith('syn-bal2-')).length};
+ // Starter-friendly existing IDs retain their ownership; their free versions are low rarity.
+ for(const c of DD.CARDS){if(c.kind!=='spell'||c.teamAttack)continue;if(/^spell-neutral-(?:[0-9]|1[01])$/.test(c.id)||/^spell-\d+-[01]$/.test(c.id))c.rarity=c.cost===1?'common':'uncommon';c.balanceVersion=2;}
+ // A low-rarity starter thrust supplies a shield counter instead of another identical strike.
+ const jab=DD.BYID['spell-neutral-2'];if(jab){jab.effect='pierce';jab.power=3;jab.desc='Ignoriert 80 % Schild; geringere Kartenbasis.';}
+ const cards=[];
+ for(const [i,element]of ELEMENTS.entries())for(const [t,rarity]of tiers.entries()){
+  for(const cost of[1,2,3])cards.push({id:`bal2-${i}-${t}-attack-${cost}`,name:element+' · Angriff '+cost,kind:'spell',element,rarity,cost,power:5*cost-1,effect:'strike'});
+  for(const[j,effect]of preferences[element].entries()){
+   const cost=['root','weave','dodge'].includes(effect)?2:1+(i+j+t)%3,c={id:`bal2-${i}-${t}-${effect}`,name:element+' · '+(element==='Eis'&&effect==='stun'?'Einfrieren':labels[effect]),kind:'spell',element,rarity,cost,power:1,effect};
+   if(effect!=='root'){normalizer.normalize(c);c.cost=cost;const normalized={...c,cost};normalizer.normalize(normalized);c.power=normalized.power;if(effect==='weave')c.power=1;if(effect==='dodge')c.power=1;}else{c.power=1;c.desc='Festsetzen: 1 eigene Runde keine Angriffe; Heilung und Schutz bleiben möglich. Danach eine Runde Kettenschutz.';}
+   cards.push(c);
+  }
+ }
+ for(const[i,element]of ELEMENTS.entries())if(!['Natur','Erde','Stein'].includes(element))for(const rarity of ['rare','epic'])cards.push({id:`bal2-${i}-${rarity}-binding`,name:element+' · Festsetzen',kind:'spell',element,rarity,cost:2,power:1,effect:'root',desc:'Festsetzen mit verringerter Chance; Schutz und Heilung bleiben möglich.'});
+ for(const element of ['Blitz','Dunkel','Psycho'])for(const rarity of ['uncommon','rare','epic','legendary'])cards.push({id:'energy136-'+element+'-'+rarity,name:element+' · Energieentzug',kind:'spell',element,rarity,cost:2,power:1,effect:'energy_down',balanceVersion:81,desc:'Senkt gegnerische Energie für diesen Kampf um 1; mindestens 1 Energie bleibt.'});
+ DD.register(cards);
+ const syn=[];const syneffect={dot:'dot',rally:'expose',renew:'renew',ward:'ward',mend:'mend',root:'root',stun:'shock',weave:'cleanse',drain:'drain',cleanse:'cleanse',weaken:'weaken',dodge:'dodge',draw:'expose',pierce:'pierce',strike:'pierce'};
+ for(const[i,element]of ELEMENTS.entries())for(const[t,rarity]of tiers.entries()){
+  const partner=({Feuer:'Erde',Gift:'Natur',Dunkel:'Geist',Natur:'Wasser',Licht:'Natur',Stein:'Natur',Erde:'Stein',Eis:'Wasser',Blitz:'Luft'})[element]||ELEMENTS[(i+1)%ELEMENTS.length],n=(i+t)%2?3:2,e=preferences[element][0];
+  const requirements=[{types:[element],count:n-1},{types:[partner],count:1}],effect=e==='stun'&&element==='Eis'?'freeze':syneffect[e];
+  syn.push({id:`syn-bal2-${i}-${t}`,name:element+' · Elementarbund',kind:'synergy',effect:'synergy',element,rarity,cost:n,power:1,requirements,synergyEffects:[effect],desc:'Elementarsynchro · '+n+' Opfer · '+n+' Energie.'});
+ }
+ DD.register(syn);synCatalog.push(...syn);
+ // Existing plant/rock combinations gain the same root identity. Existing saves keep IDs.
+ for(const c of synCatalog)if(['syn87-021','syn87-022','syn87-048'].includes(c.id))c.synergyEffects=['root'];
+ for(const c of DD.CARDS)if(c.effect==='draw')c.desc='Zu Beginn deines nächsten Zuges '+c.power+' zusätzliche Karte(n) ziehen (max. 10 Handkarten).';
+ return{added:cards.length,addedSynchro:syn.length};}
+ return{register,preferences,labels};});
+
+;

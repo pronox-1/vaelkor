@@ -1,24 +1,62 @@
 // BEGIN VAELKOR SCENE QUALITY v130
 let vkQualityVersion130=0;
+// Reviewed sheet-edge debris only; never apply component pruning to arbitrary art.
+const vkFragmentSources199=new Set(['0dccb6716e42b6f9fd57.png','9fa6ad74f6f4d7837ea4.png','b3be74b893d85b7ef320.png','016accb8b18da6d9f32f.png','d71d41ce8337fe6a65eb.png','2a4d287b8ada878a9822.png','c61bbd78a408aaa03926.png','bf102537199de425c8e1.png']);
+const vkFragmentSources200=new Set(['e30e165120062adf3c1b.png','b36bfcd53a168129d2dc.png']);
+function vkRemoveSheetFragments199(data,w,h,source){
+ const file=String(source||'').split('?')[0].split('/').pop();if(!vkFragmentSources199.has(file)&&!vkFragmentSources200.has(file))return data;
+ const labels=new Int32Array(w*h),queue=new Int32Array(w*h);let label=0,best=0,bestSize=0;
+ for(let start=0;start<labels.length;start++){if(labels[start]||!data[start*4+3])continue;label++;let head=0,tail=1;queue[0]=start;labels[start]=label;
+  while(head<tail){const n=queue[head++],x=n%w,y=Math.floor(n/w);for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){const xx=x+dx,yy=y+dy;if(xx<0||xx>=w||yy<0||yy>=h)continue;const k=yy*w+xx;if(!labels[k]&&data[k*4+3]){labels[k]=label;queue[tail++]=k;}}}
+  if(tail>bestSize){bestSize=tail;best=label;}
+ }
+ for(let n=0;n<labels.length;n++)if(labels[n]&&labels[n]!==best)data[n*4+3]=0;return data;
+}
+
 const vkOutlineKernel137=[];for(let dy=-2;dy<=2;dy++)for(let dx=-2;dx<=2;dx++)vkOutlineKernel137.push([dx,dy,Math.max(0,1-Math.hypot(dx,dy)/2.6)*.38]);
 const vkArtPolish130=window.parent.VaelkorArtPolish130,vkPrepared130=new Map(),vkDenied130=new WeakSet();let vkPreparedPixels130=0;
 function vkQualitySprite130(image,rect,dw,dh,key){
  if(!image?.complete||!image.naturalWidth)return null;const rw=Math.max(1,Math.round(dw)),rh=Math.max(1,Math.round(dh)),id=[key,typeof vkBerryDrawing136!=='undefined'&&vkBerryDrawing136?'picked':'ripe',rect.join(','),Math.round(rw/2)*2,Math.round(rh/2)*2,vkWorldBiome().key].join('|');if(vkPrepared130.has(id)){const v=vkPrepared130.get(id);vkPrepared130.delete(id);vkPrepared130.set(id,v);return v;}
  if(vkDenied130.has(image)||!vkArtPolish130)return{image,rect,pad:0};
  try{
-  const max=Math.max(rect[2],rect[3]),scale=Math.min(1,(key.startsWith('room:')?1536:512)/max),w=Math.max(1,Math.round(rect[2]*scale)),h=Math.max(1,Math.round(rect[3]*scale)),clean=document.createElement('canvas');clean.width=w;clean.height=h;const g=clean.getContext('2d',{willReadFrequently:true});g.imageSmoothingEnabled=true;g.imageSmoothingQuality='high';g.drawImage(image,...rect,0,0,w,h);const px=g.getImageData(0,0,w,h);px.data.set(vkArtPolish130.clean(px.data,w,h));if(typeof vkBerryDrawing136!=='undefined'&&vkBerryDrawing136)for(let i=0;i<px.data.length;i+=4){const d=px.data;if(d[i]>d[i+1]*1.35&&d[i]>d[i+2]*1.4&&d[i]>65){d[i]=Math.round(d[i]*.35);d[i+1]=Math.max(50,Math.round(d[i+1]*1.5));d[i+2]=Math.round(d[i+2]*.5);}}g.putImageData(px,0,0);
+  const max=Math.max(rect[2],rect[3]),scale=Math.min(1,(key.startsWith('room:')?1536:512)/max),w=Math.max(1,Math.round(rect[2]*scale)),h=Math.max(1,Math.round(rect[3]*scale)),clean=document.createElement('canvas');clean.width=w;clean.height=h;const g=clean.getContext('2d',{willReadFrequently:true});g.imageSmoothingEnabled=true;g.imageSmoothingQuality='high';g.drawImage(image,...rect,0,0,w,h);const px=g.getImageData(0,0,w,h);px.data.set(vkArtPolish130.clean(px.data,w,h));vkRemoveSheetFragments199(px.data,w,h,image.src);if(typeof vkBerryDrawing136!=='undefined'&&vkBerryDrawing136)for(let i=0;i<px.data.length;i+=4){const d=px.data;if(d[i]>d[i+1]*1.35&&d[i]>d[i+2]*1.4&&d[i]>65){d[i]=Math.round(d[i]*.35);d[i+1]=Math.max(50,Math.round(d[i+1]*1.5));d[i+2]=Math.round(d[i+2]*.5);}}g.putImageData(px,0,0);
   // Two samples per displayed pixel soften silhouettes without blurring the world.
   const factor=Math.min(2,512/Math.max(rw,rh)),iw=Math.max(1,Math.round(rw*factor)),ih=Math.max(1,Math.round(rh*factor)),pad=3,cv=document.createElement('canvas');cv.width=iw+pad*2;cv.height=ih+pad*2;const oc=cv.getContext('2d',{willReadFrequently:true});oc.imageSmoothingEnabled=true;oc.imageSmoothingQuality='high';oc.drawImage(clean,pad,pad,iw,ih);const rgba=oc.getImageData(0,0,cv.width,cv.height),d=rgba.data,alpha=new Uint8Array(cv.width*cv.height);for(let n=0;n<alpha.length;n++)alpha[n]=d[n*4+3];const tint=[10,12,15];
   for(let y=1;y<cv.height-1;y++)for(let x=1;x<cv.width-1;x++){const n=y*cv.width+x;if(alpha[n]>20)continue;let a=0;for(const[dx,dy,weight]of vkOutlineKernel137){const xx=x+dx,yy=y+dy;if(xx<0||yy<0||xx>=cv.width||yy>=cv.height)continue;a=Math.max(a,alpha[yy*cv.width+xx]*weight);}if(a>0){const i=n*4;d[i]=tint[0];d[i+1]=tint[1];d[i+2]=tint[2];d[i+3]=Math.round(a);}}
   oc.putImageData(rgba,0,0);cv.vkArtKey130=key;const entry={image:cv,rect:[0,0,cv.width,cv.height],pad:pad/factor,pixels:cv.width*cv.height};vkPrepared130.set(id,entry);vkPreparedPixels130+=entry.pixels;while(vkPrepared130.size>96||vkPreparedPixels130>2_000_000){const first=vkPrepared130.keys().next().value,value=vkPrepared130.get(first);vkPreparedPixels130-=value.pixels;vkPrepared130.delete(first);}return entry;
  }catch(_){vkDenied130.add(image);return{image,rect,pad:0};}
 }
-function vkQualityDraw130(image,rect,x,y,w,h,key){const v=vkQualitySprite130(image,rect,w,h,key);if(!v)return false;ctx.save();ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.drawImage(v.image,...v.rect,Math.round(x-v.pad),Math.round(y-v.pad),Math.round(w+v.pad*2),Math.round(h+v.pad*2));ctx.restore();return true;}
+// Clip reviewed primary objects even when a cached/raw fallback bypasses pixel preparation.
+function vkPrimaryRegion200(image,key){
+ const file=String(image?.src||'').split('?')[0].split('/').pop();
+ if(file==='0dccb6716e42b6f9fd57.png'||key==='town:lamp'||key==='decor:abenteuer_laterne')return[22/80,0,58/80,169/210];
+ if(file==='e30e165120062adf3c1b.png'||key==='town:board')return[35/176,0,141/176,161/202];
+ if(file==='b36bfcd53a168129d2dc.png'||key==='town:market')return[0,0,193/200,161/203];
+ return null;
+}
+function vkQualityDraw130(image,rect,x,y,w,h,key){const v=vkQualitySprite130(image,rect,w,h,key);if(!v)return false;ctx.save();const region=vkPrimaryRegion200(image,key);if(region){ctx.beginPath();ctx.rect(x+region[0]*w-1,y+region[1]*h-1,region[2]*w+2,region[3]*h+2);ctx.clip();}ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.drawImage(v.image,...v.rect,Math.round(x-v.pad),Math.round(y-v.pad),Math.round(w+v.pad*2),Math.round(h+v.pad*2));ctx.restore();return true;}
+// Shared exterior scale: decorative props retain their scale; shelter bodies have a minimum.
+function vkExteriorWidth200(o){
+ const requested=Number(o.w)||1,asset=o.asset||'',factor=!townMode&&vkWildSpec?.type!=='property'?.9:1;
+ if(/obelisk/i.test(asset))return requested*.5;
+ if(o.type==='biomeDecor'&&asset==='tent')return Math.max(5.5,requested)*(townMode?1.1:factor);
+ if(o.type==='biomeDecor'&&asset==='hut')return Math.max(5,requested)*factor;
+ const record=window.parent.VaelkorGeneratorCatalog133?.assets[asset];
+ if(record?.kind==='building')return Math.max(6,requested)*factor;
+ if(!townMode&&/^(abenteuer_haus_)/.test(asset))return Math.max(6,requested)*factor;
+ if(o.wildHouse102)return requested*factor;
+ return requested;
+}
+const vkExpansionAddBefore200=vkExpansionAdd;
+vkExpansionAdd=function(asset,x,y,w,block=false,poi=null){return vkExpansionAddBefore200(asset,x,y,asset==='tent'?Math.max(5.5,w):asset==='hut'?Math.max(5,w):w,block,poi);};
+const vkBoundsBefore200=vkBounds96,vkScaledBounds200=new WeakMap();
+vkBounds96=function(o){const w=vkExteriorWidth200(o);if(w===(Number(o.w)||1))return vkBoundsBefore200(o);let entry=vkScaledBounds200.get(o);if(!entry||entry.w!==w||entry.x!==o.x||entry.y!==o.y){entry={...o,w};vkScaledBounds200.set(o,entry);}return vkBoundsBefore200(entry);};
+
 const vkOldExpansionDraw130=vkExpansionDraw;
-vkExpansionDraw=function(o){const biome=o.biome||vkWorldBiome().key,a=vkExpansionAsset(biome,o.asset),im=vkExpansionEnsure(biome);if(!a||!im?.complete||!im.naturalWidth)return false;const[x,y,w,h]=a.rect,pad=a.tile?0:2,width=(o.w||1)*T,height=width*(h-pad*2)/(w-pad*2);return vkQualityDraw130(im,[x+pad,y+pad,w-pad*2,h-pad*2],o.x*T-width/2,o.y*T-height,width,height,'exp:'+biome+':'+o.asset);};
+vkExpansionDraw=function(o){const biome=o.biome||vkWorldBiome().key,a=vkExpansionAsset(biome,o.asset),im=vkExpansionEnsure(biome);if(!a||!im?.complete||!im.naturalWidth)return false;const[x,y,w,h]=a.rect,pad=a.tile?0:2,width=vkExteriorWidth200(o)*T,height=width*(h-pad*2)/(w-pad*2);return vkQualityDraw130(im,[x+pad,y+pad,w-pad*2,h-pad*2],o.x*T-width/2,o.y*T-height,width,height,'exp:'+biome+':'+o.asset);};
 const vkWallImages130=new Map();
 const vkOldNewDecor130=vkNewDecor;
-vkNewDecor=function(o){if(o.chest102&&lootOpened102[o.chest102])return;let im=o.wallRun130?vkRoomImage91('gen133-town-stone-wall'):/laterne|lantern/.test(o.asset||'')?townImages.lamp:vkNewAtlasImages[o.asset];if(!im?.complete||!im.naturalWidth)return;if(o.transitionSign&&o.transitionBiome==='snow')im=vkTrailSnowSign(im);const rect=o.transitionRect||[0,0,im.naturalWidth,im.naturalHeight],width=(/laterne|lantern/.test(o.asset||'')?18:o.w*T),height=width*rect[3]/rect[2];ctx.save();
+vkNewDecor=function(o){if(o.chest102&&lootOpened102[o.chest102])return;let im=o.wallRun130?vkRoomImage91('gen133-town-stone-wall'):/laterne|lantern/.test(o.asset||'')?townImages.lamp:vkNewAtlasImages[o.asset];if(!im?.complete||!im.naturalWidth)return;if(o.transitionSign&&o.transitionBiome==='snow')im=vkTrailSnowSign(im);const rect=o.transitionRect||[0,0,im.naturalWidth,im.naturalHeight],width=(/laterne|lantern/.test(o.asset||'')?18:vkExteriorWidth200(o)*T),height=width*rect[3]/rect[2];ctx.save();
  if(o.wallRun130){const stone=vkRoomImage91('gen133-town-stone-wall');if(stone?.complete&&stone.naturalWidth)im=stone;
  // Repeat whole, naturally proportioned stone segments at 2x backing resolution.
  const segment=2.8*T,h=segment*im.naturalHeight/im.naturalWidth,key='uniform135:'+o.asset+':'+width+':'+im.src;let cv=vkWallImages130.get(key);
@@ -64,13 +102,14 @@ function vkMeadowPlants141(plan){if(townMode)return;const biome=vkWorldBiome(),p
 }
 // Small, saved-map-safe southern meadow enrichment; never alter roads or collisions.
 function vkSouthMeadow180(plan){if(plan.id!=='property:gruenwald')return;const biome=vkWorldBiome(),assets=[biome.grass,...biome.flowers].filter(a=>a&&vkExpansionAsset(biome.key,a));if(!assets.length)return;let count=objects.filter(o=>o.southMeadow180).length;if(count>=16)return;const choices=[];for(let y=26;y<H-2;y++)for(let x=2;x<W-2;x++)if(vkQualitySpot130(x+.5,y+.5,.5)&&!nearRoad(x,y))choices.push({x:x+.5,y:y+.5,order:hash(x,y,1801)});choices.sort((a,b)=>a.order-b.order);for(const q of choices){if(count>=16)break;if(!vkQualitySpot130(q.x,q.y,.5))continue;objects.push({type:'biomeDecor',biome:biome.key,asset:assets[count%assets.length],x:q.x,y:q.y,w:.85,block:false,rx:0,ry:0,quality130:true,natural130:true,southMeadow180:true});count++;}if(count){vkSpotIndex145=null;invalidateScene();}}
-function vkWorldQuality130(plan){vkSpotIndex145=null;if(vkQualityVersion130===4)return;vkTrimMeadowDecor141(plan);
+function* vkWorldQualitySteps197(plan){vkSpotIndex145=null;if(vkQualityVersion130===4)return;vkTrimMeadowDecor141(plan);yield;
  const valid=()=>{vkWildReachCache=null;try{vkWildEngine.validate(plan);return true;}catch(_){return false;}};
  vkQualityPopulation130(plan);if(objects.some(o=>o.quality130&&o.natural130&&o.block)&&!valid()){objects=objects.filter(o=>!(o.quality130&&o.natural130&&o.block));vkQualityPopulation130(plan,true);}
- vkGeneratorDecor133(plan);if(objects.some(o=>o.generator133&&o.block)&&!valid())objects=objects.filter(o=>!o.generator133);
- vkQualityWalls130();if(objects.some(o=>o.wallRun130)&&!valid())objects=objects.filter(o=>!o.wallRun130);
- vkQualityLamps130();if(objects.some(o=>o.streetLamp130)&&!valid())objects=objects.filter(o=>!o.streetLamp130);
- vkTownClearRoadPlants();vkQualityPopulation130(plan,true);vkMeadowPlants141(plan);vkWildReachCache=null;vkNPCPaths127.clear();vkQualityVersion130=4;invalidateScene();}
+ yield;vkGeneratorDecor133(plan);if(objects.some(o=>o.generator133&&o.block)&&!valid())objects=objects.filter(o=>!o.generator133);
+ yield;vkQualityWalls130();if(objects.some(o=>o.wallRun130)&&!valid())objects=objects.filter(o=>!o.wallRun130);
+ yield;vkQualityLamps130();if(objects.some(o=>o.streetLamp130)&&!valid())objects=objects.filter(o=>!o.streetLamp130);
+ yield;vkTownClearRoadPlants();vkQualityPopulation130(plan,true);yield;vkMeadowPlants141(plan);vkWildReachCache=null;vkNPCPaths127.clear();vkQualityVersion130=4;invalidateScene();}
 
+function vkWorldQuality130(plan){for(const _ of vkWorldQualitySteps197(plan)){};}
 window.VaelkorSceneQuality130={version:130,populate:vkWorldQuality130,prepare:vkQualitySprite130,cache:()=>({entries:vkPrepared130.size,pixels:vkPreparedPixels130}),counts:()=>({nature:objects.filter(vkNatureObject130).length,lamps:objects.filter(o=>o.streetLamp130).length,walls:objects.filter(o=>o.wallRun130).length}),desert:()=>vkWorldBiome().key==='desert'};
 // END VAELKOR SCENE QUALITY v130

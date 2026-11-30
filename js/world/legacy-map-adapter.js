@@ -42,7 +42,7 @@
     }
     function ensureMain(zone) {
       legacyZone(zone); const graph = store(), id = maps.mainId(zone);
-      if (!graph.has(id)) graph.create({ id, type: 'main', seed: 1041 + zone, legacy: { zone }, state: {} });
+      if (!graph.has(id)) graph.create({ id, type: 'main', seed: options.getWorld().progress217?.generation ? maps.seedFor(options.getWorld().mapRegistry.worldSeed,id) : 1041 + zone, legacy: { zone }, state: {} });
       return id;
     }
     function capture(zone = options.getWorld().zone) {

@@ -1,0 +1,13 @@
+# VAELKOR 203 – Durchgehender Grünwaldfluss und Ufer
+
+Der erste Grünwaldabschnitt vor der Wüste besitzt auf seinen vertikalen Hauptkarten einen durchgängigen Nord-Süd-Fluss. Gemeinsame Weltgrenzen bestimmen dessen Anschlüsse; Kurven berücksichtigen Gebäude mit den tatsächlichen Vorlagenmaßen sowie Truhen, Heilpunkte, Questobjekte und den Spieler. Pro Karte gibt es genau eine zusammenhängende Querbrücke. Seitenkarten, Startstadt und andere Biome behalten ihre bisherigen Landschaften.
+
+Sand- und Schilfufer sind begehbare Begegnungsfelder und verwenden die vorhandene Kampfauslösung einschließlich Reittier-/Abstandsregeln. Der 16-Pixel-Baukasten bietet 132 Teile: 128 Sand-/Schilfvarianten für die 16 Uferanschlüsse und vier Brückenteile. Varianten enthalten grünes Schilf, Rohrkolben, trockenere Halme und Blüten. Der Atlas verwendet echtes Alpha statt Greenscreen. Der Spielrenderer verwendet denselben Pixelgenerator; die Darstellung wird mit dem vorhandenen Gelände-Cache vorbereitet und nicht pro Frame neu berechnet.
+
+Gespeicherte Flussläufe bleiben beim Laden und bei Abstechern erhalten. Alte Karten werden ohne Versetzen von Gebäuden, Beute, Heilpunkten oder Questgegenständen nachgerüstet. Sollte ein alter Spielstand unmittelbar im neu entstehenden Wasser stehen, wird der Spieler auf das nächste sichere Ufer gesetzt. Normale gespeicherte Positionen bleiben erhalten. Fehlerhafte neue Flussmetadaten werden nicht ungeprüft übernommen.
+
+Die Kreaturen bleiben unverändert positioniert. Ein zusätzlicher, eng begrenzter SVG-Farbfilter entfernt helle blaue Sockelreste am unteren Bildrand. Die bestehenden Körper-, Fuß-, Shiny- und Ankerprüfungen bleiben erhalten; Originalbilder werden nicht geändert. Menüporträts behalten ihre bisherige Darstellung.
+
+Standortboni sind in diesem Patch NICHT aktiv. Die beigefügte Tabelle ist ein Vorschlag mit ±5/10 Prozent auf verursachten Schaden. Beide Seiten sollen dieselben Regeln erhalten; nicht genannte Elemente bleiben neutral. LP, Energie, Geschwindigkeit, Heilung und Schild ändern sich nicht. Maßgeblich wäre die Auslösekachel der Begegnung, nicht eine Position nach der Kampfumschaltung. Nachtvarianten der Kampfhintergründe werden später aus den vom Nutzer gelieferten Tagesvorlagen abgeleitet. Die Startstadt erhält ein eigenes neutrales Motiv. Drachen bleiben im ersten Vorschlag neutral.
+
+Prüfung: deterministische Flussanschlüsse über 300 Welt-Startwerte, tatsächliche Kartenübergänge und Begegnungen, alte Spielstände mit Moonshine/Heilpunkten, zwei seltene Zelt-Konstellationen und sichere Wiederherstellung an der Kartengrenze. Native Canvas/SVG dient der Pixel- und Darstellungskontrolle; keine Smartphone-/Browser-GPU-Prüfung verfügbar.

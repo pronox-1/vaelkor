@@ -1,0 +1,117 @@
+{
+  "version": 210,
+  "items": [
+    {
+      "id": "blueCrystal",
+      "source": "VAELKOR_Hoehle_Bild_2.png",
+      "rect": [
+        20,
+        20,
+        185,
+        190
+      ],
+      "size": [
+        140,
+        148
+      ]
+    },
+    {
+      "id": "amethyst",
+      "source": "VAELKOR_Hoehle_Bild_2.png",
+      "rect": [
+        190,
+        35,
+        338,
+        189
+      ],
+      "size": [
+        124,
+        136
+      ]
+    },
+    {
+      "id": "rubyCrystal",
+      "source": "VAELKOR_Hoehle_Bild_2.png",
+      "rect": [
+        341,
+        40,
+        483,
+        189
+      ],
+      "size": [
+        122,
+        131
+      ]
+    },
+    {
+      "id": "emeraldCrystal",
+      "source": "VAELKOR_Hoehle_Bild_2.png",
+      "rect": [
+        484,
+        42,
+        616,
+        189
+      ],
+      "size": [
+        114,
+        126
+      ]
+    },
+    {
+      "id": "goldCrystal",
+      "source": "VAELKOR_Hoehle_Bild_2.png",
+      "rect": [
+        617,
+        45,
+        740,
+        184
+      ],
+      "size": [
+        103,
+        123
+      ]
+    },
+    {
+      "id": "crystalOre",
+      "source": "VAELKOR_Hoehle_Bild_2.png",
+      "rect": [
+        465,
+        213,
+        607,
+        338
+      ],
+      "size": [
+        133,
+        114
+      ]
+    },
+    {
+      "id": "goldOre",
+      "source": "VAELKOR_Hoehle_Bild_2.png",
+      "rect": [
+        608,
+        220,
+        743,
+        337
+      ],
+      "size": [
+        128,
+        107
+      ]
+    },
+    {
+      "id": "ironOre",
+      "source": "VAELKOR_Hoehle_Bild_2.png",
+      "rect": [
+        875,
+        239,
+        1007,
+        337
+      ],
+      "size": [
+        127,
+        82
+      ]
+    }
+  ]
+}

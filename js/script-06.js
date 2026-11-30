@@ -8,10 +8,10 @@ const overlay=document.getElementById('fusionOverlay');
 if(!nav||!world||!team||!overlay)return;
 const home=document.createElement('section');home.id='vkHome';home.className='hidden';
 home.innerHTML='<div class="panel"><h2>🏠 Startseite</h2><p class="muted">Deine Abenteuer, Einrichtungen und Spielbereiche an einem Ort.</p><div class="vkHomeGrid">'+
-[['shop','🛍️ Shop'],['guide','📖 Monsterbuch'],['base','🏡 Basis'],['quests','🏆 Quests'],['help','❔ Hilfe & Tutorials'],['adventure','🧭 Dein Abenteuer']].map(([id,label])=>'<button class="vkHomeTile" data-vkhome="'+id+'">'+label+'</button>').join('')+'</div></div>';
+[['shop','🛍️ Shop'],['guide','📖 Monsterbuch'],['quests','🏆 Quests'],['help','❔ Hilfe & Tutorials'],['adventure','🧭 Dein Abenteuer']].map(([id,label])=>'<button class="vkHomeTile" data-vkhome="'+id+'">'+label+'</button>').join('')+'</div></div>';
 world.before(home);
 const adventure=world.querySelector('aside.panel');
-if(adventure){adventure.id='vkAdventurePanel';home.appendChild(adventure)}
+if(adventure){adventure.id='vkAdventurePanel';home.appendChild(adventure);for(const id of ['travelControls','healbutton']){const el=adventure.querySelector('#'+id);if(el)el.hidden=true;}}
 const deckSwitch=document.createElement('div');deckSwitch.id='vkDeckSwitch';deckSwitch.hidden=true;
 deckSwitch.innerHTML='<button data-vkdeck="deck">🃏 Deck</button><button data-vkdeck="collection">📚 Karten</button>';
 document.body.appendChild(deckSwitch);
@@ -20,6 +20,7 @@ let main='home';
 const sections=['world','team','shop','breeding','guide','base','quests','help','vkHome'];
 function hideFusion(){if(typeof fusionBattle!=='undefined'&&fusionBattle)return;overlay.hidden=true}
 function showSection(id){
+ if(id==='base')id='vkHome';
  hideFusion();
  sections.forEach(k=>{const el=document.getElementById(k);if(el)el.classList.toggle('hidden',k!==id)});
  if(typeof stopHeldMovement==='function')stopHeldMovement();
