@@ -43,7 +43,7 @@
 (function(r,f){const a=f();if(typeof module==='object'&&module.exports)module.exports=a;else r.VaelkorProgressRules217=a;})(globalThis,()=>{
  const clone=v=>JSON.parse(JSON.stringify(v)),num=(v,f=0)=>Number.isFinite(Number(v))?Number(v):f;
  const xpNeed=level=>{const n=Math.max(1,Math.floor(num(level,1)));return Math.ceil(20*n+n*Math.max(0,n-10)/2);};
- function highest(d){return Math.max(1,Math.floor(num(d.zone,1)),Math.floor(num(d.maxZone,1)),...Object.keys(d.clearedZones||{}).filter(k=>d.clearedZones[k]).map(Number).filter(n=>Number.isSafeInteger(n)&&n>0));}
+ function highest(d){let result=1;const take=v=>{const n=Math.floor(num(v));if(Number.isSafeInteger(n)&&n>result)result=n;};take(d.zone);take(d.maxZone);for(const[k,v]of Object.entries(d.clearedZones||{}))if(v)take(k);for(const[id,record]of Object.entries(d.mapRegistry?.maps||{})){const m=/^main:([1-9][0-9]*)$/.exec(id);if(m&&record?.state?.scene)take(m[1]);}return result;}
  function mean(d,zone=highest(d)){const z=Math.max(1,Math.floor(num(zone,1))),offset=d.progress217?.version===1?Math.max(0,num(d.progress217.startLevel,1)-1):Math.max(0,num(d.prestige))*8;return Math.max(1,z-1)+offset;}
  function encounter(d,zone,kind='wild',roll=1){const base=mean(d,zone);if(kind==='legendary')return Math.max(1,base+5);if(kind==='trainer')return Math.max(1,base+2);return Math.max(1,base+(num(roll,1)===0?-1:num(roll,1)===4?1:0));}
  function gold(d,amount){return Math.max(0,Math.floor(Math.max(0,num(amount))*(1+Math.max(0,num(d.progress217?.goldBonusPct))/100)));}
@@ -55,6 +55,8 @@
   w.mapRegistry={version:1,worldSeed:seed,maps:{}};w.wildlandsLegacyFrontier=0;w.vkMapId='main:1';w.vkWorldX=15.5;w.vkWorldY=26.5;w.vkWorldFromTop=false;w.x=12;w.y=26;w.fountainCities104={'1':true};w.fountainTravelVersion104=104;delete w.lastHeal188;
   w.npc134=w.npc134||{};w.npc134.quests={};w.npc134.harvested={};w.npc149={version:1,quests:{},duels:{},guests:[],duelWins:0,revision:0};
   if(mode==='legendary'){
+   w.equipment245={rod:false};
+   if(w.playerHome234)w.playerHome234={version:1,items:{}};
    const parents=(w.breedingJob?.parents||[]).map(x=>x.monster||x).filter(x=>x?.uid&&x.id);w.team=w.team||[];w.storage=w.storage||[];for(const m of parents)if(![...w.team,...w.storage].some(x=>String(x.uid)===String(m.uid)))(w.team.length<4?w.team:w.storage).push(m);w.breedingJob=null;w.lastBreed='';
    for(const m of [...w.team,...w.storage]){m.lv=1;m.xp=0;for(const k of transient)delete m[k];m.hp=1;if(typeof options.maxhp==='function')m.hp=Math.max(1,options.maxhp(m));}
    for(const k of ['spheres','megaSpheres','hyperSpheres','potions','premium','megaPotions','teamPotions','teleporters'])w[k]=0;w.stones={};w.expPotions={small:0,medium:0,large:0};w.npc134.items={berries:0,stones:0,moonshine:0,discounts:0};w.npc134.minerals210={};if(p.loseGold)w.coins=0;if(p.loseMounts)w.mounts150={version:153,owned:{},active:null,selected:null,riding:false};
@@ -63,6 +65,26 @@
   return{world:w,preview:p};
  }
  return{version:1,xpNeed,highest,mean,encounter,gold,preview,reset};
+});
+
+;
+;
+/* js/progression/home-rules.js */
+/* One persistent account wardrobe and one run-aware home chest; no second inventory. */
+(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.VaelkorHomeRules234=api;})(globalThis,function(){
+ const FREE=Object.freeze(['adventurer','scout']),SKINS=Object.freeze(['adventurer','scout','brawler','knight','mage','ranger','scholar','engineer','chef','witch','monk','prince']),PRICE=1000;
+ const base=[['premium','Premium-Sphäre'],['spheres','Monstersphäre'],['megaSpheres','Mega-Seelenstein'],['hyperSpheres','Hyper-Seelenstein'],['potions','Heiltrank'],['megaPotions','Mega-Heiltrank'],['teamPotions','Team-Heiltrank'],['teleporters','Teleportstein'],['expPotions.small','EXP-Trank · klein'],['expPotions.medium','EXP-Trank · mittel'],['expPotions.large','EXP-Trank · groß'],['npc134.items.berries','Beere'],['npc134.items.stones','Gesammelter Stein'],['npc134.items.moonshine','Moonshine'],['npc134.items.discounts','Zucht-Rabattkarte']];
+ const elements=['Feuer','Wasser','Natur','Blitz','Eis','Dunkel','Licht','Geist','Stein','Luft','Gift','Stahl','Drache','Psycho','Neutral'];
+ const count=n=>Number.isSafeInteger(n)&&n>=0?n:0;
+ function init(d,options={}){if(!d.account234||d.account234.version!==1){const skins=Object.fromEntries(FREE.map(id=>[id,true]));if(SKINS.includes(d.heroStyle)){const old=options.legacyPolicy==='current'?[d.heroStyle]:SKINS;for(const id of old)skins[id]=true;}d.account234={version:1,skins};}if(!d.account234.skins||typeof d.account234.skins!=='object'||Array.isArray(d.account234.skins))d.account234.skins={};for(const id of FREE)d.account234.skins[id]=true;if(!d.playerHome234||typeof d.playerHome234!=='object'||Array.isArray(d.playerHome234))d.playerHome234={version:1,items:{}};if(!d.playerHome234.items||typeof d.playerHome234.items!=='object'||Array.isArray(d.playerHome234.items))d.playerHome234.items={};return d.account234;}
+ function owns(d,id){init(d);return SKINS.includes(id)&&d.account234.skins[id]===true;}
+ function buy(d,id,price=PRICE){init(d);if(!SKINS.includes(id))return{ok:false,reason:'unknown'};if(owns(d,id))return{ok:true,paid:0};if(!Number.isSafeInteger(price)||price<0||!Number.isSafeInteger(d.coins)||d.coins<price)return{ok:false,reason:'gold'};d.coins-=price;d.account234.skins[id]=true;return{ok:true,paid:price};}
+ function catalog(minerals={}){return [...base,...elements.map(e=>['stones.'+e,e+'-Evolutionsstein']),...Object.entries(minerals).filter(([id])=>/^[a-zA-Z0-9_-]+$/.test(id)).map(([id,m])=>['npc134.minerals210.'+id,m.name||m.label||id])].map(([key,name])=>({key,name}));}
+ function read(d,key){const path=key.split('.');let v=d;for(const k of path)v=v?.[k];return count(v);}
+ function write(d,key,n){const parts=key.split('.');let o=d;for(const k of parts.slice(0,-1)){if(!o[k]||typeof o[k]!=='object'||Array.isArray(o[k]))o[k]={};o=o[k];}o[parts.at(-1)]=n;}
+ function transfer(d,key,n,direction,minerals={}){init(d);if(!catalog(minerals).some(c=>c.key===key)||!Number.isSafeInteger(n)||n<=0||!['deposit','withdraw'].includes(direction))return false;const carried=read(d,key),stored=count(d.playerHome234.items[key]);if(direction==='deposit'){if(carried<n||!Number.isSafeInteger(stored+n))return false;write(d,key,carried-n);d.playerHome234.items[key]=stored+n;}else{if(stored<n||!Number.isSafeInteger(carried+n))return false;write(d,key,carried+n);if(stored===n)delete d.playerHome234.items[key];else d.playerHome234.items[key]=stored-n;}return true;}
+ function brew(d,n=1){init(d);if(!Number.isSafeInteger(n)||n<1||n>Math.floor(Number.MAX_SAFE_INTEGER/10))return false;const berries=read(d,'npc134.items.berries'),potions=read(d,'potions');if(berries<10*n||!Number.isSafeInteger(potions+n))return false;write(d,'npc134.items.berries',berries-10*n);write(d,'potions',potions+n);return true;}
+ return Object.freeze({FREE,SKINS,PRICE,init,owns,buy,catalog,read,transfer,brew});
 });
 
 ;

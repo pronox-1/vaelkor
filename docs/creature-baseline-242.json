@@ -1,0 +1,65 @@
+{
+  "creature021": {
+    "name": "Funkenfink",
+    "sourceFacesLeft": false,
+    "artVersion": 237,
+    "normal": {
+      "url": "assets/creatures-237/creature021-normal.webp",
+      "width": 362,
+      "height": 339,
+      "groundX": 0.5,
+      "groundY": 0.958702,
+      "pedestalDetected": false
+    },
+    "shiny": {
+      "url": "assets/creatures-237/creature021-shiny.webp",
+      "width": 362,
+      "height": 340,
+      "groundX": 0.5,
+      "groundY": 0.958824,
+      "pedestalDetected": false
+    }
+  },
+  "catalog-018": {
+    "name": "Strahlub",
+    "sourceFacesLeft": false,
+    "artVersion": 237,
+    "normal": {
+      "url": "assets/creatures-237/catalog-018-normal.webp",
+      "width": 382,
+      "height": 368,
+      "groundX": 0.5,
+      "groundY": 0.961957,
+      "pedestalDetected": false
+    },
+    "shiny": {
+      "url": "assets/creatures-237/catalog-018-shiny.webp",
+      "width": 383,
+      "height": 368,
+      "groundX": 0.5,
+      "groundY": 0.961957,
+      "pedestalDetected": false
+    }
+  },
+  "creature067": {
+    "name": "Bl\u00fctenfalk",
+    "sourceFacesLeft": false,
+    "artVersion": 237,
+    "normal": {
+      "url": "assets/creatures-237/creature067-normal.webp",
+      "width": 381,
+      "height": 347,
+      "groundX": 0.5,
+      "groundY": 0.959654,
+      "pedestalDetected": false
+    },
+    "shiny": {
+      "url": "assets/creatures-237/creature067-shiny.webp",
+      "width": 384,
+      "height": 347,
+      "groundX": 0.5,
+      "groundY": 0.959654,
+      "pedestalDetected": false
+    }
+  }
+}

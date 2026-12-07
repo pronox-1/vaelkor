@@ -1,0 +1,4872 @@
+[
+  {
+    "id": "sprig",
+    "name": "Lavadrill",
+    "type": "Feuer",
+    "animal": "Gürteltier",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 1,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "desert"
+    ]
+  },
+  {
+    "id": "bloom",
+    "name": "Aschling",
+    "type": "Feuer",
+    "animal": "Schwein",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "desert"
+    ]
+  },
+  {
+    "id": "cinder",
+    "name": "Ignifex",
+    "type": "Feuer",
+    "animal": "Vogel",
+    "base": 34,
+    "atk": 12,
+    "def": 5,
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "desert"
+    ]
+  },
+  {
+    "id": "vulcar",
+    "name": "Magmahorn",
+    "type": "Feuer",
+    "animal": "Nashorn",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 4,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "desert"
+    ]
+  },
+  {
+    "id": "bubble",
+    "name": "Vulkanit",
+    "type": "Feuer",
+    "animal": "Golem",
+    "base": 34,
+    "atk": 12,
+    "def": 5,
+    "rarity": 5,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "desert"
+    ]
+  },
+  {
+    "id": "tidalon",
+    "name": "Korallin",
+    "type": "Wasser",
+    "animal": "Axolotl",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 1,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ]
+  },
+  {
+    "id": "moth",
+    "name": "Tiefenlurch",
+    "type": "Wasser",
+    "animal": "Anglerfisch",
+    "base": 36,
+    "atk": 13,
+    "def": 12,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ]
+  },
+  {
+    "id": "luna",
+    "name": "Perlora",
+    "type": "Wasser",
+    "animal": "Muschel",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ]
+  },
+  {
+    "id": "rock",
+    "name": "Krakulon",
+    "type": "Wasser",
+    "animal": "Oktopus",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 4,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ]
+  },
+  {
+    "id": "golem",
+    "name": "Sirenox",
+    "type": "Wasser",
+    "animal": "Seepferdchen",
+    "base": 34,
+    "atk": 12,
+    "def": 5,
+    "rarity": 5,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ]
+  },
+  {
+    "id": "volt",
+    "name": "Rankling",
+    "type": "Natur",
+    "animal": "Pflanze",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 1,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "jungle"
+    ]
+  },
+  {
+    "id": "storm",
+    "name": "Bamburon",
+    "type": "Natur",
+    "animal": "Panda",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle"
+    ]
+  },
+  {
+    "id": "ghost",
+    "name": "Mosselix",
+    "type": "Natur",
+    "animal": "Golem",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle"
+    ]
+  },
+  {
+    "id": "creature013",
+    "name": "Dornenix",
+    "type": "Natur",
+    "animal": "Igel",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 4,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle"
+    ]
+  },
+  {
+    "id": "creature014",
+    "name": "Baumant",
+    "type": "Natur",
+    "animal": "Baum",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 5,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "jungle"
+    ]
+  },
+  {
+    "id": "creature020",
+    "name": "Voltmaul",
+    "type": "Blitz",
+    "animal": "Wolf",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 1,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ]
+  },
+  {
+    "id": "creature021",
+    "name": "Funkenfink",
+    "type": "Blitz",
+    "animal": "Vogel",
+    "base": 36,
+    "atk": 13,
+    "def": 12,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ]
+  },
+  {
+    "id": "creature022",
+    "name": "Ladungar",
+    "type": "Blitz",
+    "animal": "Gürteltier",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ]
+  },
+  {
+    "id": "creature023",
+    "name": "Stromant",
+    "type": "Blitz",
+    "animal": "Wolke",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 4,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ]
+  },
+  {
+    "id": "creature024",
+    "name": "Thundoran",
+    "type": "Blitz",
+    "animal": "Hirsch",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 5,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ]
+  },
+  {
+    "id": "creature025",
+    "name": "Frostlott",
+    "type": "Eis",
+    "animal": "Axolotl",
+    "base": 38,
+    "atk": 14,
+    "def": 13,
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "snow"
+    ]
+  },
+  {
+    "id": "creature026",
+    "name": "Eiszahn",
+    "type": "Eis",
+    "animal": "Wolf",
+    "base": 36,
+    "atk": 13,
+    "def": 6,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "snow"
+    ]
+  },
+  {
+    "id": "creature027",
+    "name": "Polarbäron",
+    "type": "Eis",
+    "animal": "Bär",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "snow"
+    ]
+  },
+  {
+    "id": "creature028",
+    "name": "Glazirol",
+    "type": "Eis",
+    "animal": "Schnecke",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 4,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "snow"
+    ]
+  },
+  {
+    "id": "creature029",
+    "name": "Schneegroll",
+    "type": "Eis",
+    "animal": "Yeti",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 5,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "snow"
+    ]
+  },
+  {
+    "id": "creature030",
+    "name": "Säureschnecke",
+    "type": "Gift",
+    "animal": "Schnecke",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ]
+  },
+  {
+    "id": "creature031",
+    "name": "Gifthorn",
+    "type": "Gift",
+    "animal": "Käfer",
+    "base": 36,
+    "atk": 13,
+    "def": 6,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ]
+  },
+  {
+    "id": "creature032",
+    "name": "Toxinelf",
+    "type": "Gift",
+    "animal": "Fledermaus",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ]
+  },
+  {
+    "id": "creature033",
+    "name": "Nebeldrache",
+    "type": "Gift",
+    "animal": "Drache",
+    "base": 34,
+    "atk": 12,
+    "def": 5,
+    "rarity": 4,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ]
+  },
+  {
+    "id": "creature034",
+    "name": "Sporenwächter",
+    "type": "Gift",
+    "animal": "Pilz",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 5,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ]
+  },
+  {
+    "id": "creature040",
+    "name": "Nachtluchs",
+    "type": "Dunkel",
+    "animal": "Luchs",
+    "base": 38,
+    "atk": 14,
+    "def": 13,
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "creature041",
+    "name": "Schattenfalter",
+    "type": "Dunkel",
+    "animal": "Schmetterling",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "creature042",
+    "name": "Dunkelhirsch",
+    "type": "Dunkel",
+    "animal": "Hirsch",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "creature043",
+    "name": "Grimmtatz",
+    "type": "Dunkel",
+    "animal": "Bär",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 4,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "creature044",
+    "name": "Eklipsor",
+    "type": "Dunkel",
+    "animal": "Schlange",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 5,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "creature045",
+    "name": "Sonnenhase",
+    "type": "Licht",
+    "animal": "Kaninchen",
+    "base": 38,
+    "atk": 14,
+    "def": 7,
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "desert",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "creature046",
+    "name": "Lichtmotte",
+    "type": "Licht",
+    "animal": "Motte",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "desert",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "creature047",
+    "name": "Strahlix",
+    "type": "Licht",
+    "animal": "Fuchs",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "desert",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "creature048",
+    "name": "Heilor",
+    "type": "Licht",
+    "animal": "Engel",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 4,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "desert",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "creature049",
+    "name": "Lumidrak",
+    "type": "Licht",
+    "animal": "Drache",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 5,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "desert",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "creature050",
+    "name": "Geistling",
+    "type": "Geist",
+    "animal": "Geist",
+    "base": 38,
+    "atk": 14,
+    "def": 13,
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "creature051",
+    "name": "Wisperon",
+    "type": "Geist",
+    "animal": "Flamme",
+    "base": 36,
+    "atk": 13,
+    "def": 12,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "creature052",
+    "name": "Phanturo",
+    "type": "Geist",
+    "animal": "Phantom",
+    "base": 34,
+    "atk": 12,
+    "def": 5,
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "creature053",
+    "name": "Seelenfuchs",
+    "type": "Geist",
+    "animal": "Fuchs",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 4,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "creature054",
+    "name": "Banshira",
+    "type": "Geist",
+    "animal": "Pferd",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 5,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "creature060",
+    "name": "Drakling",
+    "type": "Drache",
+    "animal": "Drache",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "jungle"
+    ]
+  },
+  {
+    "id": "creature061",
+    "name": "Schuppenor",
+    "type": "Drache",
+    "animal": "Drache",
+    "base": 36,
+    "atk": 13,
+    "def": 12,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "jungle"
+    ]
+  },
+  {
+    "id": "creature062",
+    "name": "Flugdrossel",
+    "type": "Drache",
+    "animal": "Drache",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "jungle"
+    ]
+  },
+  {
+    "id": "creature063",
+    "name": "Wyvernix",
+    "type": "Drache",
+    "animal": "Wyvern",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 4,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "jungle"
+    ]
+  },
+  {
+    "id": "creature064",
+    "name": "Kaiserdrache",
+    "type": "Drache",
+    "animal": "Drache",
+    "base": 34,
+    "atk": 12,
+    "def": 5,
+    "rarity": 5,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "jungle"
+    ]
+  },
+  {
+    "id": "creature065",
+    "name": "Pilzling",
+    "type": "Natur",
+    "animal": "Pilz",
+    "base": 38,
+    "atk": 14,
+    "def": 13,
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "jungle"
+    ]
+  },
+  {
+    "id": "creature066",
+    "name": "Spirawurzel",
+    "type": "Natur",
+    "animal": "Schlange",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle"
+    ]
+  },
+  {
+    "id": "creature067",
+    "name": "Blütenfalk",
+    "type": "Natur",
+    "animal": "Vogel",
+    "base": 34,
+    "atk": 12,
+    "def": 5,
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "jungle"
+    ]
+  },
+  {
+    "id": "creature068",
+    "name": "Lotuson",
+    "type": "Natur",
+    "animal": "Lotus",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 4,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle"
+    ]
+  },
+  {
+    "id": "creature069",
+    "name": "Rafflesia",
+    "type": "Natur",
+    "animal": "Blume",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 5,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "jungle"
+    ]
+  },
+  {
+    "id": "creature070",
+    "name": "Wildfang",
+    "type": "Neutral",
+    "animal": "Wildschwein",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ]
+  },
+  {
+    "id": "creature071",
+    "name": "Steppenwolf",
+    "type": "Neutral",
+    "animal": "Wolf",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ]
+  },
+  {
+    "id": "creature072",
+    "name": "Säbelzahn",
+    "type": "Neutral",
+    "animal": "Tiger",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ]
+  },
+  {
+    "id": "creature073",
+    "name": "Mammuntis",
+    "type": "Neutral",
+    "animal": "Mammut",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 4,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ]
+  },
+  {
+    "id": "creature074",
+    "name": "Bisonox",
+    "type": "Neutral",
+    "animal": "Bison",
+    "base": 34,
+    "atk": 12,
+    "def": 5,
+    "rarity": 5,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ]
+  },
+  {
+    "id": "catalog-017",
+    "name": "Volteron",
+    "type": "Blitz",
+    "animal": "Wolf",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ]
+  },
+  {
+    "id": "catalog-018",
+    "name": "Strahlub",
+    "type": "Blitz",
+    "animal": "Vogel",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ]
+  },
+  {
+    "id": "catalog-019",
+    "name": "Elektrodrache",
+    "type": "Blitz",
+    "animal": "Drache",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ]
+  },
+  {
+    "id": "catalog-020",
+    "name": "Kiestlon",
+    "type": "Stein",
+    "animal": "Kristallgolem",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ]
+  },
+  {
+    "id": "catalog-021",
+    "name": "Granitron",
+    "type": "Stein",
+    "animal": "Golem",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ]
+  },
+  {
+    "id": "catalog-022",
+    "name": "Erdbard",
+    "type": "Stein",
+    "animal": "Dachs",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ]
+  },
+  {
+    "id": "catalog-023",
+    "name": "Bergolo",
+    "type": "Stein",
+    "animal": "Steingolem",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ]
+  },
+  {
+    "id": "catalog-024",
+    "name": "Obsidrake",
+    "type": "Stein",
+    "animal": "Kristalldrache",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ]
+  },
+  {
+    "id": "catalog-025",
+    "name": "Luftling",
+    "type": "Luft",
+    "animal": "Vogel",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ]
+  },
+  {
+    "id": "catalog-026",
+    "name": "Sturmkauz",
+    "type": "Luft",
+    "animal": "Eule",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ]
+  },
+  {
+    "id": "catalog-027",
+    "name": "Windleon",
+    "type": "Luft",
+    "animal": "Wolf",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ]
+  },
+  {
+    "id": "catalog-028",
+    "name": "Zyklor",
+    "type": "Luft",
+    "animal": "Wirbelwind",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ]
+  },
+  {
+    "id": "catalog-029",
+    "name": "Aerosaur",
+    "type": "Luft",
+    "animal": "Winddrache",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ]
+  },
+  {
+    "id": "catalog-030",
+    "name": "Frostfur",
+    "type": "Eis",
+    "animal": "Fuchs",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "snow"
+    ]
+  },
+  {
+    "id": "catalog-031",
+    "name": "Eisling",
+    "type": "Eis",
+    "animal": "Pinguin",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "snow"
+    ]
+  },
+  {
+    "id": "catalog-032",
+    "name": "Glacior",
+    "type": "Eis",
+    "animal": "Krokodil",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "snow"
+    ]
+  },
+  {
+    "id": "catalog-033",
+    "name": "Schneebär",
+    "type": "Eis",
+    "animal": "Bär",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "snow"
+    ]
+  },
+  {
+    "id": "catalog-034",
+    "name": "Eisdrake",
+    "type": "Eis",
+    "animal": "Eisdrache",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "snow"
+    ]
+  },
+  {
+    "id": "catalog-035",
+    "name": "Giftling",
+    "type": "Gift",
+    "animal": "Schlange",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ]
+  },
+  {
+    "id": "catalog-036",
+    "name": "Toxinor",
+    "type": "Gift",
+    "animal": "Igel",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ]
+  },
+  {
+    "id": "catalog-037",
+    "name": "Sporox",
+    "type": "Gift",
+    "animal": "Fledermaus",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ]
+  },
+  {
+    "id": "catalog-038",
+    "name": "Nebelwurm",
+    "type": "Gift",
+    "animal": "Skorpion",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ]
+  },
+  {
+    "id": "catalog-039",
+    "name": "Venomdrake",
+    "type": "Gift",
+    "animal": "Pilzqualle",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ]
+  },
+  {
+    "id": "catalog-040",
+    "name": "Schattenkat",
+    "type": "Dunkel",
+    "animal": "Katze",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "catalog-041",
+    "name": "Nachtmahr",
+    "type": "Dunkel",
+    "animal": "Drache",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "catalog-042",
+    "name": "Neblur",
+    "type": "Dunkel",
+    "animal": "Phantom",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "catalog-043",
+    "name": "Dunkelvex",
+    "type": "Dunkel",
+    "animal": "Wolf",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "catalog-044",
+    "name": "Abyssion",
+    "type": "Dunkel",
+    "animal": "Oktopus",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "catalog-045",
+    "name": "Psionix",
+    "type": "Psycho",
+    "animal": "Auge",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ]
+  },
+  {
+    "id": "catalog-046",
+    "name": "Mentulo",
+    "type": "Psycho",
+    "animal": "Fuchs",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ]
+  },
+  {
+    "id": "catalog-047",
+    "name": "Orakul",
+    "type": "Psycho",
+    "animal": "Eule",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ]
+  },
+  {
+    "id": "catalog-048",
+    "name": "Gedankor",
+    "type": "Psycho",
+    "animal": "Meditierender Wächter",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ]
+  },
+  {
+    "id": "catalog-049",
+    "name": "Arkanion",
+    "type": "Psycho",
+    "animal": "Hirsch",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ]
+  },
+  {
+    "id": "catalog-050",
+    "name": "Lichtling",
+    "type": "Licht",
+    "animal": "Lichtwesen",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "desert",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "catalog-051",
+    "name": "Strahlhirsch",
+    "type": "Licht",
+    "animal": "Hirsch",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "desert",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "catalog-052",
+    "name": "Auralis",
+    "type": "Licht",
+    "animal": "Fuchs",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "desert",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "catalog-053",
+    "name": "Luminox",
+    "type": "Licht",
+    "animal": "Flügelfuchs",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "desert",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "catalog-054",
+    "name": "Solarion",
+    "type": "Licht",
+    "animal": "Löwe",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "desert",
+      "mushroom"
+    ]
+  },
+  {
+    "id": "catalog-055",
+    "name": "Mechanor",
+    "type": "Stahl",
+    "animal": "Maschine",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "desert"
+    ]
+  },
+  {
+    "id": "exp80-1-1-1",
+    "name": "Floralhirsch",
+    "type": "Natur",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-1-2",
+    "name": "Runenwächter",
+    "type": "Stein",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 13,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-1-3",
+    "name": "Aquaglim",
+    "type": "Wasser",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-1-4",
+    "name": "Feuerschweif",
+    "type": "Feuer",
+    "animal": "Fabelwesen",
+    "base": 36,
+    "atk": 13,
+    "def": 6,
+    "rarity": 4,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-1-5",
+    "name": "Schattenluchs",
+    "type": "Dunkel",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 7,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "striker",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-2-1",
+    "name": "Inselkröte",
+    "type": "Wasser",
+    "animal": "Fabelwesen",
+    "base": 40,
+    "atk": 15,
+    "def": 14,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-2-2",
+    "name": "Blütenelfe",
+    "type": "Natur",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-2-3",
+    "name": "Wüstwyrm",
+    "type": "Stein",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 7,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "striker",
+    "habitats": [
+      "desert"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-2-4",
+    "name": "Donnerfalk",
+    "type": "Blitz",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 7,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-2-5",
+    "name": "Seelenhund",
+    "type": "Geist",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-3-1",
+    "name": "Tiefenwyrm",
+    "type": "Wasser",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 7,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "striker",
+    "habitats": [
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-3-2",
+    "name": "Kristallhirsch",
+    "type": "Eis",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-3-3",
+    "name": "Magmawächter",
+    "type": "Feuer",
+    "animal": "Fabelwesen",
+    "base": 40,
+    "atk": 15,
+    "def": 14,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "guardian",
+    "habitats": [
+      "volcano"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-3-4",
+    "name": "Giftspringer",
+    "type": "Gift",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-3-5",
+    "name": "Eisuhu",
+    "type": "Eis",
+    "animal": "Fabelwesen",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 4,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-4-1",
+    "name": "Waldkoloss",
+    "type": "Natur",
+    "animal": "Fabelwesen",
+    "base": 40,
+    "atk": 15,
+    "def": 14,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-4-2",
+    "name": "Lumiblüte",
+    "type": "Licht",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "desert",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-4-3",
+    "name": "Mechanuhu",
+    "type": "Stahl",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-4-4",
+    "name": "Chronolin",
+    "type": "Psycho",
+    "animal": "Fabelwesen",
+    "base": 40,
+    "atk": 15,
+    "def": 10,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "balanced",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-4-5",
+    "name": "Sternenkatze",
+    "type": "Psycho",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-5-1",
+    "name": "Schatzmimik",
+    "type": "Dunkel",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-5-2",
+    "name": "Korallendrache",
+    "type": "Wasser",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-5-3",
+    "name": "Sturmgeist",
+    "type": "Luft",
+    "animal": "Fabelwesen",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 4,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-5-4",
+    "name": "Kitsunara",
+    "type": "Geist",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-5-5",
+    "name": "Steinhase",
+    "type": "Stein",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-6-1",
+    "name": "Nachtwanderer",
+    "type": "Geist",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-6-2",
+    "name": "Pilzkoloss",
+    "type": "Gift",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 13,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-6-3",
+    "name": "Regenbogenphönix",
+    "type": "Licht",
+    "animal": "Fabelwesen",
+    "base": 42,
+    "atk": 16,
+    "def": 9,
+    "rarity": 0,
+    "rarityTier": "legendary",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-6-4",
+    "name": "Frostbiene",
+    "type": "Eis",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-1-6-5",
+    "name": "Zeitdrache",
+    "type": "Drache",
+    "animal": "Fabelwesen",
+    "base": 42,
+    "atk": 16,
+    "def": 9,
+    "rarity": 0,
+    "rarityTier": "legendary",
+    "role": "striker",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "desert"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 1
+  },
+  {
+    "id": "exp80-2-1-1",
+    "name": "Smaragdgreif",
+    "type": "Natur",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-1-2",
+    "name": "Mondfuchs",
+    "type": "Licht",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "desert",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-1-3",
+    "name": "Donnerstier",
+    "type": "Blitz",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 7,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-1-4",
+    "name": "Kristallkrabbe",
+    "type": "Stein",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 13,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-1-5",
+    "name": "Lavaphönix",
+    "type": "Feuer",
+    "animal": "Fabelwesen",
+    "base": 40,
+    "atk": 15,
+    "def": 8,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "striker",
+    "habitats": [
+      "volcano"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-2-1",
+    "name": "Schattenkrake",
+    "type": "Dunkel",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-2-2",
+    "name": "Tundrawolf",
+    "type": "Eis",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-2-3",
+    "name": "Blätterling",
+    "type": "Natur",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-2-4",
+    "name": "Sturmrabe",
+    "type": "Luft",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 5,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-2-5",
+    "name": "Borealotter",
+    "type": "Eis",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-3-1",
+    "name": "Sonnenspore",
+    "type": "Licht",
+    "animal": "Fabelwesen",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 4,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-3-2",
+    "name": "Tiefenrochen",
+    "type": "Wasser",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-3-3",
+    "name": "Wüstenkäfer",
+    "type": "Stein",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "desert"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-3-4",
+    "name": "Nebelwisp",
+    "type": "Geist",
+    "animal": "Fabelwesen",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 4,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-3-5",
+    "name": "Eisblüte",
+    "type": "Eis",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-4-1",
+    "name": "Korallenlotus",
+    "type": "Wasser",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-4-2",
+    "name": "Zyklonvogel",
+    "type": "Luft",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 7,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-4-3",
+    "name": "Felsbär",
+    "type": "Stein",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 13,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-4-4",
+    "name": "Sonnenmotte",
+    "type": "Licht",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "desert",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-4-5",
+    "name": "Dornschwein",
+    "type": "Natur",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-5-1",
+    "name": "Ätherhirsch",
+    "type": "Licht",
+    "animal": "Fabelwesen",
+    "base": 40,
+    "atk": 15,
+    "def": 10,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-5-2",
+    "name": "Smaragdechse",
+    "type": "Natur",
+    "animal": "Fabelwesen",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 4,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-5-3",
+    "name": "Quellgeist",
+    "type": "Wasser",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-5-4",
+    "name": "Glutlemur",
+    "type": "Feuer",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "volcano"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-5-5",
+    "name": "Sternenqualle",
+    "type": "Psycho",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-6-1",
+    "name": "Peitschenschlange",
+    "type": "Gift",
+    "animal": "Fabelwesen",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 4,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-6-2",
+    "name": "Moosgnom",
+    "type": "Natur",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-6-3",
+    "name": "Polarkröte",
+    "type": "Eis",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-6-4",
+    "name": "Zephyrluchs",
+    "type": "Luft",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 7,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-2-6-5",
+    "name": "Abyssaldrache",
+    "type": "Drache",
+    "animal": "Fabelwesen",
+    "base": 42,
+    "atk": 16,
+    "def": 9,
+    "rarity": 0,
+    "rarityTier": "legendary",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 2
+  },
+  {
+    "id": "exp80-3-1-1",
+    "name": "Frostgreif",
+    "type": "Eis",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 7,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "striker",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-1-2",
+    "name": "Blitzmantis",
+    "type": "Blitz",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 7,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "striker",
+    "habitats": [
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-1-3",
+    "name": "Lavaluchs",
+    "type": "Feuer",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 7,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "striker",
+    "habitats": [
+      "volcano"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-1-4",
+    "name": "Smaragdphiole",
+    "type": "Gift",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-1-5",
+    "name": "Nebelfleder",
+    "type": "Geist",
+    "animal": "Fabelwesen",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 4,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-2-1",
+    "name": "Aquarion",
+    "type": "Wasser",
+    "animal": "Fabelwesen",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 4,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-2-2",
+    "name": "Sandkriecher",
+    "type": "Stein",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "desert"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-2-3",
+    "name": "Polarleuchtwolf",
+    "type": "Eis",
+    "animal": "Fabelwesen",
+    "base": 40,
+    "atk": 15,
+    "def": 10,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "balanced",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-2-4",
+    "name": "Blütennymphe",
+    "type": "Natur",
+    "animal": "Fabelwesen",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 4,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-2-5",
+    "name": "Runendrache",
+    "type": "Drache",
+    "animal": "Fabelwesen",
+    "base": 40,
+    "atk": 15,
+    "def": 8,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-3-1",
+    "name": "Glühkäfer",
+    "type": "Licht",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "desert",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-3-2",
+    "name": "Sumpfkröterich",
+    "type": "Gift",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "swamp"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-3-3",
+    "name": "Echsenblatt",
+    "type": "Natur",
+    "animal": "Fabelwesen",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 4,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-3-4",
+    "name": "Sternhirsch",
+    "type": "Licht",
+    "animal": "Fabelwesen",
+    "base": 40,
+    "atk": 15,
+    "def": 10,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-3-5",
+    "name": "Wellenwächter",
+    "type": "Wasser",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 13,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-4-1",
+    "name": "Venenwurm",
+    "type": "Gift",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 7,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "striker",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-4-2",
+    "name": "Lichtfink",
+    "type": "Licht",
+    "animal": "Fabelwesen",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 4,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "desert",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-4-3",
+    "name": "Schattenranker",
+    "type": "Dunkel",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-4-4",
+    "name": "Eisbeißer",
+    "type": "Eis",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 7,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "striker",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-4-5",
+    "name": "Mondkrabbe",
+    "type": "Psycho",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 13,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-5-1",
+    "name": "Wiesenruh",
+    "type": "Natur",
+    "animal": "Fabelwesen",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 4,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-5-2",
+    "name": "Asteria",
+    "type": "Licht",
+    "animal": "Fabelwesen",
+    "base": 40,
+    "atk": 15,
+    "def": 10,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "desert",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-5-3",
+    "name": "Donnerkröte",
+    "type": "Blitz",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-5-4",
+    "name": "Rubinflügler",
+    "type": "Feuer",
+    "animal": "Fabelwesen",
+    "base": 36,
+    "atk": 13,
+    "def": 6,
+    "rarity": 4,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-5-5",
+    "name": "Seidenschleicher",
+    "type": "Geist",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-6-1",
+    "name": "Geysirgolem",
+    "type": "Wasser",
+    "animal": "Fabelwesen",
+    "base": 40,
+    "atk": 15,
+    "def": 14,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-6-2",
+    "name": "Wurzelwächter",
+    "type": "Natur",
+    "animal": "Fabelwesen",
+    "base": 40,
+    "atk": 15,
+    "def": 14,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-6-3",
+    "name": "Schimmerqualle",
+    "type": "Wasser",
+    "animal": "Fabelwesen",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 4,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-6-4",
+    "name": "Meteorling",
+    "type": "Stein",
+    "animal": "Fabelwesen",
+    "base": 40,
+    "atk": 15,
+    "def": 14,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "guardian",
+    "habitats": [
+      "volcano"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-3-6-5",
+    "name": "Traumfuchs",
+    "type": "Psycho",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 3
+  },
+  {
+    "id": "exp80-4-1-1",
+    "name": "Smaragdfalke",
+    "type": "Natur",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 7,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-1-2",
+    "name": "Runenkäfer",
+    "type": "Stahl",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 13,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-1-3",
+    "name": "Wasserwisp",
+    "type": "Wasser",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-1-4",
+    "name": "Vulkanlöwe",
+    "type": "Feuer",
+    "animal": "Fabelwesen",
+    "base": 40,
+    "atk": 15,
+    "def": 8,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "striker",
+    "habitats": [
+      "volcano"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-1-5",
+    "name": "Sternenroche",
+    "type": "Psycho",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-1-6",
+    "name": "Nebelhirsch",
+    "type": "Geist",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-2-1",
+    "name": "Kristallmolch",
+    "type": "Stein",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-2-2",
+    "name": "Blätterbär",
+    "type": "Natur",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-2-3",
+    "name": "Wüstenfuchs",
+    "type": "Neutral",
+    "animal": "Fabelwesen",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 4,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-2-4",
+    "name": "Donnerkäfer",
+    "type": "Blitz",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-2-5",
+    "name": "Eisgreif",
+    "type": "Eis",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 7,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "striker",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-2-6",
+    "name": "Korallenhirsch",
+    "type": "Wasser",
+    "animal": "Fabelwesen",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 4,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-3-1",
+    "name": "Schattenmotte",
+    "type": "Dunkel",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-3-2",
+    "name": "Sonnenquarz",
+    "type": "Licht",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 13,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "desert"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-3-3",
+    "name": "Flussotter",
+    "type": "Wasser",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-3-4",
+    "name": "Giftorchidee",
+    "type": "Gift",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-3-5",
+    "name": "Sturmschreiter",
+    "type": "Luft",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-3-6",
+    "name": "Mondqualle",
+    "type": "Psycho",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-4-1",
+    "name": "Felskrabbe",
+    "type": "Stein",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 13,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-4-2",
+    "name": "Glutbock",
+    "type": "Feuer",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 5,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "volcano"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-4-3",
+    "name": "Tiefenkrake",
+    "type": "Wasser",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-4-4",
+    "name": "Aetherfalter",
+    "type": "Licht",
+    "animal": "Fabelwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 2,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "mushroom"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-4-5",
+    "name": "Moosdrache",
+    "type": "Natur",
+    "animal": "Fabelwesen",
+    "base": 40,
+    "atk": 15,
+    "def": 10,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-4-6",
+    "name": "Zeitwächter",
+    "type": "Psycho",
+    "animal": "Fabelwesen",
+    "base": 42,
+    "atk": 16,
+    "def": 11,
+    "rarity": 0,
+    "rarityTier": "legendary",
+    "role": "balanced",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "desert"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-5-1",
+    "name": "Regenläufer",
+    "type": "Wasser",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-5-2",
+    "name": "Smaragdgecko",
+    "type": "Natur",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-5-3",
+    "name": "Schneehase",
+    "type": "Eis",
+    "animal": "Fabelwesen",
+    "base": 36,
+    "atk": 13,
+    "def": 8,
+    "rarity": 4,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-5-4",
+    "name": "Lavaskorpion",
+    "type": "Feuer",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 5,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "volcano"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-5-5",
+    "name": "Sternenfisch",
+    "type": "Psycho",
+    "animal": "Fabelwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 7,
+    "rarity": 6,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp80-4-5-6",
+    "name": "Traumdrache",
+    "type": "Drache",
+    "animal": "Fabelwesen",
+    "base": 42,
+    "atk": 16,
+    "def": 9,
+    "rarity": 0,
+    "rarityTier": "legendary",
+    "role": "striker",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "desert"
+    ],
+    "edition": "Tafeln 2",
+    "sourceBoard": 4
+  },
+  {
+    "id": "exp87-01",
+    "name": "Prismenigel",
+    "type": "Stein",
+    "animal": "Kristalligel",
+    "base": 38,
+    "atk": 14,
+    "def": 13,
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "snow",
+      "mushroom",
+      "desert"
+    ]
+  },
+  {
+    "id": "exp87-02",
+    "name": "Schwebekristall",
+    "type": "Psycho",
+    "animal": "Kristall",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "mushroom",
+      "snow"
+    ]
+  },
+  {
+    "id": "exp87-03",
+    "name": "Amethysthirsch",
+    "type": "Psycho",
+    "animal": "Hirsch",
+    "base": 40,
+    "atk": 15,
+    "def": 8,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "striker",
+    "habitats": [
+      "mushroom",
+      "snow"
+    ]
+  },
+  {
+    "id": "exp87-04",
+    "name": "Azurkoloss",
+    "type": "Stein",
+    "animal": "Kristallgolem",
+    "base": 38,
+    "atk": 14,
+    "def": 13,
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "snow",
+      "desert"
+    ]
+  },
+  {
+    "id": "exp87-05",
+    "name": "Aurorafalk",
+    "type": "Licht",
+    "animal": "Vogel",
+    "base": 40,
+    "atk": 15,
+    "def": 8,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "striker",
+    "habitats": [
+      "snow",
+      "forest"
+    ]
+  },
+  {
+    "id": "exp87-06",
+    "name": "Nebelbär",
+    "type": "Psycho",
+    "animal": "Nebelbär",
+    "base": 38,
+    "atk": 14,
+    "def": 13,
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "mushroom",
+      "swamp"
+    ]
+  },
+  {
+    "id": "exp87-07",
+    "name": "Astralhirsch",
+    "type": "Psycho",
+    "animal": "Hirsch",
+    "base": 40,
+    "atk": 15,
+    "def": 10,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "balanced",
+    "habitats": [
+      "mushroom",
+      "snow"
+    ]
+  },
+  {
+    "id": "exp87-08",
+    "name": "Kosmowal",
+    "type": "Psycho",
+    "animal": "Sternenwal",
+    "base": 40,
+    "atk": 15,
+    "def": 14,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "guardian",
+    "habitats": [
+      "mushroom",
+      "swamp"
+    ]
+  },
+  {
+    "id": "exp87-09",
+    "name": "Sternendrache",
+    "type": "Drache",
+    "animal": "Drache",
+    "base": 42,
+    "atk": 16,
+    "def": 9,
+    "rarity": 0,
+    "rarityTier": "legendary",
+    "role": "striker",
+    "habitats": [
+      "mushroom",
+      "forest",
+      "jungle"
+    ]
+  },
+  {
+    "id": "exp87-10",
+    "name": "Halosschlange",
+    "type": "Licht",
+    "animal": "Schlange",
+    "base": 38,
+    "atk": 14,
+    "def": 9,
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "desert"
+    ]
+  },
+  {
+    "id": "exp87-11",
+    "name": "Dünenauge",
+    "type": "Stein",
+    "animal": "Sandwesen",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "desert"
+    ]
+  },
+  {
+    "id": "exp87-13",
+    "name": "Sonnenraptor",
+    "type": "Neutral",
+    "animal": "Raptor",
+    "base": 36,
+    "atk": 13,
+    "def": 6,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ]
+  },
+  {
+    "id": "exp87-14",
+    "name": "Dünenkamel",
+    "type": "Neutral",
+    "animal": "Kamel",
+    "base": 34,
+    "atk": 12,
+    "def": 11,
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ]
+  },
+  {
+    "id": "exp87-15",
+    "name": "Steinpanzer",
+    "type": "Stein",
+    "animal": "Panzerwesen",
+    "base": 38,
+    "atk": 14,
+    "def": 13,
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "desert",
+      "volcano"
+    ]
+  },
+  {
+    "id": "exp87-16",
+    "name": "Orbitron",
+    "type": "Stahl",
+    "animal": "Orbitaldrohne",
+    "base": 40,
+    "atk": 15,
+    "def": 10,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "desert"
+    ]
+  },
+  {
+    "id": "exp87-17",
+    "name": "Zahnmaus",
+    "type": "Stahl",
+    "animal": "Maschinenmaus",
+    "base": 34,
+    "atk": 12,
+    "def": 5,
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "desert"
+    ]
+  },
+  {
+    "id": "exp87-18",
+    "name": "Panzerquak",
+    "type": "Stahl",
+    "animal": "Maschinenfrosch",
+    "base": 36,
+    "atk": 13,
+    "def": 12,
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "swamp"
+    ]
+  },
+  {
+    "id": "exp87-19",
+    "name": "Titanhorn",
+    "type": "Stahl",
+    "animal": "Maschinennashorn",
+    "base": 38,
+    "atk": 14,
+    "def": 13,
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "desert"
+    ]
+  },
+  {
+    "id": "exp87-20",
+    "name": "Nietendrache",
+    "type": "Stahl",
+    "animal": "Maschinendrache",
+    "base": 40,
+    "atk": 15,
+    "def": 8,
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "desert"
+    ]
+  },
+  {
+    "id": "template228-01-1-2",
+    "name": "Hakenschnabel",
+    "type": "Neutral",
+    "animal": "Langbeiniger Hakenschnabelvogel mit zwei Federohren",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 1,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "template228-01-1-3",
+    "name": "Schuppenfuchs",
+    "type": "Neutral",
+    "animal": "Buschschwänziges Säugetier mit großen überlappenden Rückenschuppen",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 1,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 36,
+    "atk": 13,
+    "def": 8
+  },
+  {
+    "id": "template228-01-1-4",
+    "name": "Segelohr",
+    "type": "Neutral",
+    "animal": "Langhalsiges geflecktes Huftier mit breiten segelartigen Ohren",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 1,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "template228-01-2-2",
+    "name": "Gleitpfote",
+    "type": "Neutral",
+    "animal": "Orange-cremefarbenes Flughörnchen mit ausgebreiteten Flughäuten",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 1,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "template228-01-2-3",
+    "name": "Flaumraupe",
+    "type": "Neutral",
+    "animal": "Rundlicher sechsbeiniger Fellkörper mit zwei Fühlern",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 1,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "template228-01-2-4",
+    "name": "Schopfläufer",
+    "type": "Neutral",
+    "animal": "Schlanker langbeiniger roter Schopf-Laufvogel",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 1,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 36,
+    "atk": 13,
+    "def": 8
+  },
+  {
+    "id": "template228-01-2-5",
+    "name": "Spiralohr",
+    "type": "Neutral",
+    "animal": "Sitzendes Nagetier mit Spiralohren und buschigem Ringschwanz",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 1,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "template228-01-3-1",
+    "name": "Sprungfleck",
+    "type": "Neutral",
+    "animal": "Geflecktes zweibeiniges Känguru mit großen Ohren",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 1,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "template228-01-3-2",
+    "name": "Schnabelpanzer",
+    "type": "Neutral",
+    "animal": "Schnabeltierartiger Vierbeiner mit Schuppenpanzer",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 1,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 38,
+    "atk": 14,
+    "def": 13
+  },
+  {
+    "id": "template228-01-3-3",
+    "name": "Grabklaue",
+    "type": "Neutral",
+    "animal": "Gedrungener Maulwurf mit riesigen Vorderkrallen",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 1,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 36,
+    "atk": 13,
+    "def": 6
+  },
+  {
+    "id": "template228-01-3-4",
+    "name": "Schaufelstirn",
+    "type": "Neutral",
+    "animal": "Vierbeiniges Tier mit breiter schaufelartiger Kopfplatte",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 1,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "template228-01-3-5",
+    "name": "Federfuchs",
+    "type": "Neutral",
+    "animal": "Gefleckter Fuchs mit großen Federohren und mehreren buschigen Schwänzen",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 1,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "template228-02-1-1",
+    "name": "Flaumkoala",
+    "type": "Neutral",
+    "animal": "Gefleckter Koala mit buschigen Ohren",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 2,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "template228-02-1-2",
+    "name": "Krallruh",
+    "type": "Neutral",
+    "animal": "Sitzendes Faultier mit langen Krallen",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 2,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 36,
+    "atk": 13,
+    "def": 8
+  },
+  {
+    "id": "template228-02-1-3",
+    "name": "Wollhorn",
+    "type": "Neutral",
+    "animal": "Zottiger Widder mit runden Spiralhörnern",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 2,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 11
+  },
+  {
+    "id": "template228-02-1-4",
+    "name": "Fleckenfennek",
+    "type": "Neutral",
+    "animal": "Gefleckter Fennek mit hohen Ohren und buschigem Schwanz",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 2,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "template228-02-1-5",
+    "name": "Ringelmask",
+    "type": "Neutral",
+    "animal": "Braun-cremefarbener Waschbär mit Ringelschwanz",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 2,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "template228-02-2-1",
+    "name": "Mosaikpanzer",
+    "type": "Neutral",
+    "animal": "Braunes Gürteltier mit Mosaikpanzer",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "guardian",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 2,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 36,
+    "atk": 13,
+    "def": 12
+  },
+  {
+    "id": "template228-02-2-2",
+    "name": "Windantilope",
+    "type": "Neutral",
+    "animal": "Gefleckte Antilope mit langen gedrehten Hörnern",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 2,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 38,
+    "atk": 14,
+    "def": 9
+  },
+  {
+    "id": "template228-02-2-3",
+    "name": "Stachelpelz",
+    "type": "Neutral",
+    "animal": "Brauner Igel mit sehr langen cremefarbenen Rückenstacheln",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 2,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "template228-02-2-4",
+    "name": "Schnupftapir",
+    "type": "Neutral",
+    "animal": "Gefleckter Tapir mit kurzem Rüssel",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 2,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "template228-02-2-5",
+    "name": "Kammhyäne",
+    "type": "Neutral",
+    "animal": "Gefleckte Hyäne mit rotem Rückenkamm",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 2,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 36,
+    "atk": 13,
+    "def": 6
+  },
+  {
+    "id": "template228-02-3-1",
+    "name": "Geweihspringer",
+    "type": "Neutral",
+    "animal": "Geweihhase mit buschigem Fuchsschwanz",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 2,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "template228-02-3-2",
+    "name": "Breitzahn",
+    "type": "Neutral",
+    "animal": "Orangefarbenes Capybara mit großen Schneidezähnen",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 2,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "template228-02-3-3",
+    "name": "Pelzfalter",
+    "type": "Neutral",
+    "animal": "Felliger Falter mit breiten braun-cremefarbenen Flügeln",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 2,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "template228-02-3-4",
+    "name": "Rollgecko",
+    "type": "Neutral",
+    "animal": "Gefleckter Gecko mit Rollschwanz und großen Augen",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 2,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 36,
+    "atk": 13,
+    "def": 8
+  },
+  {
+    "id": "template228-02-3-5",
+    "name": "Schweifflaum",
+    "type": "Neutral",
+    "animal": "Kleines Nagetier mit mehreren riesigen buschigen Schwänzen",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 2,
+    "habitats": [
+      "forest",
+      "desert",
+      "volcano",
+      "snow",
+      "jungle",
+      "mushroom",
+      "swamp"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "template228-03-1-4",
+    "name": "Felsnashorn",
+    "type": "Stein",
+    "animal": "Nashorn mit felsigen Rückenplatten und großem Horn",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 3,
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 11
+  },
+  {
+    "id": "template228-03-2-1",
+    "name": "Federkauz",
+    "type": "Luft",
+    "animal": "Braun-cremefarbene Eule mit Federohren",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 3,
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "base": 38,
+    "atk": 14,
+    "def": 9
+  },
+  {
+    "id": "template228-03-2-5",
+    "name": "Warzenkröter",
+    "type": "Gift",
+    "animal": "Warzenkröte mit orangebraunen Rückenknollen",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "guardian",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 3,
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ],
+    "base": 36,
+    "atk": 13,
+    "def": 12
+  },
+  {
+    "id": "template228-03-3-1",
+    "name": "Segelfleder",
+    "type": "Luft",
+    "animal": "Großohrige Fledermaus mit ausgebreiteten Hautflügeln",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 3,
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "template228-03-3-3",
+    "name": "Fiederdrache",
+    "type": "Drache",
+    "animal": "Kleiner vierbeiniger Federdrache ohne Flügel",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 3,
+    "habitats": [
+      "volcano",
+      "jungle"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 5
+  },
+  {
+    "id": "template228-03-3-4",
+    "name": "Tupfenkrake",
+    "type": "Wasser",
+    "animal": "Orangefarbener Oktopus mit blauen Punkten",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "edition": "Neue Tafeln 228",
+    "sourceBoard": 3,
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ],
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  }
+]

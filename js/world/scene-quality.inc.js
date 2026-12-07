@@ -38,6 +38,7 @@ function vkQualityDraw130(image,rect,x,y,w,h,key){const v=vkQualitySprite130(ima
 // Shared exterior scale: decorative props retain their scale; shelter bodies have a minimum.
 function vkExteriorWidth200(o){
  const requested=Number(o.w)||1,asset=o.asset||'',factor=!townMode&&vkWildSpec?.type!=='property'?.9:1;
+ if(!interior&&['biomeDecor','vkDecor'].includes(o.type)&&/tree|palm|pine|oak|acacia|bush|shrub|berries/.test(asset))return requested*1.15;
  if(/obelisk/i.test(asset))return requested*.5;
  if(o.type==='biomeDecor'&&asset==='tent')return Math.max(5.5,requested)*(townMode?1.1:factor);
  if(o.type==='biomeDecor'&&asset==='hut')return Math.max(5,requested)*factor;
@@ -49,8 +50,8 @@ function vkExteriorWidth200(o){
 }
 const vkExpansionAddBefore200=vkExpansionAdd;
 vkExpansionAdd=function(asset,x,y,w,block=false,poi=null){return vkExpansionAddBefore200(asset,x,y,asset==='tent'?Math.max(5.5,w):asset==='hut'?Math.max(5,w):w,block,poi);};
-const vkBoundsBefore200=vkBounds96,vkScaledBounds200=new WeakMap();
-vkBounds96=function(o){const w=vkExteriorWidth200(o);if(w===(Number(o.w)||1))return vkBoundsBefore200(o);let entry=vkScaledBounds200.get(o);if(!entry||entry.w!==w||entry.x!==o.x||entry.y!==o.y){entry={...o,w};vkScaledBounds200.set(o,entry);}return vkBoundsBefore200(entry);};
+const vkBoundsBefore200=vkBounds96,vkScaledBounds200=new WeakMap(),vkVegetationBounds226=new WeakSet();
+vkBounds96=function(o){const w=vkExteriorWidth200(o);if(w===(Number(o.w)||1)){const b=vkBoundsBefore200(o);if(!interior&&['tree','pine','bush'].includes(o.type)&&!vkVegetationBounds226.has(b)){const x=o.x*T,y=o.y*T;b.l=x+(b.l-x+5)*1.15-5;b.r=x+(b.r-x-5)*1.15+5;b.t=y+(b.t-y+5)*1.15-5;vkVegetationBounds226.add(b);}return b;}let entry=vkScaledBounds200.get(o);if(!entry||entry.w!==w||entry.x!==o.x||entry.y!==o.y){entry={...o,w};vkScaledBounds200.set(o,entry);}return vkBoundsBefore200(entry);};
 
 const vkOldExpansionDraw130=vkExpansionDraw;
 vkExpansionDraw=function(o){const biome=o.biome||vkWorldBiome().key,a=vkExpansionAsset(biome,o.asset),im=vkExpansionEnsure(biome);if(!a||!im?.complete||!im.naturalWidth)return false;const[x,y,w,h]=a.rect,pad=a.tile?0:2,width=vkExteriorWidth200(o)*T,height=width*(h-pad*2)/(w-pad*2);return vkQualityDraw130(im,[x+pad,y+pad,w-pad*2,h-pad*2],o.x*T-width/2,o.y*T-height,width,height,'exp:'+biome+':'+o.asset);};
@@ -66,7 +67,7 @@ vkNewDecor=function(o){if(o.chest102&&lootOpened102[o.chest102])return;let im=o.
 
  else vkQualityDraw130(im,rect,o.x*T-width/2,o.y*T-height+(/laterne|lantern/.test(o.asset||'')?7:0),width,height,'decor:'+o.asset);ctx.restore();};
 const vkOldArtProp130=artProp;
-artProp=function(name,x,y,w,h){const im=ART[name];if(!im?.complete||!im.naturalWidth)return false;const b=name==='pine'?PINE_BOUNDS:[0,0,im.naturalWidth,im.naturalHeight];return vkQualityDraw130(im,[b[0],b[1],b[2]-b[0],b[3]-b[1]],x-w/2,y-h,w,h,'art:'+name);};
+artProp=function(name,x,y,w,h){const im=ART[name];if(!im?.complete||!im.naturalWidth)return false;if(!interior&&/^(tree|forest_oak|pine|bush)$/.test(name)){w*=1.15;h*=1.15;}const b=name==='pine'?PINE_BOUNDS:[0,0,im.naturalWidth,im.naturalHeight];return vkQualityDraw130(im,[b[0],b[1],b[2]-b[0],b[3]-b[1]],x-w/2,y-h,w,h,'art:'+name);};
 const vkOldPart130=vkDrawPart127;
 vkDrawPart127=function(id,x,y,w,h){const a=vkRecords127.get(id);if(!a)return;const sprite=vkCut127(a.set,a.rect,id);if(!sprite)return;const cv=sprite.canvas;cv.complete=true;cv.naturalWidth=cv.width;cv.naturalHeight=cv.height;if(a.category==='floor')ctx.drawImage(cv,Math.round(x*T),Math.round(y*T),Math.round(w*T),Math.round(h*T));else vkQualityDraw130(cv,[0,0,cv.width,cv.height],x*T,y*T,w*T,h*T,'part:'+id);};
 function vkDesertPath130(x,y){const X=x*T,Y=y*T;if(townMode){ctx.save();const pave=(a,b)=>cell(a,b)===types.PATH;ctx.beginPath();ctx.roundRect?ctx.roundRect(X,Y,T,T,(!pave(x-1,y)&&!pave(x,y-1))?2:0):ctx.rect(X,Y,T,T);ctx.clip();ctx.fillStyle='#cfad76';ctx.fillRect(X,Y,T,T);for(let j=0;j<T;j++){const gy=Y+j,row=Math.floor(gy/8);if(gy%8===7){ctx.fillStyle='#b99a67';ctx.fillRect(X,Y+j,T,1);continue;}for(let i=0;i<T;i++){const gx=X+i,offset=row%2?12:0,joint=(gx+offset)%24===23,n=hash(Math.floor((gx+offset)/24),row,1301);ctx.fillStyle=joint?'#b99a67':n>.6?'#d7b780':n<.25?'#ccaa74':'#d1b17a';ctx.fillRect(X+i,Y+j,1,1);}}ctx.restore();return;}

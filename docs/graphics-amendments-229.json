@@ -1,0 +1,12 @@
+{
+  "reason": "User-supplied simplified redraws and explicit existing-creature assignments; no gameplay or world/mount changes.",
+  "files": {
+    "index.html": "f0aa2595699da16386bc5738ed0596b5b023d36cda30b3f472451929a04328fb",
+    "js/bundles-197/runtime-1.js": "a1312059561a192b99ef944edc8b35582bc6b636213b753072be8517d90f7d18",
+    "js/bundles-197/runtime-7.js": "a632f17c5231dc58fa9c83ec2e37748401f18e8e49c722a163d66d0adcc719bc",
+    "js/interface/area-backgrounds.js": "9e6088a90dbd0916669a89fd0e9d70d908291680e7f7c997cb4ac460bbb22d09",
+    "js/interface/monster-art.js": "e60105efeba5271a0384fb328cea28d797e9bf2273fc44663abb1b278d84936e",
+    "js/script-02.js": "133843e15c4c17e9bf9ee6384e2172e0cb3443ec600097b367ff675744bca85c",
+    "script-02.js": "133843e15c4c17e9bf9ee6384e2172e0cb3443ec600097b367ff675744bca85c"
+  }
+}

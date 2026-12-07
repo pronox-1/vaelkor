@@ -1,0 +1,9 @@
+{
+  "reason": "Inline full-code copy button; clipboard fallback preserves selected textarea and never rebuilds dialog. No transport or code-format changes.",
+  "files": {
+    "index.html": "123fb58d632a02208bda99f710c96adddf97bb8c562871f3b5ed01dea869e1fe",
+    "js/multiplayer/session.js": "9498abd7fbdd0c0a8d6f3d6ee4132b04803e80ea49a5b939a453a7b2cd0cd1e1",
+    "js/bundles-197/runtime-13.js": "4a18ee323a0047055bdab616c72a4406292d8d86560169713c7b71fb7f87fff8",
+    "css/multiplayer-235.css": "74467111eccd899505282262b32995b2ee617a54e5ddfc48a58b649864427f2c"
+  }
+}

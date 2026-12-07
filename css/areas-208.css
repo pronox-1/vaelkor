@@ -27,3 +27,7 @@
 }
 
 #fusionOverlay .v9Battle .vkAreaBackdrop208.is-cave.is-night{filter:brightness(.72) saturate(.9)}
+
+/* v246: authored day/night lighting and clear shared floor replace old upward crops. */
+#fusionOverlay .v9Battle .vkAreaBackdrop208.has-painted-light246{background-size:cover!important;background-position:center bottom!important;filter:none!important;image-rendering:auto}
+#fusionOverlay .v9Battle .vkAreaBackdrop208.has-painted-light246::after{display:none!important}

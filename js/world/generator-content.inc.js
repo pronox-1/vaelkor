@@ -8,7 +8,7 @@ const vkRoomBefore133=vkGenerateInterior91;
 vkGenerateInterior91=function(kind,roomSeed){const plan=vkRoomBefore133(kind,roomSeed);if(!vkGeneratorCatalog133||!plan?.items||plan.generator133)return plan;
  const floorIds=new Set(['house.floor','shop.floor','armory.floor'].map(k=>VK_INTERIOR_LIBRARY91.keys[k]));
  const candidates=Object.values(vkGeneratorCatalog133.assets).filter(a=>a.view==='indoor'&&a.contexts.includes(kind)),slots=[12,15,18,21,24,27].flatMap(y=>[3.4,6.3,9.3,20.5,23.8].map(x=>[x,y]));let count=0;
- for(let n=0;n<slots.length&&count<2;n++){if(!candidates.length)break;const a=candidates[((roomSeed>>>0)+n)%candidates.length],[x,y]=slots[n],w=2.1,h=w*a.size[1]/a.size[0];
+ for(let n=0;n<slots.length&&count<2;n++){if(!candidates.length)break;const a=candidates[((roomSeed>>>0)+n)%candidates.length],[x,y]=slots[n],standard=window.parent.VaelkorGeneratorStandards248?.dimensions(a.id,a.size,'indoor'),w=standard?.w||2.1,h=standard?.h||w*a.size[1]/a.size[0];
   if(plan.items.some(o=>!o.roomFloor&&!floorIds.has(o.id)&&!/floor|rug|medallion|stairs|steps/.test(o.id)&&(o.solid||o.w<8)&&x<o.x+o.w+.25&&x+w+.25>o.x&&y<o.y+o.h+.25&&y+h+.25>o.y))continue;
   plan.items.push({id:a.id,x,y,w,h,solid:true,generator133:true});plan.blockers.push({x:x+.12,y:y+h*.6,w:w-.24,h:h*.4});count++;
  }plan.generator133=true;return plan;};

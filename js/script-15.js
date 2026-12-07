@@ -5,9 +5,9 @@ const catalog=[{"id":"syn87-001","name":"Magmafontäne","kind":"synergy","effect
 const materialPolicy=window.VaelkorSynchroPolicy?VaelkorSynchroPolicy.restrict(catalog):null;
 for(const c of catalog){c.cost=c.requirements.reduce((n,r)=>n+r.count,0);c.desc='Elementarsynchro · '+c.requirements.map(r=>r.count+'× '+r.types.join(' oder ')).join(' + ')+' · '+c.cost+' Energie · nach Einsatz nächste Runde gesperrt.';}
 DD.register(catalog);
-if(window.VaelkorBalanceCatalog)VaelkorBalanceCatalog.register(DD,VaelkorCards,ELEMENTS,catalog);
+if(window.VaelkorBalanceCatalog)VaelkorBalanceCatalog.register(DD,VaelkorCards,VK_CARD_ELEMENTS228,catalog);
 const isCombat=c=>!!c&&c.kind==='spell'&&!c.teamAttack&&!c.id.startsWith('training-'),isMaterial=c=>(isCombat(c)||c?.teamAttack===true)&&!!c.element&&attackEffects.has(c.effect);
-function starter(element){if(window.VaelkorBalance?.cardVersion===2)return VaelkorBalance.starter(element);const idx=ELEMENTS.indexOf(ELEMENTS.includes(element)?element:'Natur');return[...[0,0,1,2,6,7,8,9].map(i=>'spell-neutral-'+i),`spell-${idx}-0`,`spell-${idx}-0`,`spell-${idx}-0`,`spell-${idx}-1`];}
+function starter(element){if(VK_ELEMENT_SCHEMA228.canonical(element)==='Neutral')return VK_ELEMENT_SCHEMA228.neutralStarter();if(window.VaelkorBalance?.cardVersion===2)return VaelkorBalance.starter(element);const idx=VK_CARD_ELEMENTS228.indexOf(ELEMENTS.includes(element)?element:'Natur');return[...[0,0,1,2,6,7,8,9].map(i=>'spell-neutral-'+i),`spell-${idx}-0`,`spell-${idx}-0`,`spell-${idx}-0`,`spell-${idx}-1`];}
 function combatList(ids,owned=fusion.owned){const counts={};const all=(Array.isArray(ids)?ids:[]).filter(id=>{const c=DD.BYID[id];if(!isCombat(c))return false;counts[id]=(counts[id]||0)+1;return counts[id]<=Math.min(Number(owned[id])||0,c.rarity==='legendary'?1:3)});const kept=all.slice(0,16);for(const id of all.slice(16)){const c=DD.BYID[id];if(c.element&&!kept.some(k=>DD.BYID[k].element===c.element)){let i=kept.length-1;while(i>=0&&DD.BYID[kept[i]].element)i--;if(i>=0)kept[i]=id}}return kept;}
 function synergyList(ids,owned=fusion.owned){return [...new Set(Array.isArray(ids)?ids:[])].filter(id=>DD.BYID[id]?.kind==='synergy'&&(owned[id]||0)>0).slice(0,4);}
 function migrate(){
@@ -25,10 +25,10 @@ DD.validateDeck=validateCombat;
 const oldSync=syncFusion;syncFusion=function(){oldSync();migrate();fusionSave()};vkStarterList=starter;
 migrate();fusionSave();
 const oldDraw=fusionDraw;fusionDraw=function(b,n){for(const key of['deck','hand','discard'])b[key]=(b[key]||[]).filter(id=>isCombat(DD.BYID[id])||DD.BYID[id]?.teamAttack===true);oldDraw(b,n)};
-function teamTypes(side){return new Set((side.team||[]).slice(0,4).map(u=>u.element).filter(e=>ELEMENTS.includes(e)))}
+function teamTypes(side){return new Set((side.team||[]).slice(0,4).map(u=>VK_ELEMENT_SCHEMA228.canonical(u.element)).filter(e=>ELEMENTS.includes(e)))}
 function handFor(b,side){return side==='hero'?b.hand:b.enemy.hand||[]}
 function findMaterials(b,c,side='hero',mode=side==='hero'?(b.synergyMaterialMode||'save'):'power'){
- const actor=b[side],types=teamTypes(actor),hand=handFor(b,side),slots=c.requirements.flatMap(r=>Array.from({length:r.count},()=>r.types));
+ const actor=b[side],types=teamTypes(actor),hand=handFor(b,side),slots=c.requirements.flatMap(r=>Array.from({length:r.count},()=>r.types.map(VK_ELEMENT_SCHEMA228.canonical)));
  const choices=slots.map(opts=>hand.map((id,i)=>({c:DD.BYID[id],i})).filter(x=>isMaterial(x.c)&&opts.includes(x.c.element)&&types.has(x.c.element)));
  if(choices.some(a=>!a.length))return null;
  const quality=c=>(c.cost-1)*.05+(rank[c.rarity]||0)*.03;
@@ -44,10 +44,11 @@ function ensureBattle(b){if(!b.hero.synergyDeck)b.hero.synergyDeck=fusionContext
 function availability(b,c,side='hero'){
  ensureBattle(b);const actor=b[side],active=fusionActive(actor),types=teamTypes(actor);
  if(side==='enemy'&&!fusionContext?.trainer&&!fusionContext?.training)return{ready:false,reason:'Wilde Monster verwenden keine Synergien'};if(b.winner)return{ready:false,reason:'Kampf beendet'};if(!actor.synergyDeck.includes(c.id))return{ready:false,reason:'Nicht im Synergiedeck'};
+ if(active?.element==='Neutral')return{ready:false,reason:'Neutrale Monster verwenden nur neutrale Karten.'};
  if(actor.stun)return{ready:false,reason:'Aktives Team ist betäubt'};
  if(window.VaelkorBalance?.canPlay&&!VaelkorBalance.canPlay(b,c,side))return{ready:false,reason:'Festgesetzt: keine Angriffe oder Synchros'};
  if(c.requirements.some(r=>!r.types.some(t=>types.has(t))))return{ready:false,reason:'Ein benötigtes Element fehlt im Team'};
- if(!active||!c.requirements.some(r=>r.types.includes(active.element)))return{ready:false,reason:'Aktives Monster: passendes Element nötig'};
+ if(!active||!c.requirements.some(r=>r.types.includes(VK_ELEMENT_SCHEMA228.canonical(active.element))))return{ready:false,reason:'Aktives Monster: passendes Element nötig'};
  const until=actor.synergyCooldowns[c.id]||0;if(until>b.round)return{ready:false,reason:until===b.round+1?'Diese Runde gesperrt':'Nächste Runde ebenfalls gesperrt',cooldown:until-b.round};
  if(actor.energy<c.cost)return{ready:false,reason:c.cost+' Energie nötig'};
  if(side==='hero'&&b.discardPhase)return{ready:false,reason:'Zuerst Handkarten abwerfen'};
@@ -89,6 +90,18 @@ function rollSynergy(kind){const p=VK_PACKS[kind]||VK_PACKS.common,minimum={comm
 const originalGrant=fusionGrantCard;fusionGrantCard=function(c){originalGrant(c);if(c?.kind==='synergy'&&!fusion.synergyIntroSeen87&&!fusion.pendingSynergyTutorial){fusion.pendingSynergyTutorial=c.id;fusionSave()}};
 fusionOpenPack=function(kind){const pack=VK_PACKS[kind];if(!pack||data.coins<pack.cost)return false;const cards=Array.from({length:4},(_,i)=>vkPackCard(kind,i===3?pack.guarantee:'common'));cards.push(rollSynergy(kind));if(cards.some(c=>!c))return false;data.coins-=pack.cost;for(const c of cards)fusion.owned[c.id]=(fusion.owned[c.id]||0)+1;if(!fusion.synergyIntroSeen87&&!fusion.pendingSynergyTutorial)fusion.pendingSynergyTutorial=cards[4].id;fusionPackReveal={cards,kind,selected:null};save();renderFusion();return true;};
 const originalBegin=beginFusionFight;beginFusionFight=function(ctx){migrate();if(fusion.deck.length<12||fusion.deck.length>16){battle=null;document.getElementById('battleoverlay').classList.add('hidden');document.getElementById('vkIntegratedWorld')?.contentWindow?.postMessage({vkCommand:'battleEnd',won:false},'*');gameNotice('Dein Kampfdeck benötigt 12–16 Karten.');openFusion('deck');return}originalBegin(ctx);if(fusionBattle)ensureBattle(fusionBattle);renderFusionBattle();};
+// Switches spend a whole turn: require a durable reason, not just a lucky hand.
+function trainerSwitch249(b){
+ const e=b.enemy,current=fusionActive(e),foe=fusionActive(b.hero),round=b.round||1;
+ if(!fusionContext?.trainer||!current||!foe||e.team.length<2||round<3||round-(e.lastSwitchRound249??-10)<3||e.energy<vkMonsterSwitchCost(b,'enemy'))return null;
+ const previous=e.active,health=u=>u.hp/Math.max(1,u.max||u.maxHp||u.hp);
+ function value(i){e.active=i;const u=e.team[i],cards=e.hand.map(id=>DD.BYID[id]).filter(c=>c&&c.cost<=e.energy&&(!c.element||c.element===u.element)).map(c=>({c,score:Math.max(0,VaelkorCards.score(c,b,'enemy'))})).sort((a,b)=>b.score-a.score);let energy=e.energy,score=0;for(const x of cards)if(x.c.cost<=energy){energy-=x.c.cost;score+=x.score;}return score;}
+ try{const currentScore=value(previous),currentMatch=typeMultiplier(current.element,foe.element)/typeMultiplier(foe.element,current.element);let best=null,bestValue=-Infinity;
+  for(let i=0;i<e.team.length;i++){const u=e.team[i];if(i===previous||u.hp<=0||health(u)<.45)continue;const score=value(i),match=typeMultiplier(u.element,foe.element)/typeMultiplier(foe.element,u.element),rescue=health(current)<=.25&&health(u)>=.7,advantage=match>=currentMatch*1.6;
+   if(!(rescue||advantage)||score<Math.max(6,currentScore*(rescue ? .9 : 1.55)+4))continue;const rank=score+match*8+health(u)*5;if(rank>bestValue){bestValue=rank;best=i;}}
+  return best;
+ }finally{e.active=previous;}
+}
 function prepareEnemy(b){
  ensureBattle(b);if(fusionContext?.training||fusionContext?.tutorial){b.enemy.hand=[];b.enemy.plan=[];b.enemy.energy=0;return}
  const e=b.enemy,u=fusionActive(e);if(!u)return;const team=teamTypes(e),signature=[...team].sort().join('|'),lv=u.level||1,maxRank=lv>=60?4:lv>=35?3:lv>=15?2:lv>=7?1:0;
@@ -100,7 +113,7 @@ function prepareEnemy(b){
  const nextHand192=vkNextDrawCount192(e,e.handLimit||5);for(let i=0;i<nextHand192;i++){if(!e.cardDeck.length)e.cardDeck=fusionEnemyShuffle(e.cardDiscard.splice(0));if(!e.cardDeck.length)break;e.hand.push(e.cardDeck.pop())}
  e.energy=window.VaelkorStats?VaelkorStats.roundEnergy(b,'enemy'):Math.min(9,3+(e.energyBonus||0));
  e.pendingSwitch94=null;
- if(fusionContext?.trainer&&e.team.length>1&&e.energy>=vkMonsterSwitchCost(b,'enemy')){const previous=e.active;let best=previous,bestScore=-Infinity,currentScore=-Infinity;for(let i=0;i<e.team.length;i++){if(e.team[i].hp<=0)continue;e.active=i;const normal=e.hand.map(id=>DD.BYID[id]).filter(c=>!c.element||c.element===e.team[i].element).reduce((n,c)=>n+Math.max(0,VaelkorCards.score(c,b,'enemy')),0);const combos=(e.synergyDeck||[]).map(id=>DD.BYID[id]).filter(c=>availability(b,c,'enemy').ready);const score=normal+(combos.length?Math.max(...combos.map(c=>rawDamage(b,c,'enemy')/c.cost)):0);if(i===previous)currentScore=score;if(score>bestScore){bestScore=score;best=i}}e.active=previous;if(best!==previous&&bestScore>currentScore*1.35+5){e.pendingSwitch94=best;e.plan=[];return}}
+ const switchTarget249=trainerSwitch249(b);if(switchTarget249!==null){e.pendingSwitch94=switchTarget249;e.plan=[];return;}
  const planUnit=fusionActive(e),remaining=e.hand.slice(),plan=[];let energy=e.energy;while(plan.length<8){const choices=remaining.map((id,i)=>({c:DD.BYID[id],i})).filter(x=>x.c&&x.c.cost<=energy&&(!x.c.element||x.c.element===planUnit.element));choices.sort((a,z)=>VaelkorCards.score(z.c,b,'enemy')-VaelkorCards.score(a.c,b,'enemy'));if(!choices.length||VaelkorCards.score(choices[0].c,b,'enemy')<=0)break;const pick=choices[0];plan.push(pick.c.id);energy-=pick.c.cost;remaining.splice(pick.i,1)}e.plan=plan;
 }
 fusionEnemyPrepare=prepareEnemy;fusionPlanEnemy=prepareEnemy;
@@ -108,13 +121,13 @@ const oldIntent=fusionEnemyIntentText;fusionEnemyIntentText=function(b){if(Numbe
 function enemyAct(b){
  const e=b.enemy;e.cardDiscard=e.cardDiscard||[];if(fusionContext?.training){if(e.stun){e.stun=0;b.log.push('🎓 Übungspartner setzt wegen Betäubung aus.');return}const amount=Math.max(1,Math.round((e.trainingDamage||8)*(e.weakened?1-(e.weakenStrength||.25):1)));VaelkorCards.hit(b,{name:'Übungsangriff',effect:'strike'},'enemy',amount);fusionCheck(b);return}
  if(e.stun){const i=(e.hand||[]).findIndex(id=>{const c=DD.BYID[id];return c?.effect==='cleanse'&&c.cost<=e.energy&&(!c.element||c.element===fusionActive(e)?.element)});if(i<0){e.stun=0;b.log.push('⚡ Trainer setzt diese Runde aus.');return}const id=e.hand[i];vkApplyCard(b,DD.BYID[id],'enemy');e.hand.splice(i,1);e.cardDiscard.push(id)}
- const swap=e.pendingSwitch94;e.pendingSwitch94=null;fusionActive(e);if(fusionContext?.trainer&&Number.isInteger(swap)&&e.team[swap]?.hp>0&&swap!==e.active&&e.energy>=vkMonsterSwitchCost(b,'enemy')){const cost=vkMonsterSwitchCost(b,'enemy');e.energy-=cost;e.active=swap;b.log.push('🔄 Trainer wechselt zu '+displayName(e.team[swap].m)+' · '+cost+' Energie · Zug beendet.');return}
+ const swap=e.pendingSwitch94;e.pendingSwitch94=null;fusionActive(e);if(fusionContext?.trainer&&Number.isInteger(swap)&&e.team[swap]?.hp>0&&swap!==e.active&&e.energy>=vkMonsterSwitchCost(b,'enemy')){const cost=vkMonsterSwitchCost(b,'enemy');e.energy-=cost;e.active=swap;e.lastSwitchRound249=b.round;b.log.push('🔄 Trainer wechselt zu '+displayName(e.team[swap].m)+' · '+cost+' Energie · Zug beendet.');return}
  for(let safety=0;safety<12&&!b.winner;safety++){
   const available=(e.synergyDeck||[]).map(id=>DD.BYID[id]).filter(c=>availability(b,c,'enemy').ready).sort((a,z)=>rawDamage(b,z,'enemy')/z.cost-rawDamage(b,a,'enemy')/a.cost);if(available.length&&cast(b,available[0].id,'enemy'))continue;
   const u=fusionActive(e),choices=(e.hand||[]).map((id,i)=>({c:DD.BYID[id],i})).filter(x=>x.c&&x.c.cost<=e.energy&&(!x.c.element||x.c.element===u?.element));choices.sort((a,z)=>VaelkorCards.score(z.c,b,'enemy')-VaelkorCards.score(a.c,b,'enemy'));if(!choices.length||VaelkorCards.score(choices[0].c,b,'enemy')<=0)break;const pick=choices[0];if(!vkApplyCard(b,pick.c,'enemy'))break;e.hand.splice(pick.i,1);e.cardDiscard.push(pick.c.id);
  }
 }
 fusionResolveTurn=function(){const b=fusionBattle;if(!b||b.winner)return;if(b.hero.stun)b.hero.stun=0;if(b.hero.weakened>0){b.hero.weakened--;if(!b.hero.weakened)b.hero.weakenStrength=0}enemyAct(b);if(b.enemy.weakened>0){b.enemy.weakened--;if(!b.enemy.weakened)b.enemy.weakenStrength=0}vkTickDot(b,'enemy');vkTickDot(b,'hero');fusionCheck(b);for(const side of[b.hero,b.enemy])if(side.stunGuard>0)side.stunGuard--;b.enemy.cardDiscard=(b.enemy.cardDiscard||[]).concat(b.enemy.hand||[]);b.enemy.hand=[];b.enemy.plan=[];if(!b.winner){b.round++;b.hero.energy=window.VaelkorStats?VaelkorStats.roundEnergy(b,'hero'):Math.min(9,3+(b.hero.energyBonus||0));b.hero.switchUsed=false;fusionDraw(b,Math.max(0,b.handLimit-b.hand.length));prepareEnemy(b)}renderFusionBattle();};
-window.VaelkorSynchro={version:87,catalog,validateCombat,validateSet,isCombat,isMaterial,starter,migrate,combatList,synergyList,findMaterials,availability,rawDamage,effectText,cast,ensureBattle,rollSynergy,enemyAct,prepareEnemy,teamTypes};
+window.VaelkorSynchro={version:87,catalog,validateCombat,validateSet,isCombat,isMaterial,starter,migrate,combatList,synergyList,findMaterials,availability,rawDamage,effectText,cast,ensureBattle,rollSynergy,enemyAct,prepareEnemy,teamTypes,switchCandidate249:trainerSwitch249};
 if(materialPolicy&&VaelkorSynchroPolicy.migrate(fusion,data,materialPolicy)){migrate();fusionSave();}
 })();

@@ -1,0 +1,3468 @@
+[
+  {
+    "id": "new241-001",
+    "name": "Wombatz",
+    "type": "Neutral",
+    "animal": "chunky wombat with broad square muzzle, little round ears, warm umber fur and cream cheeks",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "desert",
+      "forest",
+      "jungle",
+      "volcano",
+      "snow",
+      "mushroom",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-002",
+    "name": "Saigelin",
+    "type": "Neutral",
+    "animal": "small saiga antelope calf with a distinctive dangling bulbous nose, pale sandy coat and short upright horns",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "desert",
+      "forest",
+      "jungle",
+      "volcano",
+      "snow",
+      "mushroom",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-003",
+    "name": "Pinselohr",
+    "type": "Neutral",
+    "animal": "red river hog with long black-and-white ear tassels, orange coat and white face markings",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "desert",
+      "forest",
+      "jungle",
+      "volcano",
+      "snow",
+      "mushroom",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-004",
+    "name": "Bergpfeif",
+    "type": "Neutral",
+    "animal": "round pika with short rounded ears, tawny fur and oversized whisker pads, no tail",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "desert",
+      "forest",
+      "jungle",
+      "volcano",
+      "snow",
+      "mushroom",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-005",
+    "name": "Schuppenschwanz",
+    "type": "Neutral",
+    "animal": "small beaver with broad flat diamond-patterned paddle tail, chestnut fur and two prominent incisors",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "desert",
+      "forest",
+      "jungle",
+      "volcano",
+      "snow",
+      "mushroom",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-006",
+    "name": "Nasenbund",
+    "type": "Neutral",
+    "animal": "coati with extremely long flexible snout, slender striped tail held upright and russet coat",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "desert",
+      "forest",
+      "jungle",
+      "volcano",
+      "snow",
+      "mushroom",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-007",
+    "name": "Sattelrüssel",
+    "type": "Neutral",
+    "animal": "elephant shrew with long thin curved snout, long hind legs and compact tan body",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "desert",
+      "forest",
+      "jungle",
+      "volcano",
+      "snow",
+      "mushroom",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-008",
+    "name": "Wollnase",
+    "type": "Neutral",
+    "animal": "small alpaca with elongated neck, shaggy cream fleece and soft drooping forelock",
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "guardian",
+    "habitats": [
+      "desert",
+      "forest",
+      "jungle",
+      "volcano",
+      "snow",
+      "mushroom",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-009",
+    "name": "Kropfi",
+    "type": "Neutral",
+    "animal": "pelican with a large flexible throat pouch, cream plumage and orange webbed feet",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "desert",
+      "forest",
+      "jungle",
+      "volcano",
+      "snow",
+      "mushroom",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-010",
+    "name": "Knopfrobbe",
+    "type": "Neutral",
+    "animal": "round spotted seal pup, silver spotted coat, long whiskers and tiny flippers",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "desert",
+      "forest",
+      "jungle",
+      "volcano",
+      "snow",
+      "mushroom",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-011",
+    "name": "Farnschreck",
+    "type": "Natur",
+    "animal": "walking leaf insect with broad leaf-shaped abdomen, fern-scroll antennae and six articulated twig legs",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-012",
+    "name": "Kannenfang",
+    "type": "Natur",
+    "animal": "walking pitcher plant with one huge hooded green pitcher mouth, red lip and root feet",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "jungle",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-013",
+    "name": "Moosnik",
+    "type": "Natur",
+    "animal": "round cushion moss creature with small black eyes, tiny root legs and three upright sporophyte stalks",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "jungle",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-014",
+    "name": "Klettenkamm",
+    "type": "Natur",
+    "animal": "green garden chameleon with burr-covered crest, curled gripping tail and mitten feet, no crystals",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-015",
+    "name": "Prismilan",
+    "type": "Licht",
+    "animal": "cream peacock with broad translucent gold-and-opal fan tail and elegant small head crest",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "desert",
+      "snow",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-016",
+    "name": "Goldhermel",
+    "type": "Licht",
+    "animal": "slender white ermine with very long body, tiny paws and a radiant gold tail tip",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "desert",
+      "snow",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-017",
+    "name": "Sonnenkran",
+    "type": "Licht",
+    "animal": "tall crowned crane with gold feather sunburst crown and cream wings",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "desert",
+      "snow",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-018",
+    "name": "Laternase",
+    "type": "Licht",
+    "animal": "small pink long-nosed sengi with glowing warm golden nose and pale orange fur",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "desert",
+      "snow",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-019",
+    "name": "Kerzenschnabel",
+    "type": "Licht",
+    "animal": "puffin with a warm luminous amber beak, cream feathers and tiny golden brows",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "desert",
+      "snow",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-020",
+    "name": "Glanzmantel",
+    "type": "Licht",
+    "animal": "small golden clam shrimp with translucent oval shell, paired bead eyes and many tiny swimming feet",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "desert",
+      "snow",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-021",
+    "name": "Spiralut",
+    "type": "Wasser",
+    "animal": "nautilus with orange-white spiral shell and a crown of short aqua tentacles",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-022",
+    "name": "Dugonell",
+    "type": "Wasser",
+    "animal": "rounded turquoise dugong with blunt whiskered muzzle, short flippers and horizontal tail fluke",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-023",
+    "name": "Schlickhüpf",
+    "type": "Wasser",
+    "animal": "teal mudskipper with high-set protruding eyes, broad mouth and powerful pectoral fin feet",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-024",
+    "name": "Flossensegel",
+    "type": "Wasser",
+    "animal": "slender sailfish with huge blue folded dorsal sail, long pointed bill and orange fin accents",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-025",
+    "name": "Wellenwanze",
+    "type": "Wasser",
+    "animal": "pond skater insect with long spread legs, pear-shaped navy body and silver water-drop joints",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-026",
+    "name": "Riffschere",
+    "type": "Wasser",
+    "animal": "small turquoise snapping shrimp with one oversized pale coral claw, segmented body and antennae",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-027",
+    "name": "Blubberaal",
+    "type": "Wasser",
+    "animal": "long orange ribbon eel with blue frilled dorsal fin and small tubular nostrils, no legs",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-028",
+    "name": "Perlenpfeife",
+    "type": "Wasser",
+    "animal": "slender pipefish with extremely long snout, upright curled body and pearl spots, no horse head",
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "swamp",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-029",
+    "name": "Frostochs",
+    "type": "Eis",
+    "animal": "stocky musk ox calf with floor-length white wool, broad downturned horns and icy blue nose",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-030",
+    "name": "Narwällchen",
+    "type": "Eis",
+    "animal": "small pale blue narwhal with long spiral ice tusk and tiny side flippers",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-031",
+    "name": "Pulverschopf",
+    "type": "Eis",
+    "animal": "round ptarmigan with fluffy white snowshoe feet, black beak and powder-blue eyebrow feathers",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-032",
+    "name": "Firnmotte",
+    "type": "Eis",
+    "animal": "frost silkmoth with broad angular white wings, pale blue feathery antennae and six tiny legs",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-033",
+    "name": "Frostschnurr",
+    "type": "Eis",
+    "animal": "small leopard seal with elongated head, spotted slate-white body and short pointed flippers",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-034",
+    "name": "Schneepanzer",
+    "type": "Eis",
+    "animal": "low wide horseshoe crab with pale ice shell and long thin pointed tail",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-035",
+    "name": "Eisrüssel",
+    "type": "Eis",
+    "animal": "small woolly pig-nosed turtle with flipper feet, frozen white shell and sky-blue fleshy nose",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-036",
+    "name": "Reifbart",
+    "type": "Eis",
+    "animal": "long-tailed mountain viscacha with upright rounded ears, silver coat and heavy frosty whiskers",
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "guardian",
+    "habitats": [
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-037",
+    "name": "Dünenspäher",
+    "type": "Stein",
+    "animal": "upright meerkat with sandy fur, sandstone ruff and tiny mineral claws, elongated body not a rodent ball",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-038",
+    "name": "Schieferassel",
+    "type": "Stein",
+    "animal": "low pillbug with overlapping flat dark slate plates, fourteen short legs and amber eyes",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-039",
+    "name": "Quarzklipp",
+    "type": "Stein",
+    "animal": "small rock hyrax with rounded ears, squat brown body and sparse quartz growths along shoulders",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-040",
+    "name": "Kieselbock",
+    "type": "Stein",
+    "animal": "small ibex with huge ridged gray stone horns curving backward, slim tan body and dark hooves",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-041",
+    "name": "Basaltstiefel",
+    "type": "Stein",
+    "animal": "thick-legged cassowary with basalt helmet, blue bare neck, black feather body and broad stone toes",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-042",
+    "name": "Geodenkauer",
+    "type": "Stein",
+    "animal": "rounded jawfish creature with one cavernous geode mouth rimmed by amethyst teeth, two short rocky feet",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-043",
+    "name": "Kalkfeder",
+    "type": "Stein",
+    "animal": "small hoopoe with fan-shaped limestone crest, buff wings and long narrow curved beak",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-044",
+    "name": "Bimsfloss",
+    "type": "Stein",
+    "animal": "stocky lungfish with porous pumice dorsal plates, stubby paired fin legs and broad head",
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "guardian",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-045",
+    "name": "Obsidianstich",
+    "type": "Stein",
+    "animal": "small black velvet worm with obsidian side spines, many stubby paired legs and two antennae",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-046",
+    "name": "Schotterkamm",
+    "type": "Stein",
+    "animal": "dimetrodon-like quadruped with tall jagged sandstone back sail, squat body and chunky short tail",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "desert",
+      "volcano",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-047",
+    "name": "Hypnosepia",
+    "type": "Psycho",
+    "animal": "cuttlefish with broad frilled mantle fin, W-shaped pupils and indigo flowing concentric patterns",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-048",
+    "name": "Traumalp",
+    "type": "Psycho",
+    "animal": "tall lilac alpaca with slender long neck and three detached hovering wool rings around it",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-049",
+    "name": "Gedankenlori",
+    "type": "Psycho",
+    "animal": "small rainbow lorikeet with a curled violet crest shaped like a question mark and bright attentive eyes",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-050",
+    "name": "Sternnase",
+    "type": "Psycho",
+    "animal": "star-nosed mole with a ring of pink fleshy nose rays, dark violet fur and broad digging palms",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-051",
+    "name": "Pendelohr",
+    "type": "Psycho",
+    "animal": "long-eared jerboa with pendulum-like earlobe tips, pale purple coat and long balancing tail",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-052",
+    "name": "Spiegelfloss",
+    "type": "Psycho",
+    "animal": "flat disk-shaped discus fish with mirrored silver flanks, violet eyespots and tiny fluttering fins",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-053",
+    "name": "Runenmanta",
+    "type": "Psycho",
+    "animal": "broad triangular glasswing moth with violet runic wing veins, thick white furry abdomen, insect anatomy",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-054",
+    "name": "Orakelmaki",
+    "type": "Psycho",
+    "animal": "small ring-tailed lemur with wide amber eyes, purple forehead swirl and balancing striped tail",
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "guardian",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-055",
+    "name": "Denkpolyp",
+    "type": "Psycho",
+    "animal": "anemone creature with violet tentacle crown, cream column body and two tiny eyes below the crown",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-056",
+    "name": "Faltflügel",
+    "type": "Psycho",
+    "animal": "origami-like angular lavender paper crane creature with round living eyes and delicate folded legs",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-057",
+    "name": "Nachtkompass",
+    "type": "Psycho",
+    "animal": "round indigo pangolin-like compass creature with a smooth disk body, revolving forehead needle and two short feet, no scales",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "guardian",
+    "habitats": [
+      "mushroom",
+      "swamp",
+      "snow"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-058",
+    "name": "Stachelfloss",
+    "type": "Gift",
+    "animal": "red lionfish with large purple-striped fan fins and needle-thin venom spines",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-059",
+    "name": "Nesselpelz",
+    "type": "Gift",
+    "animal": "long green caterpillar with distinct yellow stinging hair tufts, segmented body and many short legs",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-060",
+    "name": "Giftlori",
+    "type": "Gift",
+    "animal": "small slow loris with huge eyes, cream-purple mask and vivid venom markings on its forearms",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-061",
+    "name": "Dornteufel",
+    "type": "Gift",
+    "animal": "small thorny devil lizard with sandy violet thorn armor, blunt snout and curled spiny tail",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-062",
+    "name": "Drüsenkamm",
+    "type": "Gift",
+    "animal": "small crested newt with orange belly, black-green skin and vivid round poison glands on its neck",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-063",
+    "name": "Tintenkuss",
+    "type": "Gift",
+    "animal": "blue-ringed octopus with very short rounded mantle, vivid neon warning rings and curled short arms",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-064",
+    "name": "Stinkstreif",
+    "type": "Gift",
+    "animal": "small striped skunk with huge arched fluffy tail, pale green warning stripes and purple-black coat",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-065",
+    "name": "Rauchschnabel",
+    "type": "Gift",
+    "animal": "helmeted pitohui bird with orange-black plumage and a green toxic throat patch",
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-066",
+    "name": "Sumpfstachel",
+    "type": "Gift",
+    "animal": "crown-of-thorns starfish with twelve thick purple arms and bright yellow toxin spines",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-067",
+    "name": "Säureläufer",
+    "type": "Gift",
+    "animal": "vinegaroon with a long thin whip tail, chunky purple pincers and six short walking legs",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-068",
+    "name": "Blasentang",
+    "type": "Gift",
+    "animal": "living bladderwrack with grape-like yellow poison bladders, green ribbon fronds and root feet",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-069",
+    "name": "Pustelmund",
+    "type": "Gift",
+    "animal": "toxic sea cucumber with a thick magenta tube body, yellow knobbly surface and short oral tentacles",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-070",
+    "name": "Fingernacht",
+    "type": "Dunkel",
+    "animal": "aye-aye with huge batlike ears, shaggy charcoal coat, long thin middle fingers and gold eyes",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "forest"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-071",
+    "name": "Nachtmantel",
+    "type": "Dunkel",
+    "animal": "low perched nightjar with a broad flat mouth, charcoal-brown mottled feather cloak and tiny short legs",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "forest"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-072",
+    "name": "Ginsterhusch",
+    "type": "Dunkel",
+    "animal": "slender genet with dark spotted coat, pointed muzzle and very long banded tail",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "forest"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-073",
+    "name": "Mooriltis",
+    "type": "Dunkel",
+    "animal": "small polecat with a dark eye mask, long low chocolate body and cream muzzle",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "forest"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-074",
+    "name": "Samtschleicher",
+    "type": "Dunkel",
+    "animal": "black velvet worm with many tiny legs, soft purple skin and two delicate sensory antennae",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "forest"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-075",
+    "name": "Schleierrochen",
+    "type": "Dunkel",
+    "animal": "black ribbon-tailed ray with broad rounded wings and violet edges, no stars or magical symbols",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "forest"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-076",
+    "name": "Nachtschabe",
+    "type": "Dunkel",
+    "animal": "large glossy black cockroach with purple wing margins, long antennae and six sturdy legs",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "forest"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-077",
+    "name": "Kapuzenratte",
+    "type": "Dunkel",
+    "animal": "pouched giant rat with charcoal fur, drooping hood-like cheek folds and pink paws",
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "forest"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-078",
+    "name": "Dämmerhaken",
+    "type": "Dunkel",
+    "animal": "small black secretary bird with long slender legs and a swept-back crest of hooked feathers",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "forest"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-079",
+    "name": "Schwarzsporn",
+    "type": "Dunkel",
+    "animal": "small black platypus with broad pale bill, flat tail and discreet violet ankle spurs",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "forest"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-080",
+    "name": "Dornschatten",
+    "type": "Dunkel",
+    "animal": "black thorny stick insect with six angular twig legs and tiny glowing eyes",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "forest"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-081",
+    "name": "Rußbacke",
+    "type": "Dunkel",
+    "animal": "small dusky gelada monkey with thick shoulder mane and deep red chest patch",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "forest"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-082",
+    "name": "Schattenschnabel",
+    "type": "Dunkel",
+    "animal": "black shoebill bird with enormous shoe-shaped bill, short heavy legs and purple eyes",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "forest"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-083",
+    "name": "Dunkelwürger",
+    "type": "Dunkel",
+    "animal": "small masked shrike with hooked beak, black-and-silver feather cape and short pointed tail",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "forest"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-084",
+    "name": "Mondmusang",
+    "type": "Dunkel",
+    "animal": "small palm civet with long rounded dark body, cream forehead marking and heavy trailing tail",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "swamp",
+      "mushroom",
+      "forest"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-085",
+    "name": "Gluthahn",
+    "type": "Feuer",
+    "animal": "compact red rooster with ember comb, curved flame-colored tail feathers and dark sturdy legs",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-086",
+    "name": "Ofenkriech",
+    "type": "Feuer",
+    "animal": "flat red-orange nudibranch with exposed glowing back gill plumes and two hornlike rhinophores",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-087",
+    "name": "Funkenkrill",
+    "type": "Feuer",
+    "animal": "small scarlet mantis shrimp with large folded striking claws, vivid orange segmented tail and bead eyes",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-088",
+    "name": "Kohlenstorch",
+    "type": "Feuer",
+    "animal": "long-legged black stork with glowing orange beak and coal-tipped white wing feathers",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-089",
+    "name": "Essewachtel",
+    "type": "Feuer",
+    "animal": "round quail with cinnamon feathers, ember throat and tiny soot-black feet",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-090",
+    "name": "Schlackenzunge",
+    "type": "Feuer",
+    "animal": "long low fire skink with copper scales, glowing orange sides and black clawed feet",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-091",
+    "name": "Zunderschlaf",
+    "type": "Feuer",
+    "animal": "round red dormouse with soot-dark ears and a small wick-shaped glowing tail tip",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-092",
+    "name": "Glutgibbon",
+    "type": "Feuer",
+    "animal": "small long-armed gibbon with orange fur, dark face and flame-shaped pale cheek ruff",
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-093",
+    "name": "Lavasauger",
+    "type": "Feuer",
+    "animal": "tiny red leech creature with rounded suction-cup feet and ember spots, no legs",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-094",
+    "name": "Kesselkröter",
+    "type": "Feuer",
+    "animal": "round orange horned frog with soot-dark belly and two small chimney-shaped brow horns",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-095",
+    "name": "Aschenibis",
+    "type": "Feuer",
+    "animal": "curved-beaked ibis with smoky gray plumage, ember-red neck and long red toes",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-096",
+    "name": "Feuerkamm",
+    "type": "Feuer",
+    "animal": "red marine iguana with black body, blazing orange serrated dorsal crest and long tail",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-097",
+    "name": "Kaminmarder",
+    "type": "Feuer",
+    "animal": "slender rust-red marten with dark legs, pale glowing throat and long fluffy tail",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-098",
+    "name": "Schmelzmaul",
+    "type": "Feuer",
+    "animal": "round red hagfish with four short barbels, glowing orange circular mouth and finned tail",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-099",
+    "name": "Brandflügel",
+    "type": "Feuer",
+    "animal": "orange cock-of-the-rock bird with a huge semicircular flame crest and broad black wings",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-100",
+    "name": "Kupfergrille",
+    "type": "Feuer",
+    "animal": "thick copper-red cricket with big jointed hind legs, glowing abdominal bands and long antennae",
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-101",
+    "name": "Zitterbart",
+    "type": "Blitz",
+    "animal": "rounded electric catfish with thick yellow barbels, blue-gray skin and orange electrode spots",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-102",
+    "name": "Spulenfüßer",
+    "type": "Blitz",
+    "animal": "coiled millipede with alternating navy and gold conductive body rings and many tiny legs",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-103",
+    "name": "Antennenflug",
+    "type": "Blitz",
+    "animal": "yellow-blue hoverfly with two oversized antennae and clear wings, rounded striped abdomen",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-104",
+    "name": "Spannrüssel",
+    "type": "Blitz",
+    "animal": "Small electric elephant with a slate-blue stocky body, broad triangular gold ear panels, a short golden trunk and tiny ivory tusks",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-105",
+    "name": "Funkenmaus",
+    "type": "Blitz",
+    "animal": "tiny yellow elephant shrew with long snout, navy back stripe and long thin electric whiskers",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-106",
+    "name": "Zitterzunge",
+    "type": "Blitz",
+    "animal": "long blue electric eel with gold zigzag lateral line and tiny paired fins, no limbs",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-107",
+    "name": "Dynamoameise",
+    "type": "Blitz",
+    "animal": "large amber trap-jaw ant with huge hinged mandibles and a small glowing abdomen",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-108",
+    "name": "Wolkenquoll",
+    "type": "Blitz",
+    "animal": "small spotted quoll with slate-blue coat, golden spots and thick pointed tail",
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-109",
+    "name": "Blitzbürste",
+    "type": "Blitz",
+    "animal": "yellow-blue tenrec with upright quill brush, pointed muzzle and stubby legs",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-110",
+    "name": "Knisterfloh",
+    "type": "Blitz",
+    "animal": "golden springtail creature with a forked launching tail, round navy abdomen and six legs",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-111",
+    "name": "Stromsporn",
+    "type": "Blitz",
+    "animal": "small blue spur-winged lapwing with gold shoulder spikes, black mask and long yellow legs",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-112",
+    "name": "Gewittermolch",
+    "type": "Blitz",
+    "animal": "smooth dark blue olm with branching yellow external gills and short pink feet",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-113",
+    "name": "Zappelrüssel",
+    "type": "Blitz",
+    "animal": "small electric tapeti rabbit with drooping narrow ears, navy-yellow stripes and long twitching nose",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-114",
+    "name": "Teslaqualm",
+    "type": "Blitz",
+    "animal": "small living blue cumulonimbus cloud with a golden spiral core, tiny eyes and two trailing wisps",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-115",
+    "name": "Kabelschleife",
+    "type": "Blitz",
+    "animal": "blue ribbon worm with two long looping gold head antennae and flat sinuous body",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-116",
+    "name": "Funkenfächer",
+    "type": "Blitz",
+    "animal": "yellow fan-throated lizard with enormous navy-edged throat fan and thin long tail",
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-117",
+    "name": "Stromschnalz",
+    "type": "Blitz",
+    "animal": "bright yellow pistol shrimp with a huge blue snapping claw, tiny legs and striped tail",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "jungle",
+      "swamp"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-118",
+    "name": "Reliktfloss",
+    "type": "Geist",
+    "animal": "translucent pale violet coelacanth with visible soft glowing fin bones and thick lobed fins",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-119",
+    "name": "Nebelnaut",
+    "type": "Geist",
+    "animal": "small opossum with pale mask, purple mist fur and a long curling prehensile tail",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-120",
+    "name": "Schleierkauz",
+    "type": "Geist",
+    "animal": "barn owl with a large heart-shaped pale face, mist-frayed gray wings and small dark feet",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-121",
+    "name": "Laternenkieme",
+    "type": "Geist",
+    "animal": "deep sea lanternfish with a rounded transparent belly, rows of soft teal lights and large eyes",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-122",
+    "name": "Ahnenhorn",
+    "type": "Geist",
+    "animal": "small saola antelope with two very long straight pale horns, white face stripes and ghostly violet fur",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-123",
+    "name": "Trauerkran",
+    "type": "Geist",
+    "animal": "small demoiselle crane with long white ear plumes, pale translucent wings and dark thin legs",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-124",
+    "name": "Spuklöffel",
+    "type": "Geist",
+    "animal": "spoonbill bird with an exaggerated broad spoon-shaped translucent beak, white feathers and lilac accents",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-125",
+    "name": "Fadenspeer",
+    "type": "Geist",
+    "animal": "ghostly stick bug with a long thin bone-white body, six delicate jointed legs and blue eyes",
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-126",
+    "name": "Nebelspitz",
+    "type": "Geist",
+    "animal": "tiny ghost shrew with a very long pointed snout, pale smoky coat and pink nose",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-127",
+    "name": "Seelenanker",
+    "type": "Geist",
+    "animal": "living weathered ship anchor creature with round spectral eyes, two curved arms and pale cyan mist hair",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-128",
+    "name": "Mondscherbe",
+    "type": "Geist",
+    "animal": "small broken porcelain teapot creature with a face, two short feet and violet spirit steam, no humanoid body",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-129",
+    "name": "Wisperwels",
+    "type": "Geist",
+    "animal": "ghostly glass catfish with fully translucent slim body, long white barbels and lavender glowing spine",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-130",
+    "name": "Nebelglocke",
+    "type": "Geist",
+    "animal": "small floating antique bronze handbell creature with spectral eyes and two ribbonlike spirit arms",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-131",
+    "name": "Spukscholle",
+    "type": "Geist",
+    "animal": "flat white flounder with two large eyes on top, purple frilled fin edge and transparent tail",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-132",
+    "name": "Knochenschnurr",
+    "type": "Geist",
+    "animal": "tiny skeletal-looking ferret with a soft ivory coat, exposed bone-like markings and pale cyan tail plume",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-133",
+    "name": "Nebelkrone",
+    "type": "Geist",
+    "animal": "pale ghostly horseshoe crab with a rounded translucent shell, small spectral eyes and very long tail spike",
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "balanced",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-134",
+    "name": "Seelentau",
+    "type": "Geist",
+    "animal": "living dew drop caught inside a curled white dead leaf, two small eyes and rootlike feet",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-135",
+    "name": "Friedhofmoos",
+    "type": "Geist",
+    "animal": "small pale moss-covered burial urn creature with a rounded lid head, violet eyes and two squat feet",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "striker",
+    "habitats": [
+      "swamp",
+      "mushroom"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-136",
+    "name": "Segelfloss",
+    "type": "Luft",
+    "animal": "flying fish with enormous pale cyan pectoral wings, silver body and forked tail",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-137",
+    "name": "Fadenflug",
+    "type": "Luft",
+    "animal": "tiny jumping spider dangling from a broad silk balloon fan, pale blue body and eight short legs",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-138",
+    "name": "Nektarwirbel",
+    "type": "Luft",
+    "animal": "slender green-blue hummingbird with very long narrow beak, needle wings and small fan tail",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-139",
+    "name": "Windsack",
+    "type": "Luft",
+    "animal": "male frigatebird with enormous inflated pale blue throat pouch, long angular wings and forked tail",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-140",
+    "name": "Sturmsegler",
+    "type": "Luft",
+    "animal": "small swift with crescent-shaped swept wings, white throat and dark blue body",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-141",
+    "name": "Fallschirmgecko",
+    "type": "Luft",
+    "animal": "gliding gecko with a flat pale blue body, fringed sides and broad webbed toes",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-142",
+    "name": "Luftpolster",
+    "type": "Luft",
+    "animal": "small inflated pufferfish floating in air, pearly white skin, blue short spines and tiny fins",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-143",
+    "name": "Federkreisel",
+    "type": "Luft",
+    "animal": "small blue spinning maple-seed creature with two broad asymmetrical wing blades and round central eyes",
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-144",
+    "name": "Windschwalb",
+    "type": "Luft",
+    "animal": "swallow with extremely long forked ribbon tail, cream belly and azure back",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-145",
+    "name": "Böenlöffler",
+    "type": "Luft",
+    "animal": "roseate spoonbill with a long flat spoon bill, pale blue-pink feather wings and tall slim legs",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-146",
+    "name": "Wolkenbock",
+    "type": "Luft",
+    "animal": "small fluffy mountain goat with curled cloudlike white fleece and short swept-back blue horns",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-147",
+    "name": "Segelsteg",
+    "type": "Luft",
+    "animal": "basilisk lizard with tall blue sail crest, long thin toes and a slender whip tail",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-148",
+    "name": "Sturmschirm",
+    "type": "Luft",
+    "animal": "small dumbo octopus floating with two huge ear fins, pale blue skin and short webbed arms",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-149",
+    "name": "Flaumkugel",
+    "type": "Luft",
+    "animal": "round dandelion seed head creature with a fluffy white parachute crown, tiny eyes and two thin stalk feet",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-150",
+    "name": "Windschneider",
+    "type": "Luft",
+    "animal": "small skimmer bird with long narrow wings and an oversized lower beak, blue-white feathers",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-151",
+    "name": "Böenspringer",
+    "type": "Luft",
+    "animal": "small gliding frog with enormous blue webbed hands and feet and cream body",
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "balanced",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-152",
+    "name": "Wolkentänzer",
+    "type": "Luft",
+    "animal": "small crane fly with impossibly long thin legs, clear wing pair and blue striped abdomen",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-153",
+    "name": "Fächerhals",
+    "type": "Luft",
+    "animal": "small ruff bird with an enormous radial pale blue neck feather collar and dark head",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "striker",
+    "habitats": [
+      "forest",
+      "snow",
+      "jungle"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-154",
+    "name": "Schnabeldrak",
+    "type": "Drache",
+    "animal": "puffin dragon with huge orange triangular beak, rounded charcoal body, short white belly and tiny dragon wings",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "jungle",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-155",
+    "name": "Kammkrone",
+    "type": "Drache",
+    "animal": "upright basilisk dragon with large turquoise head sail, two long hind legs and slim tail",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "jungle",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-156",
+    "name": "Moordrak",
+    "type": "Drache",
+    "animal": "mudskipper dragon with high-set round eyes, huge foreflipper legs, tiny coral horns and an eel tail",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "jungle",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-157",
+    "name": "Bartendrall",
+    "type": "Drache",
+    "animal": "bearded dragon with wide spiky cheek ruff, copper scales, low broad body and no wings",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "jungle",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-158",
+    "name": "Krabbelwyrm",
+    "type": "Drache",
+    "animal": "velvet-worm dragon with many paired short legs, purple soft skin and two small gold horns",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "jungle",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-159",
+    "name": "Rüsseldrak",
+    "type": "Drache",
+    "animal": "tapir-faced dragon with short flexible trunk, stout teal body and small orange dorsal fins",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "jungle",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-160",
+    "name": "Langschwinge",
+    "type": "Drache",
+    "animal": "albatross dragon with enormously long narrow feather wings, hooked pale beak and dragon hind feet",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "jungle",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-161",
+    "name": "Panzerkranz",
+    "type": "Drache",
+    "animal": "ankylosaur dragon with broad rounded back armor, mint-green scales and a heavy flower-shaped tail club",
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "jungle",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-162",
+    "name": "Trompetendrall",
+    "type": "Drache",
+    "animal": "small dragon with a long trumpet-shaped snout, curled blue tail and orange throat pouch",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "jungle",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-163",
+    "name": "Kiemenfürst",
+    "type": "Drache",
+    "animal": "red frilled-shark dragon with six external pale gill frills, long eel body and small pectoral claw fins",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "jungle",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-164",
+    "name": "Nackenkraus",
+    "type": "Drache",
+    "animal": "frilled lizard dragon with enormous orange circular neck frill, small emerald head and slim tail",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "jungle",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-165",
+    "name": "Buckeldrak",
+    "type": "Drache",
+    "animal": "humpback-whale dragon with huge foreflippers, dark blue knobbly head, small gold horns and no hind legs",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "jungle",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-166",
+    "name": "Geweihdrak",
+    "type": "Drache",
+    "animal": "small caribou-faced dragon with broad palmate gold antlers, rust scales and cloven claw feet",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "jungle",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-167",
+    "name": "Sichelwyrm",
+    "type": "Drache",
+    "animal": "long emerald dragon with a sideways crescent-shaped head crest, tiny forearms and thick coiled tail",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "jungle",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-168",
+    "name": "Schnauzenkrone",
+    "type": "Drache",
+    "animal": "baby gharial dragon with very long narrow snout, rounded nose bulb and olive scales",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "jungle",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-169",
+    "name": "Korkenzieher",
+    "type": "Drache",
+    "animal": "slender pink dragon with a corkscrew tail, tiny curled horns and two small wing membranes",
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "jungle",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-170",
+    "name": "Sporndrall",
+    "type": "Drache",
+    "animal": "rooster-legged dragon with shaggy red neck feathers, long black sickle tail and green scales",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "jungle",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-171",
+    "name": "Faltenfürst",
+    "type": "Drache",
+    "animal": "wrinkled bulldog-faced dragon with low lavender body, folded bat ears and two short ivory tusks",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "jungle",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-172",
+    "name": "Flossenkranz",
+    "type": "Drache",
+    "animal": "leafy sea dragon with branching mint leaf fins, long gold snout and delicate upright body",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "jungle",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-173",
+    "name": "Scherenniet",
+    "type": "Stahl",
+    "animal": "steel-blue lobster with massive riveted pincers, red joints and segmented armored tail",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-174",
+    "name": "Scharnierassel",
+    "type": "Stahl",
+    "animal": "low iron pillbug with overlapping hinged silver plates, brass joints and many short legs",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-175",
+    "name": "Ambosswalross",
+    "type": "Stahl",
+    "animal": "heavy steel-gray walrus with short blunt metal tusks, broad whiskered muzzle and bronze flippers",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-176",
+    "name": "Schraubenschnabel",
+    "type": "Stahl",
+    "animal": "silver crossbill bird with two crossed steel beak tips, copper wing feathers and short feet",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-177",
+    "name": "Klingenfeder",
+    "type": "Stahl",
+    "animal": "small secretary bird with steel blade feather crest, white metal body and long black jointed legs",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-178",
+    "name": "Zinnschnecke",
+    "type": "Stahl",
+    "animal": "tin snail with a polished spiral shell, brass eye stalks and broad flexible steel foot",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-179",
+    "name": "Stahlspinne",
+    "type": "Stahl",
+    "animal": "compact jumping spider with eight articulated steel legs, copper big eyes and black joint seams",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-180",
+    "name": "Bolzenbiber",
+    "type": "Stahl",
+    "animal": "small beaver with a broad flat iron paddle tail, copper fur plates and two metal incisors",
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-181",
+    "name": "Nietenmungo",
+    "type": "Stahl",
+    "animal": "long low mongoose with brushed silver fur armor, bronze cheek plates and a narrow segmented tail",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-182",
+    "name": "Kesselbauch",
+    "type": "Stahl",
+    "animal": "round metal manatee with a bronze belly boiler plate, riveted flippers and a friendly blunt snout",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-183",
+    "name": "Gabelhorn",
+    "type": "Stahl",
+    "animal": "small silver stag beetle with fork-shaped bronze mandibles and thick black articulated legs",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-184",
+    "name": "Klammerhüpfer",
+    "type": "Stahl",
+    "animal": "steel grasshopper with paperclip-shaped spring hind legs, green metal wing covers and long antennae",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-185",
+    "name": "Rostkralle",
+    "type": "Stahl",
+    "animal": "little iron wolverine with a rust-red back, heavy silver foreclaws and short broad muzzle",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-186",
+    "name": "Magnetmanta",
+    "type": "Stahl",
+    "animal": "broad silver manta ray with horseshoe magnet horn tips, dark navy underside and thin wire tail",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-187",
+    "name": "Drahtling",
+    "type": "Stahl",
+    "animal": "small long-legged wire-haired terrier with steel curls, copper brows and upright ears",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-188",
+    "name": "Hammerschopf",
+    "type": "Stahl",
+    "animal": "small hammer-headed bat with a massive rectangular silver muzzle, black metal wings and bronze ears",
+    "rarity": 1,
+    "rarityTier": "epic",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-189",
+    "name": "Zahnradmolch",
+    "type": "Stahl",
+    "animal": "short silver newt with a row of bronze gear-shaped back plates, small feet and thick finned tail",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-190",
+    "name": "Eisenmuschel",
+    "type": "Stahl",
+    "animal": "heavy clamshell creature with a ridged steel shell, bright copper pearl core and two stout metal feet",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-191",
+    "name": "Kupferquokka",
+    "type": "Stahl",
+    "animal": "round copper quokka with broad smiling muzzle, silver cheek plates and short thick tail",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-192",
+    "name": "Bohrschwein",
+    "type": "Stahl",
+    "animal": "small iron aardvark with a long spiral drill snout, large tubular ears and low silver body",
+    "rarity": 2,
+    "rarityTier": "uncommon",
+    "role": "guardian",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-193",
+    "name": "Stahlhecht",
+    "type": "Stahl",
+    "animal": "slender silver pike with long iron jaws, sharp copper fins, dark joint seams and a forked steel tail",
+    "rarity": 1,
+    "rarityTier": "rare",
+    "role": "striker",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  },
+  {
+    "id": "new241-194",
+    "name": "Kettenschupp",
+    "type": "Stahl",
+    "animal": "small pangolin with chainmail-shaped silver scales, long tapering tail and bronze claws",
+    "rarity": 3,
+    "rarityTier": "common",
+    "role": "balanced",
+    "habitats": [
+      "volcano",
+      "desert"
+    ],
+    "edition": "Erweiterung 241",
+    "base": 34,
+    "atk": 12,
+    "def": 7
+  }
+]

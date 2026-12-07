@@ -1,0 +1,9 @@
+{
+  "reason": "Move impact to separate outer picture container with CSS keyframes; retain reduced-motion preference, mirroring, anchors and all prior masks.",
+  "files": {
+    "css/round-combat-186.css": "776015eefcc05040222a0847c1b9d345936a2cdd8917cf02f3cf8499b4fb6486",
+    "index.html": "e084897171e66c33ee66277b52a796a254ca4ec9d963cbfdc2ab29ad43ab5500",
+    "js/bundles-197/runtime-11.js": "e204e8630d815b232edad1bec054efa4c010a29d86301f8522d4db047bc3d65c",
+    "js/interface/combat-animations.js": "5f7a777985d2dfa690f87e2bd2e31dce4cf8dbf464a4322e95c4eadfd4d7880f"
+  }
+}

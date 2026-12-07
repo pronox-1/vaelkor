@@ -1,0 +1,1 @@
+Aktuelle Grafikquelle: sieben vom Nutzer gelieferte PNG-Tafeln, Stand01.12.2026. Zuordnung: reports/kreaturen-template-import-229.md. Die49 zugeordneten Identitäten ersetzen ihre bisherigen Normal- und Shinybilder. Seiten5/6 sind gegenüber der vorherigen Lieferung vertauscht.

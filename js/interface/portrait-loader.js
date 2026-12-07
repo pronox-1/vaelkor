@@ -29,8 +29,25 @@
  function install(root){if(root.VaelkorPortraits)return root.VaelkorPortraits;const doc=root.document,overlay=doc.getElementById('fusionOverlay'),loader=createLoader({Image:root.Image,setTimeout:root.setTimeout.bind(root),clearTimeout:root.clearTimeout.bind(root),limit:128,budget:root.VaelkorGraphics147}),jobs=new WeakMap();
   const url=m=>m?(root.VaelkorAreas208?.monsterURL(m)||vkBattleImageUrl(m.id,!!m.shiny)):null;
   const warmer=createWarmer({Image:root.Image,setTimeout:root.setTimeout.bind(root),clearTimeout:root.clearTimeout.bind(root),scheduler:root.VaelkorAssetQueue145,onReady:(url,image)=>loader.prime(url,image),shouldWarm:url=>loader.status(url)!=='ready',isAvailable:url=>['ready','pending'].includes(loader.status(url)),request:url=>loader.load(url,'low')});let regionKey=null;
-  function warmRegion(){if(doc.hidden||root.navigator?.connection?.saveData||/^(slow-)?2g$/.test(root.navigator?.connection?.effectiveType||'')||!data.team?.length)return;try{const region=vkRegionForZone(data.zone).key;const key=region+'|'+data.team.map(m=>m.uid+':'+url(m)).join(',');if(key===regionKey)return;regionKey=key;const byChance=(a,b)=>b.probability-a.probability||String(a.id).localeCompare(String(b.id));const pool=[...vkSpawnDistribution(region,false,null).sort(byChance),...vkSpawnDistribution(region,true,null).sort(byChance)];const own=data.team.map(url);for(const u of own)loader.load(u);warmer.replace([...own,...pool.map(m=>url({...m,shiny:false})),...pool.slice(0,8).map(m=>url({...m,shiny:true}))]);}catch(error){root.console?.warn('Portrait prewarm:',error.message);}}
-  function hydrate(b,job){if(fusionBattle!==b||jobs.get(b)!==job)return;const used=new Set();for(const target of overlay.querySelectorAll('.vaelkorFighter .v9EncounterArt img')){const image=loader.image(target.getAttribute('src'));if(!image||used.has(image))continue;used.add(image);if(image===target||typeof target.replaceWith!=='function'||typeof image.setAttribute!=='function')continue;for(const attr of Array.from(image.attributes||[]))if(attr.name!=='src')image.removeAttribute(attr.name);for(const attr of Array.from(target.attributes||[]))if(attr.name!=='src')image.setAttribute(attr.name,attr.value);image.loading='eager';image.decoding='async';image.fetchPriority='high';target.replaceWith(image);}}
+  // Keep optional decoding smaller than the portrait cache: warming the whole
+  // expanded catalogue used to evict both common encounters and the own team.
+  function warmRegion(){
+   if(doc.hidden||fusionBattle||root.navigator?.connection?.saveData||/^(slow-)?2g$/.test(root.navigator?.connection?.effectiveType||'')||!data.team?.length)return;
+   try{
+    const region=vkRegionForZone(data.zone).key,clock=root.VaelkorClock?.state?.()||null;
+    let location=null;try{location=doc.getElementById('vkIntegratedWorld')?.contentWindow?.VaelkorAdventure102?.habitat?.()||null;}catch(_){}
+    const own=data.team.map(url).filter(Boolean);loader.protect(own);
+    const phase=location?.key==='cave'?'underground':clock?(clock.daylight?'day':'night'):'any';
+    const key=[region,location?.key||region,phase,data.team.map(m=>m.uid+':'+url(m)).join(',')].join('|');
+    if(key===regionKey)return;regionKey=key;
+    const byChance=(a,b)=>b.probability-a.probability||String(a.id).localeCompare(String(b.id));
+    const common=vkSpawnDistribution(region,false,clock,location).sort(byChance).slice(0,16);
+    const rare=vkSpawnDistribution(region,true,clock,location).sort(byChance).slice(0,2);
+    for(const u of own)loader.load(u);
+    warmer.replace([...own,...common.map(m=>url({...m,shiny:false})),...rare.map(m=>url({...m,shiny:false})),...common.slice(0,2).map(m=>url({...m,shiny:true}))]);
+   }catch(error){root.console?.warn('Portrait prewarm:',error.message);}
+  }
+  function hydrate(b,job){if(fusionBattle!==b||jobs.get(b)!==job)return;const used=new Set();for(const target of overlay.querySelectorAll('.vaelkorFighter .v9EncounterArt img')){if(target.hasAttribute?.('data-combat-pose238'))continue;const image=loader.image(target.getAttribute('src'));if(!image||used.has(image))continue;used.add(image);if(image===target||typeof target.replaceWith!=='function'||typeof image.setAttribute!=='function')continue;for(const attr of Array.from(image.attributes||[]))if(attr.name!=='src')image.removeAttribute(attr.name);for(const attr of Array.from(target.attributes||[]))if(attr.name!=='src')image.setAttribute(attr.name,attr.value);image.loading='eager';image.decoding='async';image.fetchPriority='high';target.replaceWith(image);}}
   const beforePortrait=fusionPortrait;fusionPortrait=function(m,battle208=false){if(battle208&&m&&loader.status(url(m))==='failed'&&url(m)!==vkBattleImageUrl(m.id,!!m.shiny))return beforePortrait(m,false).replace(/<img\b/g,'<img loading="eager" decoding="async" fetchpriority="high"');if(battle208&&m&&loader.status(url(m))==='failed')return '<span class="vkPortraitFallback" role="img" aria-label="'+fesc(displayName(m))+' · Bild nicht verfügbar"><b>'+fesc(fpal(MS(m).type)[2])+'</b><small>Bild nicht verfügbar</small></span>';const html=beforePortrait(m,battle208);return fusionBattle?html.replace(/<img\b/g,'<img loading="eager" decoding="async" fetchpriority="high"'):html;};
   const renderBefore=renderFusionBattle;
   renderFusionBattle=function(...args){const b=fusionBattle;if(!b)return renderBefore.apply(this,args);const monsters=[...b.hero.team,...b.enemy.team].map(u=>u.m),critical=[fusionActive(b.hero)?.m,fusionActive(b.enemy)?.m].filter(Boolean),key=critical.map(url).join('|');let job=jobs.get(b);

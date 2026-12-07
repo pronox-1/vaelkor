@@ -1,0 +1,7 @@
+{
+  "reason": "User-requested outdoor mounted saddle pixel alignment, monk clearance, unchanged original poses and gait.",
+  "files": {
+    "script-09.js": "3a91c1bbabccf5a7f38b6b68f5fd23d6faf01007ffe0ebde5a73f0ad0ce2d229",
+    "js/world/mount-world.inc.js": "8c00a496621030f07d4012f80e321ced73f7034cb106551f43e4e1ebc8a3b4c0"
+  }
+}

@@ -5,7 +5,6 @@
  Wasser:['#34cce9','<path d="M32 12C28 21 18 30 18 39a14 14 0 0 0 28 0c0-9-10-18-14-27Z"/>'],
  Natur:['#8bec50','<path d="M48 15C25 16 15 23 17 37c1 4 3 6 6 7 4-9 11-16 20-22-7 7-13 15-17 25 19 3 24-12 22-32Z"/>'],
  Blitz:['#ffe253','<path d="m36 11-20 25h14l-3 18 23-28H35l1-15Z"/>'],
- Erde:['#dbab56','<path d="M13 29c9 0 12-8 19-8 8 0 12 8 19 8v6c-10 0-14-7-19-7-6 0-10 7-19 7Zm0 13c9 0 13-7 19-7s10 7 19 7v6c-9 0-13-6-19-6s-10 6-19 6Z"/>'],
  Stein:['#b5c0ce','<path d="m12 46 10-22 7 14 9-22 15 30H12Z"/><path d="m22 24 7 14-4 8h-5l5-9Z" fill="#8191a3"/>'],
  Eis:['#adf0ff','<g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><path d="M32 12v40M15 22l34 20M15 42l34-20M26 16l6 5 6-5M26 48l6-5 6 5M15 29l8-1-1-8M42 44l-1-8 8-1M15 35l8 1-1 8M42 20l-1 8 8 1"/></g>'],
  Luft:['#a6f1f1','<path d="M9 35c11-16 24 5 36-6 6-5 4-12-1-14-6-2-12 4-8 9-9-4-4-15 5-15 16-1 22 19 8 28-15 10-27-8-40-2Zm4 9c13-12 26 7 39-5-7 18-25 2-39 8Zm6 9c8-10 17 1 26-2-7 11-19-2-26 5Z"/>'],
@@ -18,8 +17,8 @@
  Psycho:['#e955bf','<path fill-rule="evenodd" d="M9 32c8-11 16-17 23-17s16 6 23 17c-8 11-16 17-23 17S16 43 9 32Zm8 0c5 6 10 11 15 11s10-5 15-11c-5-6-10-11-15-11s-10 5-15 11Z"/><circle cx="32" cy="32" r="8"/>'],
  Neutral:['#d8dfe6','<path d="m32 12 18 20-18 20-18-20 18-20Z"/>']
  };
- const types=Object.freeze(Object.keys(glyphs)),normalize=t=>t==='Normal'||!glyphs[t]?'Neutral':t,escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- function svg(t,card=false){const [color,shape]=glyphs[normalize(t)];return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="'+(card?'2 2 60 60':'0 0 64 64')+'"><defs><linearGradient id="rim" x2=".8" y2="1"><stop stop-color="#fff0bd"/><stop offset=".35" stop-color="#bb8d49"/><stop offset=".65" stop-color="#76582e"/><stop offset="1" stop-color="#e4bc77"/></linearGradient></defs><circle cx="32" cy="32" r="30" fill="#091323" stroke="url(#rim)" stroke-width="1.5"/><circle cx="32" cy="32" r="28.8" fill="none" stroke="'+color+'" stroke-opacity=".12"/><g color="'+color+'" fill="'+color+'">'+shape+'</g></svg>';}
+ const types=Object.freeze(Object.keys(glyphs)),normalize=t=>['Erde','Fels','Sand','Erde/Sand','Stein/Fels'].includes(t)?'Stein':t==='Normal'||!glyphs[t]?'Neutral':t,escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function svg(t,card=false){const [color,shape]=glyphs[normalize(t)];return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="'+(card?'2 2 60 60':'0 0 64 64')+'"><defs><linearGradient id="rim" x2=".8" y2="1"><stop stop-color="#fff0bd"/><stop offset=".35" stop-color="#bb8d49"/><stop offset=".65" stop-color="#76582e"/><stop offset="1" stop-color="#e4bc77"/></linearGradient></defs><circle cx="32" cy="32" r="30" fill="#091323" stroke="url(#rim)" stroke-width="1.5"/><circle cx="32" cy="32" r="28.8" fill="none" stroke="'+color+'" stroke-opacity=".12"/><g color="'+color+'" fill="'+color+'"'+(normalize(t)==='Feuer'?' transform="translate(32 32) scale(.8) translate(-32 -34.5)"':'')+'>'+shape+'</g></svg>';}
  const urls=Object.freeze(Object.fromEntries([...types,'Normal'].map(t=>[t,'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg(t))])));
  const cardURLs=Object.freeze(Object.fromEntries([...types,'Normal'].map(t=>[t,'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg(t,true))])));
  function html(t){const e=normalize(t);return '<img class="vkElementIcon221" data-element-symbol221="'+e+'" src="'+urls[e]+'" alt="" aria-hidden="true" width="24" height="24" decoding="async">';}

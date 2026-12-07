@@ -1,0 +1,18 @@
+{
+  "reason": "User-authorized complete natural-but-cute redraw of all271 species and shiny variants. Only URLs, facing/anchor metadata, clean-art legacy filter bypass and generated bundles change. Movement, combat rules, saves and layout remain unchanged.",
+  "files": {
+    "index.html": "42531b57b61977299e31a80daa421dd3bd6f07373bfd511fde7b0d2ce202fdc7",
+    "js/interface/monster-art.js": "753e5a9a247ea30007b5f46093abcd0df307b5339d0e703b701661ebc4ce6c35",
+    "js/interface/duel-ground.js": "5c49ea414dcdb20df820fdea22160edc9295666a84dfe99ffcc1879edd25943a",
+    "js/interface/area-backgrounds.js": "1f32e51cb44c144ae10941419e026dd1d4251ba53cb1b7c43b9911dca40105ff",
+    "js/script-02.js": "4fbbc8cff7aba1c762062c003a4e282033bdb88a10021dd8fe64e03aa77be928",
+    "js/bundles-197/runtime-1.js": "dd6ff99b205184056122f36af9e40111c1ef93508223f00bf90094401cb03329",
+    "js/bundles-197/runtime-7.js": "9476f192f23d781ea8bfd7b64bcd836a807200b84bc9f7e8b8bcc2c93f4bbbce",
+    "interface/monster-art.js": "753e5a9a247ea30007b5f46093abcd0df307b5339d0e703b701661ebc4ce6c35",
+    "interface/duel-ground.js": "5c49ea414dcdb20df820fdea22160edc9295666a84dfe99ffcc1879edd25943a",
+    "interface/area-backgrounds.js": "1f32e51cb44c144ae10941419e026dd1d4251ba53cb1b7c43b9911dca40105ff",
+    "script-02.js": "4fbbc8cff7aba1c762062c003a4e282033bdb88a10021dd8fe64e03aa77be928",
+    "bundles-197/runtime-1.js": "dd6ff99b205184056122f36af9e40111c1ef93508223f00bf90094401cb03329",
+    "bundles-197/runtime-7.js": "9476f192f23d781ea8bfd7b64bcd836a807200b84bc9f7e8b8bcc2c93f4bbbce"
+  }
+}

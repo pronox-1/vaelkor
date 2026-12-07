@@ -1,0 +1,10 @@
+{
+  "reason": "User requested registration of original mount art across idle and movement, compact catalog, 15% exterior tree/shrub scale. Texture pixels and approved gait are unchanged.",
+  "files": {
+    "script-09.js": "d08683b08b508d5ade365c04f907bfdf9d0de908512bf5ea631272fb2b879145",
+    "js/world/motion-skins.js": "4cdcf0a84c04eacb024bfc317c8435b4f829d17d7e5a9abd9df0af5779e018bc",
+    "js/world/mount-walk-art.js": "a1eab58c7818820269a034d008a9342bf17fea4da99d8fb87567220e2737dde8",
+    "js/world/mount-world.inc.js": "ba5e843097d661269ef3f9d98297db44dc9541a603630f16b644c6bd136054b5",
+    "js/world/scene-quality.inc.js": "44e61d8d2acec0410613db88ab8bc287ac370bd1ceafbd1d5145f13d2052514f"
+  }
+}

@@ -187,18 +187,17 @@ sorted.length=0;sorted.push(...dictionary.entries());sorted.sort((a,b)=>b[0].len
 // Compile once; process changed subtrees only. No language work runs in the movement loop.
 const original=new WeakMap(),last=new WeakMap(),attributeState=new WeakMap(),cache=new Map(),dirty=new Set(),watched=new WeakMap(),canvases=new WeakSet();
 let language='de',pending=false,matcher=null,compiled=0,visited=0,flushes=0,fullScans=0;
+const exactOnly228=new Set(window.VaelkorLanguageCatalog?.exactOnly228||[]);
 const SKIP=new Set(['SCRIPT','STYLE','TEXTAREA','NOSCRIPT','CODE','SVG','CANVAS','IMG','PICTURE','IFRAME']);
-const escape=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
-// Factor shared prefixes before compiling. Longest phrases still win, with the
-// same Unicode word boundaries, without repeating thousands of lookarounds.
-function phrasePattern224(entries){
- const tree={next:new Map(),end:false},word=c=>/[\p{L}\p{N}]/u.test(c);
- for(const[de,en]of entries){if(!de||de===en)continue;let node=tree;for(const c of de){if(!node.next.has(c))node.next.set(c,{next:new Map(),end:false});node=node.next.get(c);}node.end=word([...de].at(-1))?'(?![\\p{L}\\p{N}])':true;}
- function branch(node){const parts=[...node.next].map(([c,n])=>escape(c)+branch(n));if(node.end)parts.push(node.end===true?'':node.end);return parts.length===1?parts[0]:'(?:'+parts.join('|')+')';}
- return [...tree.next].map(([c,n])=>(word(c)?'(?<![\\p{L}\\p{N}])':'')+escape(c)+branch(n)).join('|');
-}
-function compile(){for(const[de,en]of [...dictionary])if(de.length<65&&de!==de.toUpperCase())dictionary.set(de.toUpperCase(),en.toUpperCase());sorted.length=0;sorted.push(...dictionary.entries());sorted.sort((a,b)=>b[0].length-a[0].length);matcher=new RegExp(phrasePattern224(sorted),'gu');compiled++;cache.clear();}
-function translate(str){if(typeof str!=='string'||!/[\p{L}]/u.test(str))return str;if(cache.has(str))return cache.get(str);const exact=dictionary.get(str.trim()),out=exact?str.replace(str.trim(),exact):str.replace(matcher,key=>dictionary.get(key)||key);if(cache.size>=1024)cache.delete(cache.keys().next().value);cache.set(str,out);return out;}
+// Match longest phrases directly in the original text. Avoid cold compilation
+// of one enormous Unicode regex when the card catalogue grows.
+const languageWord230=/[\p{L}\p{N}]/u;
+function priorChar230(str,i){if(i<=0)return '';const c=str.charCodeAt(i-1);return c>=0xdc00&&c<=0xdfff&&i>1?String.fromCodePoint(str.codePointAt(i-2)):str[i-1];}
+function compile(){for(const[de,en]of [...dictionary])if(de.length<65&&de!==de.toUpperCase())dictionary.set(de.toUpperCase(),en.toUpperCase());sorted.length=0;sorted.push(...dictionary.entries());sorted.sort((a,b)=>b[0].length-a[0].length);matcher=null;compiled++;cache.clear();}
+function phraseTrie230(){if(matcher)return matcher;matcher={next:new Map(),end:null};for(const[de,en]of sorted){if(!de||de===en||exactOnly228.has(de))continue;let node=matcher;for(const c of de){if(!node.next.has(c))node.next.set(c,{next:new Map(),end:null});node=node.next.get(c);}node.end={key:de,word:languageWord230.test(priorChar230(de,de.length))};}return matcher;}
+function translateParts230(str){const tree=phraseTrie230();let out='',i=0;while(i<str.length){const first=String.fromCodePoint(str.codePointAt(i));let node=tree.next.get(first),j=i+first.length,best=null,end=i;if(node&&!(languageWord230.test(first)&&languageWord230.test(priorChar230(str,i)))){while(node){const next=j<str.length?String.fromCodePoint(str.codePointAt(j)):'';if(node.end&&!(node.end.word&&languageWord230.test(next))){best=node.end.key;end=j;}if(!next)break;node=node.next.get(next);j+=next.length;}}if(best){out+=dictionary.get(best)||best;i=end;}else{out+=first;i+=first.length;}}return out;}
+function translate(str){if(typeof str!=='string'||!/[\p{L}]/u.test(str))return str;if(cache.has(str))return cache.get(str);const exact=dictionary.get(str.trim()),out=exact?str.replace(str.trim(),exact):translateParts230(str);if(cache.size>=1024)cache.delete(cache.keys().next().value);cache.set(str,out);return out;}
+
 function nodeText(n){const current=n.nodeValue;if(!original.has(n)||last.has(n)&&current!==last.get(n))original.set(n,current);const target=language==='en'?translate(original.get(n)):original.get(n);last.set(n,target);if(current!==target)n.nodeValue=target;}
 function attrs(el){let state=attributeState.get(el);if(!state){state={};attributeState.set(el,state);}for(const attr of ['title','aria-label','placeholder','alt']){if(!el.hasAttribute?.(attr))continue;const current=el.getAttribute(attr),old=state[attr];const base=!old||current!==old.last?current:old.base,target=language==='en'?translate(base):base;state[attr]={base,last:target};if(current!==target)el.setAttribute(attr,target);}}
 function process(root){const stack=[root];while(stack.length){const n=stack.pop();if(!n)continue;visited++;if(n.nodeType===3){nodeText(n);continue;}if(n.nodeType!==1&&n.nodeType!==9)continue;if(n.nodeType===1){if(n.id==='vkLanguage'||n.hasAttribute?.('data-no-translate'))continue;const tag=String(n.tagName||'').toUpperCase();if(SKIP.has(tag)){if(tag==='IFRAME')attachFrame(n);continue;}attrs(n);}const children=n.childNodes||[];for(let i=children.length-1;i>=0;i--)stack.push(children[i]);}}

@@ -11,7 +11,7 @@ pad.querySelectorAll('[data-move]').forEach(b=>{b.innerHTML=b.dataset.move==='ce
 const keys={ArrowUp:'up',ArrowDown:'down',ArrowLeft:'left',ArrowRight:'right',KeyW:'up',KeyS:'down',KeyA:'left',KeyD:'right'};
 const held=new Map();let sent=null,exploring=false;
 function command(vkCommand,extra={}){frame.contentWindow?.postMessage({vkCommand,...extra},'*')}
-function available(){return !world.classList.contains('hidden')&&overlay.hidden&&document.getElementById('starteroverlay').classList.contains('hidden')&&!document.getElementById('vkGenderOverlay')?.classList.contains('show')}
+function available(){return document.getElementById('vkLAN235')?.hidden!==false&&document.getElementById('vkWardrobe88')?.hidden!==false&&!world.classList.contains('hidden')&&overlay.hidden&&document.getElementById('starteroverlay').classList.contains('hidden')&&!document.getElementById('vkGenderOverlay')?.classList.contains('show')}
 function updateInput(){
  const dir=[...held.values()].pop()||null;
  if(dir!==sent){sent=dir;if(dir)command('movePress',{dir});else command('moveRelease')}

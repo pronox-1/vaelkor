@@ -12,6 +12,8 @@
   const exit={x:15.5,y:34.5},spawn={x:15.5,y:32.5};carve(14,30,3,6);connect({cx:15,cy:31},rooms[5]);
   const chestRoom=rooms[Math.floor(r()*3)],chest={id:'cave-chest',asset:'chest',x:chestRoom.cx+.5,y:chestRoom.y+2.1,w:1.8,h:1.7,solid:true};props.push(chest);
   for(let i=0;i<rooms.length;i++){const q=rooms[i];props.push({id:'torch-'+i,asset:'torch',x:q.x+1.5,y:q.y+1.4,w:.8,h:1.5,solid:false,light:true});for(let j=0;j<2;j++){const pool=['crystals','stalagmites','rock','barrel','crate','cart','mushrooms','bones'];props.push({id:'detail-'+i+'-'+j,asset:pool[Math.floor(r()*pool.length)],x:j?q.x+q.w-1.5:q.x+1.5,y:q.y+q.h-1.2,w:1.3+r()*.45,h:1.3+r()*.4,solid:false});}}
+  // Visible blue crystal clusters are deposits too; stable keys reuse the existing harvest journal.
+  for(const o of props)if(o.asset==='crystals'){o.id='cave210|'+key+'|cluster242|'+o.id;o.mineral210='blueCrystal';o.caveKey210=key;o.crystalCluster242=true;}
   return{version:208,key,seed,w,h,cells,rooms,props,chest,spawn,exit,kind:'cave',items:[],blockers:[],lights:props.filter(p=>p.light).map(p=>({x:p.x,y:p.y}))};
  }
  function pass(plan,x,y){if(!plan)return false;return[[-.21,-.17],[.21,-.17],[-.21,.17],[.21,.17]].every(([dx,dy])=>plan.cells[Math.floor(y+dy)*plan.w+Math.floor(x+dx)]===1&&x+dx>=0&&x+dx<plan.w&&y+dy>=0&&y+dy<plan.h);}

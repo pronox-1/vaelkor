@@ -1,8 +1,17 @@
-/* v77: larger exploration controls in browser fullscreen only. */
-html:fullscreen body.vk-exploring #world .dpad{grid-template-columns:repeat(3,56px)!important;grid-template-rows:repeat(3,52px)!important}
-html:fullscreen body.vk-exploring #world .dpad button{width:56px!important;height:52px!important;min-height:52px!important;border-radius:14px!important}
-html:fullscreen body.vk-exploring #world .dpad button svg{width:26px;height:26px}
+/* v227: use extra fullscreen space; windowed controls retain their approved layout. */
+html:is(:fullscreen,:-webkit-full-screen,.vk-expanded) body.vk-exploring{--vk-pad-cell227:clamp(56px,min(8dvh,calc((100vw - 184px)/3)),74px)}
+html:is(:fullscreen,:-webkit-full-screen,.vk-expanded) body.vk-exploring #world .dpad{grid-template-columns:repeat(3,var(--vk-pad-cell227))!important;grid-template-rows:repeat(3,var(--vk-pad-cell227))!important}
+html:is(:fullscreen,:-webkit-full-screen,.vk-expanded) body.vk-exploring #world .dpad button[data-move]{width:var(--vk-pad-cell227)!important;height:var(--vk-pad-cell227)!important;min-height:var(--vk-pad-cell227)!important;border-radius:14px!important}
+html:is(:fullscreen,:-webkit-full-screen,.vk-expanded) body.vk-exploring #world .dpad button[data-move] svg{width:calc(var(--vk-pad-cell227)*.46);height:calc(var(--vk-pad-cell227)*.46)}
 @media(max-width:849px) and (min-height:541px){
- html:fullscreen body.vk-exploring #world>.layout>.panel:first-child{grid-template-rows:28px minmax(0,1fr) 166px!important}
- html:fullscreen body.vk-exploring #world .mapwrap{width:min(100cqw,calc((100cqh - 212px)*480/608))!important}
+ html:is(:fullscreen,:-webkit-full-screen,.vk-expanded) body.vk-exploring #world>.layout>.panel:first-child{grid-template-rows:28px minmax(0,1fr) calc(var(--vk-pad-cell227)*3 + 10px)!important}
+ html:is(:fullscreen,:-webkit-full-screen,.vk-expanded) body.vk-exploring #world .mapwrap{width:min(100cqw,calc((100cqh - var(--vk-pad-cell227)*3 - 56px)*480/608))!important}
 }
+@media(min-width:850px),(max-height:540px) and (min-width:560px){
+ html:is(:fullscreen,:-webkit-full-screen,.vk-expanded) body.vk-exploring #world>.layout>.panel:first-child{grid-template-columns:minmax(0,1fr) calc(var(--vk-pad-cell227)*3 + 90px)!important;max-width:1100px!important}
+ html:is(:fullscreen,:-webkit-full-screen,.vk-expanded) body.vk-exploring #world .mapwrap{width:min(calc(100cqw - var(--vk-pad-cell227)*3 - 110px),calc((100cqh - 44px)*480/608),640px)!important}
+ html:is(:fullscreen,:-webkit-full-screen,.vk-expanded) body.vk-exploring #world .dpad{justify-self:end!important}
+ html:is(:fullscreen,:-webkit-full-screen,.vk-expanded) body.vk-exploring #vkWorldHint{top:calc(50% + var(--vk-pad-cell227)*1.5 + 6px)}
+}
+@media(max-height:540px){html:is(:fullscreen,:-webkit-full-screen,.vk-expanded) body.vk-exploring{--vk-pad-cell227:clamp(48px,10dvh,60px)}}
+@media(max-width:359px){html:is(:fullscreen,:-webkit-full-screen,.vk-expanded) body.vk-exploring{--vk-pad-cell227:52px}}

@@ -1,0 +1,18 @@
+{
+  "reason": "Player house actions, paid permanent appearance ownership and reset-aware item storage; reachable kitchen/chest, only-home wardrobe, Prestige preview and legacy visited-map recovery. Existing motion routines and artwork unchanged.",
+  "files": {
+    "index.html": "bffd35bbb864f85c8a967687d9b1a4baad11c2a676a592e6f1969f97a4eb668e",
+    "js/bundles-197/runtime-0.js": "c3a32e935d7f5e964f61d8b2e16103e0c76bcaf8e74d964aef339533e6eec0dd",
+    "js/progression/prestige-rules.js": "05a0c0122f19ff058aba3070bbe57fd9586280ac38855f3df8636dd342ef401e",
+    "js/progression/prestige-ui.js": "ba86dbd4012dae6b876d5306c57533cbb80b5ea6ae78d55543c2fd167fa9dddb",
+    "js/script-09.js": "da05cce7e5aa58ca153d5b534d9b6a33207cb9d88ff0e11419bb07b373d2a27c",
+    "js/script-10.js": "d8ea515c16eb8615ce980c191e297271e2c86cf35f8e20cf75ae9be445b49d83",
+    "js/script-14.js": "840f3962a3c5cd6c9a43402134536cfd4b2f3cdb824649836c4d2083b4e467af",
+    "js/script-19.js": "0beb74dcc027348b03cfb1d7c02689f295aea9a14f340e26fb9f09ffb533fa77",
+    "js/world/interior-templates.inc.js": "41b4b4817548dcfb846a52b84ee42d538a9a5846c212773eab11b86a3e2b2f6e",
+    "script-09.js": "da05cce7e5aa58ca153d5b534d9b6a33207cb9d88ff0e11419bb07b373d2a27c",
+    "script-10.js": "d8ea515c16eb8615ce980c191e297271e2c86cf35f8e20cf75ae9be445b49d83",
+    "script-14.js": "840f3962a3c5cd6c9a43402134536cfd4b2f3cdb824649836c4d2083b4e467af",
+    "script-19.js": "0beb74dcc027348b03cfb1d7c02689f295aea9a14f340e26fb9f09ffb533fa77"
+  }
+}

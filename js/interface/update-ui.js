@@ -49,3 +49,11 @@
  function validateSave(save){if(save?.version!==2||!save.world||Array.isArray(save.world)||typeof save.world!=='object'||!save.fusion||Array.isArray(save.fusion)||typeof save.fusion!=='object')throw Error('Gemeinsamer VAELKOR-Spielstand (Version 2) erwartet');if(!Array.isArray(save.world.team))throw Error('Monsterteam fehlt');return true;}
  return Object.freeze({escape,rarity,faceMarkup,cardText,validateSave,metrics:(width,view='battle')=>view==='battle'?width<=600?{width:148,height:252}:{width:190,height:286}:width<=600?{width:176,height:322}:{width:208,height:344}});
 });
+
+// Purchase feedback observes only confirmed synchronous purchases; no change to prices or inventory.
+(function(root){if(typeof module==='object'&&module.exports||!root.document)return;let toast=null,timer=null;const selector='[data-buy],[data-buy150],[data-fishing-buy245],[data-npc-trade],[data-home-skin234],[data-travel-action="buy"],[data-fact^="pack:"]';
+function show(amount,anchor){if(!amount||root.document.hidden)return;clearTimeout(timer);toast?.remove();const node=root.document.createElement('div');node.className='vkPurchase250';node.setAttribute('role','status');node.setAttribute('aria-live','polite');node.textContent=(typeof language!=='undefined'&&language==='en'?'✓ Purchase complete':'✓ Kauf erfolgreich')+' · −'+amount+' 🪙';const parent=anchor?.isConnected?anchor:root.document.fullscreenElement||root.document.body;parent.appendChild(node);toast=node;timer=setTimeout(()=>{node.remove();if(toast===node)toast=null;timer=null;},1600);}
+root.document.addEventListener('click',e=>{const button=e.target.closest?.(selector);if(!button||button.disabled||typeof data==='undefined')return;const before=Number(data.coins)||0,anchor=button.closest('dialog[open]');queueMicrotask(()=>{const spent=before-(Number(data.coins)||0);if(spent>0)show(spent,anchor);});},true);
+root.document.addEventListener('visibilitychange',()=>{if(root.document.hidden){clearTimeout(timer);toast?.remove();toast=null;timer=null;}});
+root.VaelkorPurchaseFeedback250={show};
+})(globalThis);

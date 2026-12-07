@@ -333,5 +333,34 @@ body[data-ui-motion="reduced"] #fusionOverlay .v9HandCard .vkCardEnergy{animatio
 #fusionOverlay .v9Battle .v9HandScroll{align-items:flex-start!important;padding:0 4px 8px!important;min-height:calc(var(--battle-card-w,168px) * 520 / 340 + 18px)!important}
 #fusionOverlay .v9Battle .v9Hand{align-items:flex-start!important;margin:0!important;padding:0!important}
 #fusionOverlay .v9Battle .vkReadCards{display:none!important}
-/* A tiny two-column catalog cannot hold complete multi-effect text at the readable size. */
-@media(max-width:374px){#fusionOverlay .fusionShell:not(.v9Battle) .fusionGrid,#fusionOverlay .fusionShell:not(.v9Battle) .fusionDeckList,#fusionOverlay .fusionShell:not(.v9Battle) .fusionDeckLayout .fusionDeckList{grid-template-columns:minmax(0,1fr)!important}}
+/* v227: template-aligned dark effect inset and larger, lower white copy. */
+#fusionOverlay .fusionShell .fusionCardFace.vkModularCard>.vkCardEffect{
+ left:11.5%;top:73.5%;width:77%;height:21%;padding:.5% 1.2%;box-sizing:border-box;
+ background:#12283a;border-radius:7%;
+ color:#fff!important;text-shadow:none!important;overflow:hidden;
+}
+#fusionOverlay .fusionShell .fusionCardFace.vkModularCard .vkCardEffectText{
+ display:block!important;font:650 clamp(10.5px,4.8cqw,17px)/1.04 system-ui!important;
+ color:#fff!important;text-shadow:none!important;letter-spacing:normal!important;
+}
+#fusionOverlay .fusionShell .fusionCardFace.vkModularCard .vkCardEffectText span{
+ color:inherit!important;font:inherit!important;text-shadow:none!important;
+}
+#fusionOverlay .fusionShell .fusionCardFace.vkModularCard .vkCardEffectLine213{display:block!important;margin:0!important}
+#fusionOverlay .fusionShell .fusionCardFace.vkModularCard>.vkCardRecipe{display:none!important}
+#fusionOverlay .fusionShell .fusionCardFace.vkModularCard.vkDesignCard--synchro .vkModularEffects{top:36%;height:28%}
+
+#fusionOverlay .fusionShell:not(.v9Battle) .vkSynEmpty87{align-self:start;min-height:110px}
+
+#fusionOverlay .fusionShell .fusionCardFace.vkModularCard .vkModularPaper{display:none}
+
+#fusionOverlay .fusionShell .fusionCardFace.vkModularCard.vkDesignCard--synchro>.vkCardEffect{height:19.6%}
+#fusionOverlay .v9Battle .vkSynCombatCard87{flex-basis:244px!important;min-width:244px!important}
+/* v226: compact catalog again; battle hand sizing stays independent. */
+#fusionOverlay .fusionShell:not(.v9Battle) .fusionGrid,
+#fusionOverlay .fusionShell:not(.v9Battle) .fusionDeckList,
+#fusionOverlay .fusionShell:not(.v9Battle) .fusionDeckLayout .fusionDeckList,
+#fusionOverlay .fusionShell:not(.v9Battle) .vkSynSlots87,
+#fusionOverlay .fusionShell:not(.v9Battle) .fusionGrid:has(.vkDesignCard--synchro){grid-template-columns:repeat(auto-fit,minmax(min(100%,156px),1fr))!important;align-items:start}
+#fusionOverlay .fusionShell:not(.v9Battle) .fusionCardFace.vkModularCard{max-width:210px;margin-inline:auto;width:100%}
+#fusionOverlay .fusionShell:not(.v9Battle) .fusionCardFace.vkModularCard .vkCardEffectText{font-size:clamp(8.5px,4.8cqw,13px)!important;line-height:1.04!important}

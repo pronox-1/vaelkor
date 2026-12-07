@@ -1,0 +1,31 @@
+{
+  "reason": "Serverless LAN via manual WebRTC signaling, temporary host world, persistent consensual creature exchanges and human-controlled live duels. Mount renderer default path unchanged; optional remote-facing argument only. All image assets unchanged.",
+  "files": {
+    "index.html": "eb3dbc97f462810d745a8ec1dbcb453e040a602ff7fe553e2be78fa2bf0de514",
+    "js/script-09.js": "745c7b63af89a7fb73571342a52a16c485da3d45c147f05058a56e8678ccb20f",
+    "js/script-10.js": "6b6816fca5fc21ee79c909194207017548ee8d4a18a31f3b86ca0035fd4c0d4e",
+    "js/progression/prestige-ui.js": "ee0cafa3e12c42f52d1637fd69e410a2db34ccfa1c1a365dac45a1e159b47c9c",
+    "js/combat/round-combat.js": "5f96e7919044548446d7d4e2a4aa80bd0361e3f8d5648c9774cdb2e5be3c3c8e",
+    "js/world/mount-world.inc.js": "5242863d35831b25a1a164799e4fcb00b03bf5f75ad7174a01a964cf43e3b836",
+    "js/world/multiplayer.inc.js": "0ad84382e56f66c1b34e08bd3e28f6e543fe516450f6d9a5fd2470af44607b28",
+    "js/multiplayer/protocol.js": "7638360c2c018276ef1f38d43b327c224b124ecdd2b419243fa5769c4d8c87ff",
+    "js/multiplayer/session.js": "5629ebd38aa3b0181f60e3f32ba6ef9ee4700ace498c3786a7084abbcc5c057f",
+    "css/multiplayer-235.css": "7e377ad8128e57619689b08837658810ef54d8e325a3f11549925c91d08cfb0f",
+    "js/bundles-197/runtime-10.js": "ed2b8d6254ec3c6515eef6e3dddc11c55ced31956e312e152975572b0da4e55b",
+    "js/bundles-197/runtime-11.js": "2a0e7a306fa52eb54d346bd51685b6ace5875c03786223fc02f2cb2d9fc25dd9",
+    "js/bundles-197/runtime-12.js": "0aa501726aaea1d01b98c5e80162886b55b0daaa1becd2d4e927b36906c405c9",
+    "js/bundles-197/runtime-2.js": "8d8d848a77362490e9002fe5deb0fd1f3124d64e521a43f05ffa7f1f36091b19",
+    "js/bundles-197/runtime-5.js": "f892547c9c6b8d9fdbe13c7baa2a3815f6439249fbe79a8390d0f784f97d73eb",
+    "js/bundles-197/runtime-3.js": "b9f1c74fbf44bb5290613192d7b6debc313960096f5f8679f2c86414da28f844",
+    "js/bundles-197/runtime-1.js": "3c9b155cef517f98b97d7820d28456a477b847a74bca8541de9f3ceeb69467e4",
+    "js/bundles-197/runtime-4.js": "2ce22ab8eb14fbd373621ec8398e4bc518d01b84ae47157511f605be628ecc10",
+    "js/bundles-197/runtime-13.js": "2eaf68a06c3f470b04d544fa2016dd77a704db2bb3e0ce097268f389c34e43dd",
+    "js/bundles-197/runtime-9.js": "eb8a63c1f42fa7c27bf26413f2a7ea9d5b58638f061b69c555a711e8ad0bf883",
+    "js/bundles-197/runtime-0.js": "c3a32e935d7f5e964f61d8b2e16103e0c76bcaf8e74d964aef339533e6eec0dd",
+    "js/bundles-197/runtime-8.js": "56660d1c2bd0f6081cb5fcb6fced4eeaface12c0b6de0d2e6514b248bbf0ad7e",
+    "js/bundles-197/runtime-6.js": "479c62c21a43c118abcdf2dc8a82081072427d84f0de3214aabfb083e7edc46d",
+    "js/bundles-197/runtime-7.js": "a632f17c5231dc58fa9c83ec2e37748401f18e8e49c722a163d66d0adcc719bc",
+    "script-09.js": "745c7b63af89a7fb73571342a52a16c485da3d45c147f05058a56e8678ccb20f",
+    "script-10.js": "6b6816fca5fc21ee79c909194207017548ee8d4a18a31f3b86ca0035fd4c0d4e"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "reason": "Neutral expansion and bounded language matching to avoid startup regex stalls; Stone audit only, no removals.",
+  "files": {
+    "index.html": "852ca9b7c3d7c2fd598a1b05e77e8b6906faaf0b5f8a74cab361467bcd211271",
+    "js/bundles-197/runtime-2.js": "2ca166a2d568059f071dce70c85300b5f1078cdc04f915181d482c8c6d19d11c",
+    "js/bundles-197/runtime-4.js": "2ce22ab8eb14fbd373621ec8398e4bc518d01b84ae47157511f605be628ecc10",
+    "js/combat/balance-catalog.js": "8ec1459c8a6d9b8280c84cb0eb67a80507eab5ffbbabf94ef1c923ec8329ecac",
+    "js/interface/card-names.js": "2a28585aa584ed182047e6560c2171a210b2b7a702601c8b7ce1b2d387faa6d9",
+    "js/script-04.js": "f571e1ddacd9cb0e83c3eff4c4f9c976686802ca886db807e37d5b40e2b1dc96",
+    "script-04.js": "f571e1ddacd9cb0e83c3eff4c4f9c976686802ca886db807e37d5b40e2b1dc96"
+  }
+}

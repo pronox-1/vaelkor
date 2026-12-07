@@ -1,0 +1,12 @@
+{
+  "reason": "User-authorized deletion of46 duplicate Stone card IDs from registry and saved state; no ownership transfer or compensation.",
+  "files": {
+    "index.html": "d6dc881b66563e14302aaec424d228ceed89de0b04634a15cbf8b74d640d70e9",
+    "js/bundles-197/runtime-2.js": "8d8d848a77362490e9002fe5deb0fd1f3124d64e521a43f05ffa7f1f36091b19",
+    "js/interface/card-names.js": "0409576547d6e6d7ac9117a353057cec8e040271340e5712026d128e5066f37e",
+    "js/script-01.js": "dbb61fc9b82b3887c6cce32b58d8752c4f87669115009d4ec034ffebd3a10f18",
+    "script-01.js": "dbb61fc9b82b3887c6cce32b58d8752c4f87669115009d4ec034ffebd3a10f18",
+    "js/script-02.js": "48b3bd380826daca623df860cd4908d6bbfd626d6b94f246fc43df6af539dcde",
+    "script-02.js": "48b3bd380826daca623df860cd4908d6bbfd626d6b94f246fc43df6af539dcde"
+  }
+}

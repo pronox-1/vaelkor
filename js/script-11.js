@@ -3,7 +3,7 @@
 const rank={common:0,uncommon:1,rare:2,epic:3,legendary:4},rarityScale=[1,1.06,1.12,1.20,1.30];
 const supported=new Set(['strike','pierce','dot','drain','mend','ward','stun','weaken','weave','energy_down','rally','reflect','dodge','draw','handboost','cleanse','renew','expose','purge']);
 const newCards=[],definitions=[['cleanse','Reinigung',1,'rare'],['renew','Regeneration',2,'rare'],['expose','Schwachstelle',1,'uncommon'],['purge','Entzauberung',2,'rare']];
-for(let i=0;i<ELEMENTS.length;i++)for(const [effect,label,cost,rarity]of definitions)newCards.push({id:`vk81-${i}-${effect}`,name:`${ELEMENTS[i]} · ${label}`,kind:'spell',element:ELEMENTS[i],order:fusionOrders[ELEMENTS[i]]||'thorn',cost,power:1,effect,rarity});
+for(let i=0;i<VK_CARD_ELEMENTS228.length;i++)for(const [effect,label,cost,rarity]of definitions)newCards.push({id:`vk81-${i}-${effect}`,name:`${VK_CARD_ELEMENTS228[i]} · ${label}`,kind:'spell',element:VK_CARD_ELEMENTS228[i],order:fusionOrders[VK_CARD_ELEMENTS228[i]]||'thorn',cost,power:1,effect,rarity});
 const psychoSpecial=[['Gedankenfessel','weaken',1],['Traumblick','draw',2],['Astralfokus','rally',3],['Geistbruch','expose',3]];
 const psychoTactics=[['Gedankenstoß','strike',1],['Gedankenschild','ward',2],['Vorahnung','renew',2],['Astralreinigung','cleanse',2]];
 for(const [kind,items]of [['special',psychoSpecial],['tactical',psychoTactics]])items.forEach(([name,effect,cost],i)=>newCards.push({id:`vk-${kind}-14-${i}`,name,kind:'spell',element:'Psycho',order:'veil',cost,power:1,effect,rarity:['common','rare','epic','legendary'][i]}));

@@ -1,0 +1,11 @@
+{
+  "reason": "Subtle hit reaction before DOM replacement and targeted disconnected pedestal masks; original art, sizes, anchors and card/save logic unchanged.",
+  "files": {
+    "index.html": "0645a78a9ce1590d081d6011c81a716a4d897794418a5eb0d5335075304b6501",
+    "js/bundles-197/runtime-1.js": "3c9b155cef517f98b97d7820d28456a477b847a74bca8541de9f3ceeb69467e4",
+    "js/bundles-197/runtime-11.js": "4151ae897242470abd30888af43142b1ac0ddafd7c215c4b3d7953abe64a298e",
+    "js/combat/round-combat.js": "5c52b07343283dc8ef1190a6546277dfb194bb91332a03ea519acf82601f723d",
+    "js/interface/combat-animations.js": "77ad719c4fdf549b59ca27a6d5ab0dd0d8893f3af53c66249399df3257e5c8e3",
+    "js/interface/duel-ground.js": "a2cf4620f4221a587ece5bf1620bdfcbfe9721af1ed2ca46013c06927650d677"
+  }
+}

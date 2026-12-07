@@ -1,0 +1,7 @@
+{
+  "release": 252,
+  "reason": "User-authorized correction of NPC wobble and collisions: wait at occupied goals, hold a short consistent bypass heading, use facing hysteresis and swept personal-space checks. Sprite artwork, player movement and mount animation code remain unchanged.",
+  "files": {
+    "js/world/npc-space.js": "b20654e31d415fa5a0e8bb2a9bf2d7e1f52135fc1c6fc31b8979cdd3584a286a"
+  }
+}

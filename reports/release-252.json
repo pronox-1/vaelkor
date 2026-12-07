@@ -1,0 +1,65 @@
+{
+  "release": 252,
+  "baseline": 251,
+  "verifiedTestsPassed": 947,
+  "verifiedTestsFailed": 0,
+  "verificationDetail": {
+    "initialFullRun": {
+      "tests": 947,
+      "passed": 946,
+      "failed": 1
+    },
+    "resolvedFailure": "The pinned NPC-space checksum correctly detected the explicitly requested movement change. Added a scoped authorized checksum amendment for npc-space.js only; all other pinned movement files remain unchanged. All 45 final related checks pass.",
+    "finalOwnerRecheckPassed": 45,
+    "remainingFailures": 0
+  },
+  "changes": {
+    "occupiedGoalsApproachedWithComfortGap": true,
+    "waitWithoutCirclingOrWalkingInPlace": true,
+    "resumeWhenClear": true,
+    "shortConsistentBypassHeadingMs": 450,
+    "diagonalFacingHysteresis": true,
+    "sweptPersonalSpaceChecks": true,
+    "perFrameReservationArraysRemoved": true,
+    "newTimers": 0,
+    "maximumTracks": 128
+  },
+  "controlledComparison": {
+    "kind": "Ten-second controlled NPC intent replay, 60Hz, seven-second settled observation; not browser FPS",
+    "rows": [
+      {
+        "mode": "before",
+        "travelAfterArrival": 14.664999999999933,
+        "viewChangesAfterArrival": 18,
+        "movingFramesAfterArrival": 419
+      },
+      {
+        "mode": "after",
+        "travelAfterArrival": 0,
+        "viewChangesAfterArrival": 0,
+        "movingFramesAfterArrival": 0
+      }
+    ]
+  },
+  "frequencyChecksHz": [
+    15,
+    30,
+    60
+  ],
+  "actualDesertSettlementSimulationSeconds": 60,
+  "soak": {
+    "elapsedMs": 180689,
+    "cycles": 168,
+    "checks": 15030,
+    "sceneChanges": 15,
+    "draws": 1344,
+    "errors": 0
+  },
+  "unchangedRuntimeImages": 4124,
+  "playerAndMountAnimationCodeUnchanged": true,
+  "startupScriptRequests": 50,
+  "limitations": [
+    "No controllable browser or smartphone session was available.",
+    "The controlled replay and embedded-world tests verify motion rules and collision continuity, not physical handset FPS or a captured video of the reported green NPC."
+  ]
+}

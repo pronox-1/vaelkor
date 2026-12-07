@@ -84,3 +84,8 @@
 #fusionOverlay .vkShieldCount195 b{display:inline-block;min-width:3ch;text-align:left;font-variant-numeric:tabular-nums}
 
 @media(min-width:760px){#fusionOverlay .fusionShell.v9Battle{--battle-card-w:184px}}
+
+/* Small contact shadows are separate from portraits, poses and shields. */
+#fusionOverlay .v9Battle .vkDuelStage184 .v9EncounterArt>.vkContactShadow247{position:absolute;z-index:0;pointer-events:none;left:60%;bottom:10px;width:min(64%,calc(var(--vk-stage-h) * var(--vk-figure-aspect,1) * .68));height:8px;transform:translateX(-50%);background:radial-gradient(ellipse at center,#06142166 0%,#06142136 38%,transparent 73%)}
+#fusionOverlay .v9Battle .vkDuelStage184 .vaelkorHero .v9EncounterArt>.vkContactShadow247{left:40%}
+#fusionOverlay .v9Battle .vkDuelStage184 .v9EncounterArt>.vkContactShadow247.floating{opacity:.42;height:6px;bottom:11px}

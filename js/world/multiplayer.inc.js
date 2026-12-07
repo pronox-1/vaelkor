@@ -1,0 +1,16 @@
+// BEGIN VAELKOR LAN v235
+const vkRemotePlayers235=new Map();let vkRemoteTick235=0;
+function vkRoom235(){return interior?String(interior.kind)+':'+String(interior.name):'';}
+window.VaelkorLANWorld235={
+ position(){return{mapId:vkWildCurrentId,level,x:p.x,y:p.y,facing:heroFacing,style:heroStyle,sex:heroSex,moving:!!animFrom,phase:heroAnimation92.phase,gait:walkDistance+(animFrom?Math.min(1,animElapsed/vkStepDuration95()):0),room:vkRoom235(),mount:vkMountState150()?.riding?vkMountState150().active:null};},
+ peers(rows){const now=performance.now(),ids=new Set();for(const n of rows){ids.add(n.id);const old=vkRemotePlayers235.get(n.id);vkRemotePlayers235.set(n.id,{...n,from:old?{x:old.rx??old.x,y:old.ry??old.y}:{x:n.x,y:n.y},at:now});}for(const id of vkRemotePlayers235.keys())if(!ids.has(id))vkRemotePlayers235.delete(id);requestWorldDraw96();},
+ duelEnd(){releaseInput();battleActive=false;menuPaused102=false;requestWorldDraw96();},
+ restore(){interior=null;returnPoint=null;releaseInput();battleActive=false;},
+ flush(){return vkWildService()?.saveCurrent(vkWildEngine);}
+};
+function vkPaintRemote235(n){const own={p,heroFacing,heroStyle,heroSex,animFrom,phase:heroAnimation92.phase,animation:{...heroAnimation92}};try{p={x:n.x,y:n.y};heroFacing=n.facing;heroStyle=HERO_ACTORS87[n.style]?n.style:'adventurer';heroSex=n.sex;animFrom=n.moving?{x:n.x,y:n.y}:null;heroAnimation92.phase=n.moving?n.phase:0;if(n.mount&&vkMountArt150?.profiles[n.mount])vkDrawRider152({active:n.mount,riding:true},{gait:(n.gait||0)/3.2,facing:n.facing});else{const frames=actorImages87(heroStyle)[interior?'indoor':'walk'][heroFacing],index=n.moving?Math.floor(interior?n.phase:(n.gait||0)/1.25*4)%4:0,f=frames[index],ref=frames[0];if(f?.im?.complete&&f.im.naturalWidth)vkOriginalPaint162({id:'remote:'+n.id,image:f.im,box:f.box||[f.bounds[0],f.bounds[1],f.bounds[2]-f.bounds[0],f.bounds[3]-f.bounds[1]],anchor:f.anchor,foot:f.foot??f.bounds[3],height:vkPlayerHeight212(heroStyle,heroFacing,!!interior),referenceHeight:ref.renderHeight||ref.bounds[3]-ref.bounds[1],x:n.x*T,y:n.y*T});}ctx.save();ctx.textAlign='center';ctx.font='bold 10px system-ui';ctx.lineWidth=3;ctx.strokeStyle='#071728';ctx.fillStyle='#ffecb4';ctx.strokeText(n.name,n.x*T,n.y*T-(interior?66:44));ctx.fillText(n.name,n.x*T,n.y*T-(interior?66:44));ctx.restore();}finally{p=own.p;heroFacing=own.heroFacing;heroStyle=own.heroStyle;heroSex=own.heroSex;animFrom=own.animFrom;Object.assign(heroAnimation92,own.animation);}}
+const vkRemoteNPC235=vkDrawNPC127;vkDrawNPC127=function(n){return n.remote235?vkPaintRemote235(n):vkRemoteNPC235(n);};
+const vkRemoteDepth235=vkDepthDraw157;vkDepthDraw157=function(base,npcs){const now=performance.now(),remote=[];for(const n of vkRemotePlayers235.values()){if(n.mapId!==vkWildCurrentId||n.room!==vkRoom235())continue;const t=Math.min(1,(now-n.at)/100);n.rx=n.from.x+(n.x-n.from.x)*t;n.ry=n.from.y+(n.y-n.from.y)*t;remote.push({...n,x:n.rx,y:n.ry,remote235:true});}return vkRemoteDepth235(base,[...npcs,...remote]);};
+// Only redraw while peers are visible; no perpetual additional animation loop offline.
+const vkRemoteDraw235=draw;draw=function(){const r=vkRemoteDraw235();if(vkRemotePlayers235.size&&performance.now()-vkRemoteTick235>45){vkRemoteTick235=performance.now();requestWorldDraw96();}return r;};
+// END VAELKOR LAN v235
