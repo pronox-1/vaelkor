@@ -48,3 +48,6 @@ body.vk-exploring #world .dpad #vkDismount153{position:absolute!important;left:-
 #vkDismount153[hidden]{display:none!important}
 
 @media(max-width:340px){body.vk-exploring #world .dpad #vkDismount153{width:66px!important;left:-70px!important;font-size:11px!important}}
+
+/* A single optional view control; the full map remains the default. */
+#world .mapwrap{position:relative}#world .vkWorldView255{position:absolute;right:8px;bottom:8px;z-index:8;width:44px;height:44px;min-height:44px;padding:0;border:1px solid #c8b27f99;border-radius:12px;background:#102d3ce8;color:#fff0c8;font:500 27px/1 system-ui;box-shadow:0 2px 8px #05131e66;touch-action:manipulation}#world .vkWorldView255[aria-pressed="true"]{background:#355747ef;border-color:#e4cc8f}#world .vkWorldView255:disabled{opacity:.45}#world .vkWorldView255:focus-visible{outline:3px solid #ffe4a0;outline-offset:2px}

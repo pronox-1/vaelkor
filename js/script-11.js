@@ -1,7 +1,7 @@
 (function(){
 'use strict';if(window.VaelkorCards?.version===81)return;
 const rank={common:0,uncommon:1,rare:2,epic:3,legendary:4},rarityScale=[1,1.06,1.12,1.20,1.30];
-const supported=new Set(['strike','pierce','dot','drain','mend','ward','stun','weaken','weave','energy_down','rally','reflect','dodge','draw','handboost','cleanse','renew','expose','purge']);
+const supported=new Set(['strike','pierce','dot','drain','mend','ward','stun','weaken','weave','energy_down','rally','reflect','dodge','draw','handboost','cleanse','renew','expose','purge','double_next','standfast','speed_up','sp_up','hk_up','redraw','hand_permanent']);
 const newCards=[],definitions=[['cleanse','Reinigung',1,'rare'],['renew','Regeneration',2,'rare'],['expose','Schwachstelle',1,'uncommon'],['purge','Entzauberung',2,'rare']];
 for(let i=0;i<VK_CARD_ELEMENTS228.length;i++)for(const [effect,label,cost,rarity]of definitions)newCards.push({id:`vk81-${i}-${effect}`,name:`${VK_CARD_ELEMENTS228[i]} · ${label}`,kind:'spell',element:VK_CARD_ELEMENTS228[i],order:fusionOrders[VK_CARD_ELEMENTS228[i]]||'thorn',cost,power:1,effect,rarity});
 const psychoSpecial=[['Gedankenfessel','weaken',1],['Traumblick','draw',2],['Astralfokus','rally',3],['Geistbruch','expose',3]];
@@ -12,6 +12,7 @@ DD.register(newCards);
 function r(c){return rank[c.rarity]||0}function mult(c){return rarityScale[r(c)]}function budget(c){return 5*c.cost-1}
 function normalize(c){
  if(c.kind!=='spell'||c.teamAttack)return;
+ if(c.balanceVersion===262)return c;
  c.effect=({guard:'ward',silence:'weaken',haste:'draw',pulse:'ward'})[c.effect]||c.effect;
  if(!supported.has(c.effect))throw Error('Unbekannter Karteneffekt: '+c.effect);
  c.cost=Math.max(1,Math.min(5,Math.round(c.cost||1)));
@@ -37,7 +38,7 @@ function applyHit(b,c,sideName,amount){
  let n=amount;if(target.dodge){target.dodge=Math.max(0,Number(target.dodge)-1);b.log.push('💨 Angriff ausgewichen!');return{dealt:0,dodged:true}}
  const shield=target.ward||0,blocked=Math.min(n,c.effect==='pierce'?Math.floor(n*.2):shield);target.ward=Math.max(0,shield-blocked);n-=blocked;
  if(target.vulnerable&&n>0){n=Math.ceil(n*(1+(target.vulnerableScale||.20)));target.vulnerable--;if(!target.vulnerable)target.vulnerableScale=0}
- const dealt=Math.min(v.hp,n);v.hp=Math.max(0,v.hp-dealt);b.log.push((sideName==='hero'?'🟢 Du':'🔴 Gegner')+' · '+c.name+': '+dealt+' Schaden'+(blocked?' · '+blocked+' geblockt':''));
+ const hpBefore262=v.hp;v.hp=Math.max(0,v.hp-Math.min(v.hp,n));const dealt=Math.max(0,hpBefore262-v.hp);b.log.push((sideName==='hero'?'🟢 Du':'🔴 Gegner')+' · '+c.name+': '+dealt+' Schaden'+(blocked?' · '+blocked+' geblockt':''));
  if(target.reflect&&dealt>0){u.hp=Math.max(0,u.hp-Math.min(target.reflect,dealt));target.reflect=0}
  return{dealt,dodged:false};
 }
@@ -48,17 +49,17 @@ vkRawCardDamage=function(b,c,sideName,power=c.power){
  return Math.max(1,Math.round((power*1.32+(u.atk*.62+1)*c.cost)*(u.damageScale||1)*mult(c)*type*weatherBonus*vkLevelFactor(u,v)*(actor.weakened?1-(actor.weakenStrength||.25):1)*early));
 };
 vkApplyCard=function(b,c,sideName){
- const actor=b[sideName],target=b[sideName==='hero'?'enemy':'hero'],u=fusionActive(actor),v=fusionActive(target);if(!u||!c||c.cost>actor.energy||(c.element&&c.element!==u.element)||!supported.has(c.effect))return false;
- actor.energy-=c.cost;const raw=()=>vkRawCardDamage(b,c,sideName),prefix=sideName==='hero'?'🟢 Du':'🔴 Gegner';
+ const actor=b[sideName],target=b[sideName==='hero'?'enemy':'hero'],u=fusionActive(actor),v=fusionActive(target);if(!u||!c||(!c.repeat262&&c.cost>actor.energy)||(c.element&&c.element!==u.element)||!supported.has(c.effect))return false;
+ actor.energy-=c.repeat262?0:c.cost;const raw=()=>vkRawCardDamage(b,c,sideName),prefix=sideName==='hero'?'🟢 Du':'🔴 Gegner';
  if(['strike','pierce','dot','drain'].includes(c.effect)){
   const hit=applyHit(b,c,sideName,raw());
-  if(c.effect==='dot'&&!hit.dodged&&v?.hp>0)v.dot={damage:Math.max(v.dot?.damage||0,(window.VaelkorStats?VaelkorStats.dot(b,c,sideName):Math.max(1,Math.round(raw()*.22)))),turns:Math.max(v.dot?.turns||0,2)};
-  if(c.effect==='drain')u.hp=Math.min(u.max,u.hp+(window.VaelkorStats?VaelkorStats.drainSupport(c,u,hit.dealt):Math.ceil(hit.dealt*.40)));
+  if(c.effect==='dot'&&!hit.dodged&&u.hp>0&&v?.hp>0)v.dot={damage:Math.max(v.dot?.damage||0,(window.VaelkorStats?VaelkorStats.dot(b,c,sideName):Math.max(1,Math.round(raw()*.22)))),turns:Math.max(v.dot?.turns||0,2)};
+  if(c.effect==='drain'&&u.hp>0)u.hp=Math.min(u.max,u.hp+(window.VaelkorStats?VaelkorStats.drainSupport(c,u,hit.dealt):Math.ceil(hit.dealt*.40)));
  }else if(c.effect==='mend'){const n=Math.min(u.max-u.hp,support(c,u,'heal'));u.hp+=n;b.log.push(prefix+' · '+c.name+': +'+n+' LP');}
  else if(c.effect==='ward'){const n=addShield(actor,u,support(c,u,'shield'));b.log.push(prefix+' · '+c.name+': +'+n+' Schild');}
  else if(c.effect==='stun'){
   const hit=applyHit(b,c,sideName,Math.max(1,Math.round(raw()*.45)));const chance=window.VaelkorBalance?.stunChance?VaelkorBalance.stunChance(c):[.30,.35,.40,.50,.60][r(c)];
-  if(!hit.dodged&&!target.stunGuard&&Math.random()<chance){target.stun=1;target.stunGuard=2;b.log.push('⚡ Eine Runde betäubt.')}else b.log.push('⚡ Betäubung abgewehrt oder fehlgeschlagen.');
+  if(!hit.dodged&&u.hp>0&&!target.stunGuard&&Math.random()<chance){target.stun=1;target.stunGuard=2;b.log.push('⚡ Eine Runde betäubt.')}else b.log.push('⚡ Betäubung abgewehrt oder fehlgeschlagen.');
  }else if(c.effect==='weaken'){target.weakened=Math.max(target.weakened||0,c.power);target.weakenStrength=Math.max(target.weakenStrength||0,.20+.025*r(c));}
  else if(c.effect==='weave'){const n=Math.min(c.power,3-(actor.energyBonus||0));actor.energyBonus=(actor.energyBonus||0)+n;actor.energy+=n;}
  else if(c.effect==='energy_down'){const minimum=1-(fusionActive(target)?.maxEnergy||2),old=target.energyBonus||0;target.energyBonus=Math.max(minimum,old-c.power);target.energy=Math.max(0,(target.energy||0)-(old-target.energyBonus));}
@@ -102,7 +103,7 @@ function enemyAct(b){
  if(actor.stun){const i=(actor.hand||[]).findIndex(id=>{const c=DD.BYID[id];return c?.effect==='cleanse'&&c.cost<=actor.energy&&(!c.element||c.element===fusionActive(actor)?.element)});if(i<0){actor.stun=0;b.log.push('⚡ Gegner setzt diese Runde aus.');return}const id=actor.hand[i];vkApplyCard(b,DD.BYID[id],'enemy');actor.hand.splice(i,1);actor.cardDiscard.push(id)}
  for(let count=0;count<10&&!b.winner;count++){
   const unit=fusionActive(actor);const choices=(actor.hand||[]).map((id,i)=>({c:DD.BYID[id],i})).filter(x=>x.c&&x.c.cost<=actor.energy&&(!x.c.element||x.c.element===unit?.element));choices.sort((a,z)=>aiScore(z.c,b)-aiScore(a.c,b));if(!choices.length||aiScore(choices[0].c,b)<=0)break;
-  const pick=choices[0];if(!vkApplyCard(b,pick.c,'enemy'))break;actor.hand.splice(pick.i,1);actor.cardDiscard.push(pick.c.id);
+  const pick=choices[0];if(pick.c.effect==='redraw'&&window.VaelkorEffects262){if(!VaelkorEffects262.fromHand(b,pick.c,'enemy',pick.i))break;continue;}if(!vkApplyCard(b,pick.c,'enemy'))break;actor.hand.splice(pick.i,1);actor.cardDiscard.push(pick.c.id);
  }
 }
 vkTickDot=function(b,sideName){const unit=fusionActive(b[sideName]);if(!unit||unit.hp<=0)return;

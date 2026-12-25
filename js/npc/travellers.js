@@ -3,7 +3,7 @@
  const dialog=doc.createElement('dialog');dialog.id='vkTravellers149';dialog.style.cssText='max-width:560px;width:calc(100% - 32px);border:1px solid #c7a66a;border-radius:16px;background:#102d40;color:#f0e4c7;padding:20px';doc.body.append(dialog);let speaker=null,openedScene=null;
  function persist(){vkPersistUnified();frame()?.VaelkorWildScene?.languageChanged?.();root.VaelkorRelease136?.quests?.();paintQuests();}
  const rules=root.VaelkorTravellerRules149.create(data,catalog,{time:clock,gold:n=>vkGold217(n),items:()=>{data.npc134=data.npc134||{};return data.npc134.items||(data.npc134.items={berries:0,stones:0});},persist});
- const actor=id=>life()?.npcs?.().find(n=>n.id===id),valid=()=>speaker&&!blocked()&&context()===openedScene,roomName=id=>{const n=Number(String(id).split(':')[1]);return({desert:'Sonnenmarkt',snow:'Frostlager',swamp:'Mooraltar'})[root.VaelkorTravellerRules149.REGIONS[Math.floor(n/10)%7]]||'Grünwald';};
+ const actor=id=>life()?.npcs?.().find(n=>n.id===id),valid=()=>speaker&&!blocked()&&context()===openedScene,roomName=id=>{const n=Number(String(id).split(':')[1]);return({desert:'Sonnenmarkt',snow:'Frostlager',swamp:'Mooraltar',machine:'Zahnwerk',crystal:'Prismenhöhe',mist:'Nebelhain'})[root.VaelkorTravellerRules149.REGIONS[Math.floor(n/10)%root.VaelkorTravellerRules149.REGIONS.length]]||'Grünwald';};
  function handles(id){return /^(resident:|visitor:|guest:)/.test(String(id));}
  function close(){speaker=null;dialog.close?.();adventure()?.pause(!!fusionBattle||!!doc.querySelector('dialog[open]'));}
  dialog.addEventListener('close',()=>{speaker=null;adventure()?.pause(!!fusionBattle||!!doc.querySelector('dialog[open]'));});

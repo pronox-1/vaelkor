@@ -26,9 +26,10 @@
   function pump(){while(active<concurrency&&queue.length){const url=queue.shift();if(isAvailable(url)||pending.has(url)||warmed.has(url)&&!shouldWarm(url))continue;pending.add(url);active++;scheduler.enqueue('portrait:'+url,()=>{if(isAvailable(url))return null;if(request)return{promise:request(url)};const image=new Image();image.fetchPriority='low';image.decoding='async';image.src=url;return{image,abort:()=>{image.src='';}};}).then(({ok,image})=>{pending.delete(url);active--;if(ok){warmed.add(url);while(warmed.size>limit)warmed.delete(warmed.values().next().value);try{onReady(url,image);}catch(_){}}pump();});}}
   return{replace(urls){scheduler.cancelQueued('portrait:');queue=[...new Set(urls)].filter(url=>url&&(!warmed.has(url)||shouldWarm(url))&&!pending.has(url)).slice(0,128);pump();},get active(){return active;},get queued(){return queue.length;},get warmed(){return warmed.size;}};
  }
- function install(root){if(root.VaelkorPortraits)return root.VaelkorPortraits;const doc=root.document,overlay=doc.getElementById('fusionOverlay'),loader=createLoader({Image:root.Image,setTimeout:root.setTimeout.bind(root),clearTimeout:root.clearTimeout.bind(root),limit:128,budget:root.VaelkorGraphics147}),jobs=new WeakMap();
+ function requestTimeout(connection){const type=connection?.effectiveType;return /^(slow-)?2g$/.test(type||'')?30000:type==='3g'?20000:12000;}
+ function install(root){if(root.VaelkorPortraits)return root.VaelkorPortraits;const doc=root.document,overlay=doc.getElementById('fusionOverlay'),loader=createLoader({Image:root.Image,setTimeout:root.setTimeout.bind(root),clearTimeout:root.clearTimeout.bind(root),limit:128,maxPixels:root.navigator?.deviceMemory<=2?4_000_000:root.navigator?.deviceMemory<=4?6_000_000:8_000_000,timeout:requestTimeout(root.navigator?.connection),budget:root.VaelkorGraphics147}),jobs=new WeakMap();
   const url=m=>m?(root.VaelkorAreas208?.monsterURL(m)||vkBattleImageUrl(m.id,!!m.shiny)):null;
-  const warmer=createWarmer({Image:root.Image,setTimeout:root.setTimeout.bind(root),clearTimeout:root.clearTimeout.bind(root),scheduler:root.VaelkorAssetQueue145,onReady:(url,image)=>loader.prime(url,image),shouldWarm:url=>loader.status(url)!=='ready',isAvailable:url=>['ready','pending'].includes(loader.status(url)),request:url=>loader.load(url,'low')});let regionKey=null;
+  const warmer=createWarmer({Image:root.Image,setTimeout:root.setTimeout.bind(root),clearTimeout:root.clearTimeout.bind(root),scheduler:root.VaelkorAssetQueue145,onReady:(url,image)=>loader.prime(url,image),shouldWarm:url=>loader.status(url)!=='ready',isAvailable:url=>['ready','pending'].includes(loader.status(url)),request:url=>loader.load(url,'low')});let regionKey=null,preferredURLs264=[];
   // Keep optional decoding smaller than the portrait cache: warming the whole
   // expanded catalogue used to evict both common encounters and the own team.
   function warmRegion(){
@@ -36,15 +37,17 @@
    try{
     const region=vkRegionForZone(data.zone).key,clock=root.VaelkorClock?.state?.()||null;
     let location=null;try{location=doc.getElementById('vkIntegratedWorld')?.contentWindow?.VaelkorAdventure102?.habitat?.()||null;}catch(_){}
-    const own=data.team.map(url).filter(Boolean);loader.protect(own);
+    const own=data.team.map(url).filter(Boolean);
     const phase=location?.key==='cave'?'underground':clock?(clock.daylight?'day':'night'):'any';
     const key=[region,location?.key||region,phase,data.team.map(m=>m.uid+':'+url(m)).join(',')].join('|');
-    if(key===regionKey)return;regionKey=key;
+    if(key===regionKey){loader.protect([...own,...preferredURLs264]);for(const u of own)if(loader.status(u)==='missing')loader.load(u);const missing=preferredURLs264.filter(u=>loader.status(u)==='missing');if(missing.length&&!warmer.active&&!warmer.queued)warmer.replace(missing);return;}regionKey=key;
     const byChance=(a,b)=>b.probability-a.probability||String(a.id).localeCompare(String(b.id));
-    const common=vkSpawnDistribution(region,false,clock,location).sort(byChance).slice(0,16);
-    const rare=vkSpawnDistribution(region,true,clock,location).sort(byChance).slice(0,2);
+    const constrained=root.navigator?.connection?.effectiveType==='3g'||root.navigator?.deviceMemory<=4;
+    const common=vkSpawnDistribution(region,false,clock,location).sort(byChance).slice(0,constrained?8:16);
+    const rare=vkSpawnDistribution(region,true,clock,location).sort(byChance).slice(0,constrained?1:2);
+    preferredURLs264=common.slice(0,2).map(m=>url({...m,shiny:false}));loader.protect([...own,...preferredURLs264]);
     for(const u of own)loader.load(u);
-    warmer.replace([...own,...common.map(m=>url({...m,shiny:false})),...rare.map(m=>url({...m,shiny:false})),...common.slice(0,2).map(m=>url({...m,shiny:true}))]);
+    warmer.replace([...own,...common.map(m=>url({...m,shiny:false})),...rare.map(m=>url({...m,shiny:false})),...(constrained?[]:common.slice(0,2).map(m=>url({...m,shiny:true})))]);
    }catch(error){root.console?.warn('Portrait prewarm:',error.message);}
   }
   function hydrate(b,job){if(fusionBattle!==b||jobs.get(b)!==job)return;const used=new Set();for(const target of overlay.querySelectorAll('.vaelkorFighter .v9EncounterArt img')){if(target.hasAttribute?.('data-combat-pose238'))continue;const image=loader.image(target.getAttribute('src'));if(!image||used.has(image))continue;used.add(image);if(image===target||typeof target.replaceWith!=='function'||typeof image.setAttribute!=='function')continue;for(const attr of Array.from(image.attributes||[]))if(attr.name!=='src')image.removeAttribute(attr.name);for(const attr of Array.from(target.attributes||[]))if(attr.name!=='src')image.setAttribute(attr.name,attr.value);image.loading='eager';image.decoding='async';image.fetchPriority='high';target.replaceWith(image);}}
@@ -62,5 +65,5 @@
   root.addEventListener?.('message',event=>{if(event.source===doc.getElementById('vkIntegratedWorld')?.contentWindow&&['ready','position'].includes(event.data?.vkWorld))warmRegion();});warmRegion();
   Object.assign(loader,{prewarmRegion:warmRegion,warmStats:()=>({active:warmer.active,queued:warmer.queued,warmed:warmer.warmed})});root.VaelkorPortraits=loader;return loader;
  }
- return{createLoader,createWarmer,install};
+ return{createLoader,createWarmer,requestTimeout,install};
 });

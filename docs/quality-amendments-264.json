@@ -1,0 +1,8 @@
+{
+  "release": 264,
+  "reason": "Measured quality/performance pass: equivalent weighted opponent deck selection, shared berry predicate, larger bounded card cache, protected regional portraits. All artwork and actor motion unchanged.",
+  "files": {
+    "script-09.js": "6646845a8fa0fa86e1a47401af0e209a9c97257d47a7bdc3e893037f79870c25",
+    "script-15.js": "06dd8538584b03eda7266e3fa968eefa8e00bbc183f20b9c05dd4a9c70bb2b80"
+  }
+}

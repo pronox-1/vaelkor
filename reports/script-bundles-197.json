@@ -1,0 +1,210 @@
+{
+  "version": 197,
+  "before": 113,
+  "after": 50,
+  "groups": [
+    {
+      "file": "js/bundles-197/runtime-0.js",
+      "sources": [
+        "js/runtime/save-journal.js",
+        "js/runtime/graphics-budget.js",
+        "js/progression/prestige-rules.js",
+        "js/progression/home-rules.js"
+      ],
+      "original": "<script src=\"js/runtime/save-journal.js?release=166\"></script>\n<script src=\"js/runtime/graphics-budget.js?release=166\"></script>\n<script src=\"js/progression/prestige-rules.js?release=217\"></script>\n<script src=\"js/progression/home-rules.js?release=234\"></script>\n",
+      "tag": "<!-- Bundled in order: js/runtime/save-journal.js js/runtime/graphics-budget.js js/progression/prestige-rules.js js/progression/home-rules.js -->\n<script src=\"js/bundles-197/runtime-0.js?release=197&v=c325b6635fff\"></script>\n",
+      "bytes": 17213,
+      "sha256": "c325b6635fff4c10973214cdb6abe048ba4a77f797f40ccdb69fa4ab74c49f15"
+    },
+    {
+      "file": "js/bundles-197/runtime-1.js",
+      "sources": [
+        "js/interface/monster-art.js",
+        "js/interface/duel-ground.js",
+        "js/interface/element-symbols.js",
+        "js/world/fishing-rules.js",
+        "js/world/waterways.js",
+        "js/world/generator-standards.js"
+      ],
+      "original": "<script src=\"js/interface/monster-art.js?release=190\"></script><script src=\"js/interface/duel-ground.js?release=189\"></script><script src=\"js/interface/element-symbols.js?release=221\"></script>\n<script src=\"js/world/fishing-rules.js?release=245\"></script>\n<script src=\"js/world/waterways.js?release=245\"></script>\n<script src=\"js/world/generator-standards.js?release=248\"></script>\n",
+      "tag": "<!-- Bundled in order: js/interface/monster-art.js js/interface/duel-ground.js js/interface/element-symbols.js js/world/fishing-rules.js js/world/waterways.js js/world/generator-standards.js -->\n<script src=\"js/bundles-197/runtime-1.js?release=197&v=3d737ae1d45f\"></script>\n",
+      "bytes": 193386,
+      "sha256": "3d737ae1d45fdb272d3c5e0905a91b134a39f30a2a4b960b9a0b736b86332deb"
+    },
+    {
+      "file": "js/bundles-197/runtime-2.js",
+      "sources": [
+        "js/script-03.js",
+        "js/interface/card-names.js",
+        "js/interface/language-catalog.js"
+      ],
+      "original": "<script src=\"js/script-03.js?release=166\"></script><script src=\"js/interface/card-names.js?release=182\"></script><script src=\"js/interface/language-catalog.js?release=195\"></script>",
+      "tag": "<!-- Bundled in order: js/script-03.js js/interface/card-names.js js/interface/language-catalog.js -->\n<script src=\"js/bundles-197/runtime-2.js?release=197&v=f82bebb18b49\"></script>\n",
+      "bytes": 255540,
+      "sha256": "f82bebb18b49c543e3e108b0093b55b6a6bc23a1ddf9f11ef40f4302170f2851"
+    },
+    {
+      "file": "js/bundles-197/runtime-3.js",
+      "sources": [
+        "js/world/day-cycle.js",
+        "js/world/generator-catalog.js",
+        "js/world/breeding-art.js",
+        "js/npc/animux-dialogue.js",
+        "js/npc/npc-rules.js",
+        "js/world/npc-rig.js",
+        "js/world/art-polish.js",
+        "js/interface/performance-monitor.js",
+        "js/interface/image-loader.js",
+        "js/interface/browser-diagnostics.js",
+        "js/interface/asset-scheduler.js",
+        "js/world/quest-items.js",
+        "js/world/characters-149.js",
+        "js/world/mount-rig.js",
+        "js/world/mount-art.js",
+        "js/world/mount-rules.js",
+        "js/world/quadruped-walk.js",
+        "js/world/motion-system.js",
+        "js/world/player-side-art.js",
+        "js/world/mount-walk-art.js",
+        "js/world/human-walk-art.js",
+        "js/world/mount-vertical-art.js",
+        "js/world/motion-skins.js",
+        "js/world/npc-space.js",
+        "js/world/road-plan-207.js",
+        "js/world/river-course.js",
+        "js/world/caves.js",
+        "js/interface/world-view.js",
+        "js/world/biomes-268.js"
+      ],
+      "original": "<script src=\"js/world/day-cycle.js?release=174\"></script>\n<script src=\"js/world/generator-catalog.js?release=166\"></script>\n<script src=\"js/world/breeding-art.js?release=166\"></script>\n<script src=\"js/npc/animux-dialogue.js?release=166\"></script>\n<script src=\"js/npc/npc-rules.js?release=179\"></script>\n<script src=\"js/world/npc-rig.js?release=166\"></script>\n<script src=\"js/world/art-polish.js?release=166\"></script>\n<script src=\"js/interface/performance-monitor.js?release=166\"></script><script src=\"js/interface/image-loader.js?release=196\"></script><script src=\"js/interface/browser-diagnostics.js?release=166\"></script>\n<script src=\"js/interface/asset-scheduler.js?release=197\"></script>\n<script src=\"js/world/quest-items.js?release=166\"></script>\n<script src=\"js/world/characters-149.js?release=166\"></script>\n<script src=\"js/world/mount-rig.js?release=166\"></script>\n<script src=\"js/world/mount-art.js?v=157\"></script>\n<script src=\"js/world/mount-rules.js?v=157\"></script>\n<script src=\"js/world/quadruped-walk.js?release=177\"></script>\n<script src=\"js/world/motion-system.js?release=179\"></script>\n<script src=\"js/world/player-side-art.js?release=179\"></script>\n<script src=\"js/world/mount-walk-art.js?release=177\"></script>\n<script src=\"js/world/human-walk-art.js?release=195\"></script>\n<script src=\"js/world/mount-vertical-art.js?release=173\"></script>\n<script src=\"js/world/motion-skins.js?release=177\"></script>\n<script src=\"js/world/npc-space.js?release=179\"></script>\n<script src=\"js/world/road-plan-207.js?release=207\"></script>\n<script src=\"js/world/river-course.js?release=203\"></script>\n<script src=\"js/world/caves.js?release=208\"></script>\n<script src=\"js/interface/world-view.js?release=255\"></script>\n<script src=\"js/world/biomes-268.js?release=268\"></script>\n",
+      "tag": "<!-- Bundled in order: js/world/day-cycle.js js/world/generator-catalog.js js/world/breeding-art.js js/npc/animux-dialogue.js js/npc/npc-rules.js js/world/npc-rig.js js/world/art-polish.js js/interface/performance-monitor.js js/interface/image-loader.js js/interface/browser-diagnostics.js js/interface/asset-scheduler.js js/world/quest-items.js js/world/characters-149.js js/world/mount-rig.js js/world/mount-art.js js/world/mount-rules.js js/world/quadruped-walk.js js/world/motion-system.js js/world/player-side-art.js js/world/mount-walk-art.js js/world/human-walk-art.js js/world/mount-vertical-art.js js/world/motion-skins.js js/world/npc-space.js js/world/road-plan-207.js js/world/river-course.js js/world/caves.js js/interface/world-view.js js/world/biomes-268.js -->\n<script src=\"js/bundles-197/runtime-3.js?release=197&v=a990eab32ad0\"></script>\n",
+      "bytes": 615101,
+      "sha256": "a990eab32ad091fca149205e5b19ea23605f1e2abbeab0e8b99e4105a1968cf7"
+    },
+    {
+      "file": "js/bundles-197/runtime-4.js",
+      "sources": [
+        "js/combat/synchro-limit.js",
+        "js/combat/effect-catalog-262.js",
+        "js/combat/balance-catalog.js"
+      ],
+      "original": "<script src=\"js/combat/synchro-limit.js?release=166\"></script>\n<script src=\"js/combat/effect-catalog-262.js?release=262\"></script>\n<script src=\"js/combat/balance-catalog.js?release=192\"></script>\n",
+      "tag": "<!-- Bundled in order: js/combat/synchro-limit.js js/combat/effect-catalog-262.js js/combat/balance-catalog.js -->\n<script src=\"js/bundles-197/runtime-4.js?release=197&v=6c63fcde1a1d\"></script>\n",
+      "bytes": 14708,
+      "sha256": "6c63fcde1a1d65455a8af70b5567690b67e4efaf081352444aac63b1860cedf9"
+    },
+    {
+      "file": "js/bundles-197/runtime-5.js",
+      "sources": [
+        "js/world/map-registry.js",
+        "js/world/legacy-map-adapter.js",
+        "js/world/transition-templates.js",
+        "js/world/wildlands.js"
+      ],
+      "original": "<script src=\"js/world/map-registry.js?release=166\"></script>\n<script src=\"js/world/legacy-map-adapter.js?release=166\"></script>\n\n<script src=\"js/world/transition-templates.js?release=166\"></script>\n<script src=\"js/world/wildlands.js?release=197\"></script>\n\n",
+      "tag": "<!-- Bundled in order: js/world/map-registry.js js/world/legacy-map-adapter.js js/world/transition-templates.js js/world/wildlands.js -->\n<script src=\"js/bundles-197/runtime-5.js?release=197&v=2dcbcfe998b1\"></script>\n",
+      "bytes": 32183,
+      "sha256": "2dcbcfe998b1635cecfaed92b6038a709f924071aca0e373ba35869d056596c1"
+    },
+    {
+      "file": "js/bundles-197/runtime-6.js",
+      "sources": [
+        "js/interface/card-assets.js",
+        "js/interface/card-design.js"
+      ],
+      "original": "<script src=\"js/interface/card-assets.js?release=197\"></script>\n<script src=\"js/interface/card-design.js?release=195\"></script>",
+      "tag": "<!-- Bundled in order: js/interface/card-assets.js js/interface/card-design.js -->\n<script src=\"js/bundles-197/runtime-6.js?release=197&v=dcdd6087a78f\"></script>\n",
+      "bytes": 36872,
+      "sha256": "dcdd6087a78f893df9daaf7391666c5ba16ff84f59a427dc96e18887414e28f9"
+    },
+    {
+      "file": "js/bundles-197/runtime-7.js",
+      "sources": [
+        "js/interface/area-backgrounds.js",
+        "js/interface/battle-stage.js",
+        "js/combat/stat-rules.js",
+        "js/combat/speed-rules.js",
+        "js/combat/habitat-bonuses.js",
+        "js/combat/stats-integration.js",
+        "js/combat/element-balance.js",
+        "js/combat/effects-262.js"
+      ],
+      "original": "<script src=\"js/interface/area-backgrounds.js?release=208\"></script><script src=\"js/interface/battle-stage.js?release=184\"></script>\n<script src=\"js/combat/stat-rules.js?release=166\"></script>\n<script src=\"js/combat/speed-rules.js?release=186\"></script><script src=\"js/combat/habitat-bonuses.js?release=205\"></script>\n<script src=\"js/combat/stats-integration.js?release=195\"></script>\n<script src=\"js/combat/element-balance.js?release=166\"></script>\n<script src=\"js/combat/effects-262.js?release=262\"></script>\n",
+      "tag": "<!-- Bundled in order: js/interface/area-backgrounds.js js/interface/battle-stage.js js/combat/stat-rules.js js/combat/speed-rules.js js/combat/habitat-bonuses.js js/combat/stats-integration.js js/combat/element-balance.js js/combat/effects-262.js -->\n<script src=\"js/bundles-197/runtime-7.js?release=197&v=e1e4372df448\"></script>\n",
+      "bytes": 116893,
+      "sha256": "e1e4372df4481f1f22e47c88274652a731616eaaa3c43b2ea0926dee9b030f54"
+    },
+    {
+      "file": "js/bundles-197/runtime-8.js",
+      "sources": [
+        "js/combat/team-access.js",
+        "js/npc/npc-integration.js"
+      ],
+      "original": "<script src=\"js/combat/team-access.js?release=192\"></script>\n<script src=\"js/npc/npc-integration.js?release=166\"></script>",
+      "tag": "<!-- Bundled in order: js/combat/team-access.js js/npc/npc-integration.js -->\n<script src=\"js/bundles-197/runtime-8.js?release=197&v=3765f15aaab1\"></script>\n",
+      "bytes": 18848,
+      "sha256": "3765f15aaab1bd085dcaaa0a256f02799ca810fcc04c1b595055f5a82152ab01"
+    },
+    {
+      "file": "js/bundles-197/runtime-9.js",
+      "sources": [
+        "js/interface/release-polish-136.js",
+        "js/combat/arena-rules.js",
+        "js/interface/battle-results.js",
+        "js/combat/arena.js"
+      ],
+      "original": "<script src=\"js/interface/release-polish-136.js?release=166\"></script>\n\n<script src=\"js/combat/arena-rules.js?release=166\"></script>\n<script src=\"js/interface/battle-results.js?release=186\"></script>\n<script src=\"js/combat/arena.js?release=181\"></script>\n",
+      "tag": "<!-- Bundled in order: js/interface/release-polish-136.js js/combat/arena-rules.js js/interface/battle-results.js js/combat/arena.js -->\n<script src=\"js/bundles-197/runtime-9.js?release=197&v=d658e934de9f\"></script>\n",
+      "bytes": 23168,
+      "sha256": "d658e934de9f76528c2f16f7a7926914f2000082232033ede5cf56b027990e1c"
+    },
+    {
+      "file": "js/bundles-197/runtime-10.js",
+      "sources": [
+        "js/npc/travellers-rules.js",
+        "js/npc/travellers.js",
+        "js/interface/mount-vendor.js",
+        "js/npc/stable.js"
+      ],
+      "original": "<script src=\"js/npc/travellers-rules.js?release=179\"></script><script src=\"js/npc/travellers.js?release=179\"></script>\n\n<script src=\"js/interface/mount-vendor.js?release=195\"></script><script src=\"js/npc/stable.js?v=195\"></script>\n\n",
+      "tag": "<!-- Bundled in order: js/npc/travellers-rules.js js/npc/travellers.js js/interface/mount-vendor.js js/npc/stable.js -->\n<script src=\"js/bundles-197/runtime-10.js?release=197&v=f9603eca87e7\"></script>\n",
+      "bytes": 27501,
+      "sha256": "f9603eca87e7d67182bca6734819016ebb3e1c97d3c7c94d6760c06aadda7637"
+    },
+    {
+      "file": "js/bundles-197/runtime-11.js",
+      "sources": [
+        "js/interface/status-effects.js",
+        "js/interface/combat-poses.js",
+        "js/interface/combat-animations.js",
+        "js/combat/round-combat.js"
+      ],
+      "original": "<script src=\"js/interface/status-effects.js?release=239\"></script>\n<script src=\"js/interface/combat-poses.js?release=238\"></script>\n<script src=\"js/interface/combat-animations.js?release=195\"></script><script src=\"js/combat/round-combat.js?release=192\"></script>\n\n",
+      "tag": "<!-- Bundled in order: js/interface/status-effects.js js/interface/combat-poses.js js/interface/combat-animations.js js/combat/round-combat.js -->\n<script src=\"js/bundles-197/runtime-11.js?release=197&v=faaf01fb96e6\"></script>\n",
+      "bytes": 45816,
+      "sha256": "faaf01fb96e6d15378daf872c4f8130bb242566660c5e6fc2db3c8b3ca3ffc64"
+    },
+    {
+      "file": "js/bundles-197/runtime-12.js",
+      "sources": [
+        "js/combat/team-order.js",
+        "js/interface/card-prewarm.js"
+      ],
+      "original": "<script src=\"js/combat/team-order.js?release=191\"></script>\n\n<script src=\"js/interface/card-prewarm.js?release=197\"></script>\n\n",
+      "tag": "<!-- Bundled in order: js/combat/team-order.js js/interface/card-prewarm.js -->\n<script src=\"js/bundles-197/runtime-12.js?release=197&v=3e047d06d4a9\"></script>\n",
+      "bytes": 6526,
+      "sha256": "3e047d06d4a9aba928101942aab14f307b70ecdd8b0a9f2d069079fe9ba207bc"
+    },
+    {
+      "file": "js/bundles-197/runtime-13.js",
+      "sources": [
+        "js/multiplayer/protocol.js",
+        "js/multiplayer/session.js"
+      ],
+      "original": "<script src=\"js/multiplayer/protocol.js?release=235\"></script><script src=\"js/multiplayer/session.js?release=235\"></script>\n",
+      "tag": "<!-- Bundled in order: js/multiplayer/protocol.js js/multiplayer/session.js -->\n<script src=\"js/bundles-197/runtime-13.js?release=197&v=5cbe1ec57f90\"></script>\n",
+      "bytes": 47464,
+      "sha256": "5cbe1ec57f903999d06ee6b52395a4fdfd1581ff1f8fc6b7347142f6d2cd1687"
+    }
+  ]
+}

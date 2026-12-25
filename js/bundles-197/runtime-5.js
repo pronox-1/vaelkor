@@ -288,6 +288,9 @@
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.VaelkorTransitionTemplates=api;})(typeof globalThis!=='undefined'?globalThis:this,function(){
  'use strict';
  const palettes=Object.freeze({
+  machine:{mid:'#8c8a77',light:'#a39d85',dark:'#6d7268',accent:'#c9b68a'},
+  crystal:{mid:'#b4a9ba',light:'#ccc2d1',dark:'#8f879f',accent:'#d9c9ed'},
+  mist:{mid:'#839488',light:'#a4b1a3',dark:'#627970',accent:'#c0d0c7'},
   forest:{mid:'#bb9e69',light:'#c5ab79',dark:'#aa8d5e',accent:'#d9bd89'},
   desert:{mid:'#d2ad70',light:'#e1c18c',dark:'#bc985e',accent:'#eed7a5'},
   jungle:{mid:'#a48c57',light:'#b8a068',dark:'#8c7c4e',accent:'#c6b37a'},
@@ -299,7 +302,7 @@
  function hash(text){let h=2166136261;for(const c of text){h^=c.charCodeAt(0);h=Math.imul(h,16777619);}h^=h>>>16;h=Math.imul(h,0x7feb352d);h^=h>>>15;return h>>>0;}
  function choose({mapId,targetId,worldSeed=1042,biome='forest',targetBiome=biome,isTown=false,targetTown=false,axis='vertical'}){
   const edge=[mapId,targetId].sort().join('|'),roll=hash(worldSeed+'|'+edge)/4294967296;
-  const rocky=[biome,targetBiome].some(b=>['desert','volcano','snow'].includes(b));
+  const rocky=[biome,targetBiome].some(b=>['desert','volcano','snow','crystal'].includes(b));
   let variant=isTown||targetTown?(roll<.55?'plain':roll<.84?'sign':'arch'):rocky?(roll<.48?'plain':roll<.68?'sign':roll<.96?'rocks':'arch'):(roll<.59?'plain':roll<.84?'sign':roll<.96?'rocks':'arch');
   if(variant==='arch'&&axis==='horizontal')variant='sign';
   return {version:1,edge,variant,biome,axis};

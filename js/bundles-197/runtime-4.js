@@ -11,6 +11,26 @@
 
 ;
 ;
+/* js/combat/effect-catalog-262.js */
+/* One shared registry: no new card inventory or save schema. */
+(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.VaelkorEffectCatalog262=api;})(globalThis,function(){
+ const tiers=['common','uncommon','rare','epic','legendary'];
+ const definitions={double_next:{de:'Doppelhieb',en:'Twinstrike',preferred:['Feuer','Blitz','Drache','Stahl']},standfast:{de:'Standwacht',en:'Steadfast',preferred:['Stein','Stahl','Natur']},speed_up:{de:'Eilfokus',en:'Haste',preferred:['Luft','Blitz','Psycho']},rally:{de:'Kraftfokus',en:'Might',preferred:['Feuer','Drache','Dunkel']},sp_up:{de:'Panzerfokus',en:'Fortify',preferred:['Stein','Stahl','Eis']},hk_up:{de:'Heilfokus',en:'Vitality',preferred:['Wasser','Natur','Licht']},redraw:{de:'Handwechsel',en:'Redraw',preferred:['Psycho','Geist','Luft']},hand_permanent:{de:'Endloshand',en:'Full Hand',preferred:['Psycho','Geist','Licht']}};
+ const prefixes={Neutral:['Lehrlings','Wächter','Meister','Helden','Legenden'],Feuer:['Glut','Flammen','Brand','Inferno','Phönix'],Wasser:['Wellen','Gezeiten','Strömungs','Tiefsee','Ozean'],Natur:['Knospen','Ranken','Blüten','Urwald','Weltenbaum'],Blitz:['Funken','Strom','Donner','Gewitter','Hochblitz'],Stein:['Kiesel','Fels','Granit','Gebirgs','Titan'],Eis:['Reif','Frost','Gletscher','Polar','Ewigeis'],Dunkel:['Schatten','Nacht','Dämmer','Abgrund','Finsternis'],Licht:['Schimmer','Licht','Sonnen','Prisma','Himmels'],Geist:['Flüster','Geister','Seelen','Ahnen','Jenseits'],Luft:['Brisen','Wind','Böen','Orkan','Sturmwind'],Gift:['Nessel','Gift','Sporen','Miasma','Toxin'],Stahl:['Eisen','Stahl','Klingen','Mithril','Adamant'],Drache:['Schuppen','Drachen','Wyrm','Urdrachen','Sternwyrm'],Psycho:['Gedanken','Traum','Mental','Astral','Kosmos']};
+ const english={Neutral:['Apprentice','Guardian','Master','Heroic','Legendary'],Feuer:['Ember','Flame','Blaze','Inferno','Phoenix'],Wasser:['Wave','Tide','Current','Deepsea','Ocean'],Natur:['Bud','Vine','Bloom','Jungle','Worldtree'],Blitz:['Spark','Volt','Thunder','Storm','Skybolt'],Stein:['Pebble','Rock','Granite','Mountain','Titan'],Eis:['Rime','Frost','Glacier','Polar','Permafrost'],Dunkel:['Shadow','Night','Twilight','Abyss','Darkness'],Licht:['Glimmer','Light','Sun','Prism','Heaven'],Geist:['Whisper','Spirit','Soul','Ancestor','Beyond'],Luft:['Breeze','Wind','Gust','Hurricane','Skywind'],Gift:['Nettle','Poison','Spore','Miasma','Toxin'],Stahl:['Iron','Steel','Blade','Mithril','Adamant'],Drache:['Scale','Drake','Wyrm','Elderdragon','Starwyrm'],Psycho:['Thought','Dream','Mind','Astral','Cosmos']};
+ function cards(elements){const rows=[];for(const element of [null,...new Set(elements.map(e=>e==='Erde'?'Stein':e).filter(e=>e!=='Neutral'))])for(const[t,rarity]of tiers.entries())for(const[effect,d]of Object.entries(definitions)){
+  if(effect==='hand_permanent'&&t<2)continue;
+  const key=element||'Neutral',fav=d.preferred.includes(element),baseCost=['double_next','standfast'].includes(effect)?[3,3,2,2,1][t]:effect==='redraw'?[2,2,1,1,1][t]:effect==='hand_permanent'?[0,0,3,3,2][t]:2;
+  const cost=Math.max(1,baseCost-(fav&&['double_next','standfast','redraw','hand_permanent'].includes(effect)?1:0));
+  const power=['double_next','standfast','redraw'].includes(effect)?1:effect==='hand_permanent'?t-1:effect==='rally'?Math.min(8,3+t+(fav?1:0)):Math.min(effect==='speed_up'?8:6,t+1+(fav?1:0));
+  rows.push({id:'fx262-'+key+'-'+effect+'-'+t,name:prefixes[key][t]+'-'+d.de,englishName262:english[key][t]+' '+d.en,kind:'spell',effect,element,rarity,cost,power,affinity262:fav,balanceVersion:262,desc:d.de+' · '+(element||'Neutral')});
+ }return rows;}
+ function register(DD,elements){const rows=cards(elements);if(!DD.BYID[rows[0].id])DD.register(rows);return rows.length;}
+ return{tiers,definitions,cards,register};
+});
+
+;
+;
 /* js/combat/balance-catalog.js */
 /* Register extensions before existing deck/save migration; use the shared registry. */
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.VaelkorBalanceCatalog=api;})(typeof globalThis!=='undefined'?globalThis:this,function(){
@@ -47,6 +67,16 @@
  // Existing plant/rock combinations gain the same root identity. Existing saves keep IDs.
  for(const c of synCatalog)if(['syn87-021','syn87-022','syn87-048'].includes(c.id))c.synergyEffects=['root'];
  for(const c of DD.CARDS)if(c.effect==='draw')c.desc='Zu Beginn deines nächsten Zuges '+c.power+' zusätzliche Karte(n) ziehen (max. 10 Handkarten).';
+ // A small additional high-energy selection; existing cards and ownership IDs stay intact.
+ const highNames={Feuer:['Inferno','Phönix'],Wasser:['Tiefsee','Ozean'],Natur:['Urwald','Weltenbaum'],Blitz:['Gewitter','Himmelsblitz'],Stein:['Gebirge','Titan'],Eis:['Polar','Ewigeis'],Dunkel:['Abgrund','Finsternis'],Licht:['Prisma','Firmament'],Geist:['Ahnen','Jenseits'],Luft:['Orkan','Himmelswind'],Gift:['Miasma','Toxin'],Stahl:['Mithril','Adamant'],Drache:['Urdrachen','Sternwyrm'],Psycho:['Astral','Kosmos'],Neutral:['Helden','Legenden']};
+ const highEffects={Feuer:'dot',Wasser:'drain',Natur:'pierce',Blitz:'stun',Stein:'pierce',Eis:'stun',Dunkel:'drain',Licht:'drain',Geist:'drain',Luft:'pierce',Gift:'dot',Stahl:'pierce',Drache:'pierce',Psycho:'stun',Neutral:'pierce'}; const highCards=[],highSyn=[];
+ for(const element of [null,...new Set(ELEMENTS.map(e=>e==='Erde'?'Stein':e).filter(e=>e!=='Neutral'))])for(const [i,rarity]of ['epic','legendary'].entries()){
+  const key=element||'Neutral',cost=4+i,prefix=highNames[key][i],card={id:`high265-${key}-${rarity}`,name:prefix+'-Fanal',kind:'spell',element,rarity,cost,power:5*cost-1,effect:highEffects[key],highEnergy265:true};
+  normalizer.normalize(card);highCards.push(card);
+  if(element){const source=synCatalog.find(c=>c.id===`syn-bal2-${ELEMENTS.indexOf(element)}-${3+i}`);if(source)highSyn.push({...source,id:`syn-high265-${key}-${rarity}`,name:prefix+'-Bund',cost,requirements:source.requirements.map(r=>({...r,types:r.types.slice()})),synergyEffects:source.synergyEffects.slice(),highEnergy265:true,desc:'Elementarsynchro · '+source.requirements.reduce((n,r)=>n+r.count,0)+' Opfer · '+cost+' Energie.'});}
+ }
+ DD.register(highCards);DD.register(highSyn);synCatalog.push(...highSyn);
+ globalThis.VaelkorEffectCatalog262?.register(DD,ELEMENTS);
  return{added:cards.length,addedSynchro:syn.length};}
  return{register,preferences,labels};});
 

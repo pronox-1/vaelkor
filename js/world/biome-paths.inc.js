@@ -1,6 +1,9 @@
 // BEGIN VAELKOR BIOME PATHS v191
 // Appearance only. Road cells, exits, collisions and encounter rates stay unchanged.
 const vkPathProfiles191={
+ machine:{mid:'#8c8a77',light:'#a39d85',dark:'#6d7268',shoulder:'#61716a',pave:'#8a9188',joint:'#566761',paveLight:'#a3a99a'},
+ crystal:{mid:'#b4a9ba',light:'#ccc2d1',dark:'#8f879f',shoulder:'#a2abb2',pave:'#b3afc6',joint:'#83829d',paveLight:'#d4d0de'},
+ mist:{mid:'#839488',light:'#a4b1a3',dark:'#627970',shoulder:'#4f716b',pave:'#819d95',joint:'#536f6d',paveLight:'#aec0b3'},
  snow:{mid:'#b1c7d9',light:'#c6dbe8',dark:'#9fb8ce',shoulder:'#d8e7f3',pave:'#aebfcc',joint:'#8da3b4',paveLight:'#c8d8e3'},
  volcano:{mid:'#71646a',light:'#807077',dark:'#62545e',shoulder:'#59464e',pave:'#726770',joint:'#50454e',paveLight:'#887b83'},
  jungle:{mid:'#9d8b5c',light:'#ad9c6b',dark:'#897b50',shoulder:'#6e8748',pave:'#a5a386',joint:'#777f61',paveLight:'#bbbaa0'},

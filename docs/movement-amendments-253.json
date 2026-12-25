@@ -1,0 +1,12 @@
+{
+  "release": 253,
+  "reason": "Authorized deck draft navigation and explicit fresh-game intro; embedded changes limited to generator prop placement and tent scale, actor sprites and motion unchanged.",
+  "files": {
+    "js/script-02.js": "59f59e5446b460601eaa2cb8b5b84d3c28d45f33c5192b55e2f73b3dfd0c5747",
+    "js/script-06.js": "01ce52d6e11e2658a78681fbacd23f4ce494ab9486eb7b0ce8798e2d1dd49064",
+    "js/script-09.js": "83c8a6c4abdb7bdccac4313bfe94c223de1d8fbc7a89dcbc2c760c4f0778957d",
+    "js/script-12.js": "080b0efbd02eae64227d42ed2ec56f85eb93c74cd9666c4a09b544282c3fb420",
+    "js/script-15.js": "981ce359b59708b28f8a66edba6236999598601f4008e849e463c07fbff732b3",
+    "js/script-16.js": "ed3167d7f06c5d6a9e61b52691c1ec8aaa7ce1b1a1cdf56df865e9bda228a151"
+  }
+}

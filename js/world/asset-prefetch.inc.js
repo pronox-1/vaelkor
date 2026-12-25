@@ -17,6 +17,7 @@ function vkPrefetchMap139(id){const meta=window.parent.VaelkorWildlandsCore.info
   vkQueueImage139('nursery-outside',()=>vkPrefetchRoom145('nurseryOutside134'));
   if(vkMountArt150){vkQueueImage139('stable-outside',()=>vkRoomImage91('stableOutside150'));vkQueueImage139('stable-inside',()=>vkRoomImage91('stable150'));for(const name of ['luca','erik']){const view=vkMountArt150.profiles[name]?.render155?.outdoor;if(view)vkQueueImage139('staff:'+name,()=>vkImage127(view.set,'low'));}}
  }
+ if(window.parent.VaelkorBiomes268?.packs[region.key]){const catalog=window.parent.VaelkorBiomes268;const npc=Object.values(catalog.profiles).find(p=>p.biome===region.key);if(npc)vkQueueImage139('npc268:'+region.key,()=>vkImage127(npc.views.outdoor.set,'low'));for(const a of Object.values(catalog.assets).filter(a=>a.view==='outdoor'&&a.biome268===region.key))vkQueueImage139('asset:'+a.id,()=>vkPrefetchRoom145(a.id));return;}
  // At a biome boundary the shared atlas and a small selection of that biome's
  // generator sources cover the adjacent scenery without retaining whole scenes.
  for(const a of Object.values(vkGeneratorCatalog133?.assets||{}).filter(a=>a.view==='outdoor'&&a.contexts.includes(meta.isTown?'town':region.key)).slice(0,4))vkQueueImage139('asset:'+a.id,()=>vkPrefetchRoom145(a.id));

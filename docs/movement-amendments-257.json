@@ -1,0 +1,8 @@
+{
+  "release": 257,
+  "reason": "Authorized performance-only cropped actor composition and spatial foreground filtering. All actor/mount motion and source images remain unchanged.",
+  "files": {
+    "js/script-09.js": "885443e7b3ce3029eae31541112c4adcb63f954a52538e4a4d8e49cf78f0ba96",
+    "js/world/depth-order.inc.js": "3a6dce517701c563682f04ce7bf4e7342a93cb53d3931d95c9b7d5e73518ffc3"
+  }
+}

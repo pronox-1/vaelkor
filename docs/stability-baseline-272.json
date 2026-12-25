@@ -1,0 +1,11 @@
+{
+  "baselineRelease": 271,
+  "sourceCommit": "64b7bafbe16c4574229d5643b75704f385e864e5",
+  "reason": "Existing cave271 floor-aware mount location and NPC route keys. Both local fragments match the published271 embedded sources byte for byte; no local actor art, gait, proportions or schedules changed in272.",
+  "files": {
+    "js/world/mount-world.inc.js": "37ef353fe738718afadf40880ddd9d7daa2cb501ee507008fb4b915cd97765fe",
+    "js/world/supplied-life.inc.js": "c03080760dc9fec9e529096ecdde2d512b33258632ce360fcf12dc7da4a0e8ce"
+  },
+  "unchangedLifePrefix": "52c1216fd98d2970c67ebf7ed2053f1f1c235f597ccee81271d1385b251c7320",
+  "unchangedLifeSuffix": "dfea436a477c7288d138afc59841eab8ac8aee99917a19d31de22e23ee40c74a"
+}

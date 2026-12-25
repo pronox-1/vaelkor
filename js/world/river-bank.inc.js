@@ -40,6 +40,13 @@ function vkRiverRoads206(){if(typeof vkPurposeRoads207==='function'&&vkPurposeRo
 let vkRiverReedImage206=null;
 function vkRiverWarm206(){if(vkRiverReedImage206)return vkRiverReedImage206;const url=vkRiverKit203?.reeds?.image;if(!url)return null;const ready=()=>{vkGroundCache137=null;invalidateScene();requestWorldDraw96();},loader=window.parent.VaelkorImages155;
  if(loader)vkRiverReedImage206=loader.get(url,{priority:'high',onReady:ready});else{vkRiverReedImage206=new Image();vkRiverReedImage206.onload=ready;vkRiverReedImage206.decoding='async';vkRiverReedImage206.fetchPriority='high';vkRiverReedImage206.src=url;}return vkRiverReedImage206;}
+// One shared optional sheet covers cold and muted biomes. It is loaded once,
+// never by proximity to a plant, and only invalidates the static terrain once ready.
+let vkRiverReedImage270=null;
+function vkRiverWarm270(){if(vkRiverReedImage270)return vkRiverReedImage270;const url=vkRiverKit203?.reedVariants270?.image;if(!url)return null;const ready=()=>{vkGroundCache137=null;invalidateScene();requestWorldDraw96();},loader=window.parent.VaelkorImages155;
+ if(loader)vkRiverReedImage270=loader.get(url,{priority:'low',onReady:ready});else{vkRiverReedImage270=new Image();vkRiverReedImage270.onload=ready;vkRiverReedImage270.decoding='async';vkRiverReedImage270.fetchPriority='low';vkRiverReedImage270.src=url;}return vkRiverReedImage270;}
+function vkRiverReedPalette270(){const row=vkRiverKit203?.reedVariants270?.rows[vkWorldBiome().key],image=vkRiverWarm270();return row!==undefined&&image?.complete&&image.naturalWidth?{image,row}:{image:vkRiverWarm206(),row:0};}
+vkRiverWarm270();
 // One small shared sheet is requested while the start town is loading.
 vkRiverWarm206();
 function vkRiverPrepare203(){
@@ -74,12 +81,12 @@ const vkRiverGrassBefore203=vkDrawEncounterGrass;vkDrawEncounterGrass=function()
  vkRiverGrassBefore203();if(!vkRiverEligible203()||!vkRiverState203)return;const kit=vkRiverKit203,river=vkRiverState203,bank=vkRiverTiles203,fringe=new Map();
  for(let y=0;y<H;y++){const[l,h]=river.spans?.[y]||[river.centers[y]-1,river.centers[y]];for(let x=l;x<=h;x++)if(cell(x,y)===types.WATER){ctx.save();ctx.beginPath();ctx.rect(x*T,y*T,T,T);ctx.clip();terrainWater(x,y);ctx.restore();}}
  // Sand and its meadow shoulders are laid first. No reeds are drawn on a road.
- for(const t of bank.values()){terrainGrass(t.x,t.y);kit.paint(ctx,t.x,t.y,t.mask,'sand',t.variant,true);for(const[dx,dy,bit]of[[0,-1,4],[1,0,8],[0,1,1],[-1,0,2]]){const x=t.x+dx,y=t.y+dy,k=y*W+x;if(x>=0&&x<W&&y>=0&&y<H&&!bank.has(k)&&![types.WATER,types.BRIDGE].includes(cell(x,y)))fringe.set(k,(fringe.get(k)||0)|bit);}}
- for(const[k,mask]of fringe){const x=k%W,y=Math.floor(k/W);kit.fringe(ctx,x,y,mask,seed);}
+ for(const t of bank.values()){terrainGrass(t.x,t.y);kit.paint(ctx,t.x,t.y,t.mask,'sand',t.variant,true,vkWorldBiome().key);for(const[dx,dy,bit]of[[0,-1,4],[1,0,8],[0,1,1],[-1,0,2]]){const x=t.x+dx,y=t.y+dy,k=y*W+x;if(x>=0&&x<W&&y>=0&&y<H&&!bank.has(k)&&![types.WATER,types.BRIDGE].includes(cell(x,y)))fringe.set(k,(fringe.get(k)||0)|bit);}}
+ for(const[k,mask]of fringe){const x=k%W,y=Math.floor(k/W);kit.fringe(ctx,x,y,mask,seed,vkWorldBiome().key);}
  // Restore the same native path surface, including its shoulders, OVER the sand.
  for(const k of new Set([...bank.keys(),...fringe.keys()])){const x=k%W,y=Math.floor(k/W);let near=false;for(let dy=-1;dy<=1&&!near;dy++)for(let dx=-1;dx<=1;dx++)if(roadAt(x+dx,y+dy)){near=true;break;}if(near)terrainPath(x,y);}
  const y=river.bridgeY,l=river.centers[y]-1;for(let x=l-1;x<=l+2;x++)kit.bridge(ctx,x,y,x===l-1?'left':x===l+2?'right':'middle');
- const image=vkRiverWarm206();for(const t of bank.values())if(vkRiverHasReeds218(t))kit.reed(ctx,image,t.x+(kit.hash(t.x,t.y,seed+506)-.5)*.24,t.y+(kit.hash(t.x,t.y,seed+606)-.5)*.18,Math.floor(kit.hash(t.x,t.y,seed+306)*5),.9+kit.hash(t.x,t.y,seed+406)*.2);
+ const {image,row}=vkRiverReedPalette270();for(const t of bank.values())if(vkRiverHasReeds218(t))kit.reed(ctx,image,t.x+(kit.hash(t.x,t.y,seed+506)-.5)*.24,t.y+(kit.hash(t.x,t.y,seed+606)-.5)*.18,Math.floor(kit.hash(t.x,t.y,seed+306)*5),.9+kit.hash(t.x,t.y,seed+406)*.2,row);
 };
 // Public read-only context: no copied world state or alternate encounter owner.
 if(window.VaelkorAdventure102)window.VaelkorAdventure102.habitat=()=>{

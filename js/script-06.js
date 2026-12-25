@@ -28,6 +28,7 @@ function showSection(id){
 }
 function highlight(){nav.querySelectorAll('[data-vkmain]').forEach(b=>b.classList.toggle('vkCurrent',b.dataset.vkmain===main));deckSwitch.querySelectorAll('[data-vkdeck]').forEach(b=>b.classList.toggle('vkCurrent',b.dataset.vkdeck===window.vkDeckCurrent))}
 function go(id){
+ if(id!=='deck'&&typeof vkDeckCanLeave253==='function'&&!vkDeckCanLeave253())return false;
  if(id==='deck'){
   main='deck';sections.forEach(k=>{let el=document.getElementById(k);if(el)el.classList.add('hidden')});
   deckSwitch.hidden=false;window.vkDeckCurrent='deck';
@@ -44,5 +45,5 @@ home.addEventListener('click',e=>{const b=e.target.closest('[data-vkhome]');if(!
 // Existing game logic can still switch panels; bottom navigation remains the single global navigation.
 const originalOpen=window.openFusion;
 if(typeof originalOpen==='function')window.openFusion=function(tab){originalOpen(tab);if(tab==='world'&&main==='deck')go('world')};
-go('home');
+go(typeof fusion!=='undefined'&&data.team?.length&&fusion.deck.length<12?'deck':'home');
 })();

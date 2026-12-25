@@ -1,0 +1,50 @@
+{
+  "scope": "Session snapshot serialization CPU and retained baseline bytes. VM adapters, synthetic map scenes; no device/network timing.",
+  "rows": [
+    {
+      "maps": 10,
+      "before": {
+        "medianMs": 0.6628089999999816,
+        "snapshotBytes": 9574,
+        "retainedBaselineBytes": 87420,
+        "personalFullBytes": 87420
+      },
+      "after": {
+        "medianMs": 0.08031099999999469,
+        "snapshotBytes": 9574,
+        "retainedBaselineBytes": 86198,
+        "personalFullBytes": 87419
+      }
+    },
+    {
+      "maps": 100,
+      "before": {
+        "medianMs": 13.98126400000001,
+        "snapshotBytes": 17854,
+        "retainedBaselineBytes": 861880,
+        "personalFullBytes": 861880
+      },
+      "after": {
+        "medianMs": 0.28785400000003847,
+        "snapshotBytes": 17854,
+        "retainedBaselineBytes": 860661,
+        "personalFullBytes": 861882
+      }
+    },
+    {
+      "maps": 300,
+      "before": {
+        "medianMs": 33.963432999999895,
+        "snapshotBytes": 37054,
+        "retainedBaselineBytes": 2583721,
+        "personalFullBytes": 2583721
+      },
+      "after": {
+        "medianMs": 1.7571179999999913,
+        "snapshotBytes": 37054,
+        "retainedBaselineBytes": 2582500,
+        "personalFullBytes": 2583720
+      }
+    }
+  ]
+}

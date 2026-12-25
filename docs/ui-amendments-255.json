@@ -1,0 +1,7 @@
+{
+  "release": 255,
+  "reason": "Authorized optional world-view compositor camera and outdoor lighting/vignette cache only. Actor pose, collision, NPC behavior and walk-cycle sources unchanged; prefix/suffix byte identities verified in world-view255 tests.",
+  "files": {
+    "script-09.js": "823c5ac2ef13091acd2892cf74d99d9b56ffcaece1ef59ec10e95c03af71155d"
+  }
+}

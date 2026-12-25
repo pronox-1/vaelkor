@@ -1,0 +1,8 @@
+{
+  "release": 263,
+  "reason": "Heal the full team after defeat; reset battle presentation and ignore stale async completions; minimum outdoor collectible-bush size.",
+  "files": {
+    "script-02.js": "db22a1ad8183a33b7d3311a9792c7cdf83330154e006fe71e241a5de11b05e18",
+    "script-09.js": "5aa6f80253204a495b8a953e482fe37276cbe5e1963645f2c47263fe0ee038d8"
+  }
+}

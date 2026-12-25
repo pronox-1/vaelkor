@@ -1,0 +1,7 @@
+{
+  "release": 257,
+  "reason": "Performance pass: compiled world runtime caches and lower raster target on devices with known limited memory. Game coordinates, animation and combat rules unchanged.",
+  "files": {
+    "script-09.js": "885443e7b3ce3029eae31541112c4adcb63f954a52538e4a4d8e49cf78f0ba96"
+  }
+}

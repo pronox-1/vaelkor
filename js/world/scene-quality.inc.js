@@ -37,10 +37,10 @@ function vkPrimaryRegion200(image,key){
 function vkQualityDraw130(image,rect,x,y,w,h,key){const v=vkQualitySprite130(image,rect,w,h,key);if(!v)return false;ctx.save();const region=vkPrimaryRegion200(image,key);if(region){ctx.beginPath();ctx.rect(x+region[0]*w-1,y+region[1]*h-1,region[2]*w+2,region[3]*h+2);ctx.clip();}ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.drawImage(v.image,...v.rect,Math.round(x-v.pad),Math.round(y-v.pad),Math.round(w+v.pad*2),Math.round(h+v.pad*2));ctx.restore();return true;}
 // Shared exterior scale: decorative props retain their scale; shelter bodies have a minimum.
 function vkExteriorWidth200(o){
- const requested=Number(o.w)||1,asset=o.asset||'',factor=!townMode&&vkWildSpec?.type!=='property'?.9:1;
+ const asset=o.asset||'',berry=typeof vkBerryObject264==='function'&&vkBerryObject264(o),requested=berry?Math.max(1.8,Number(o.w)||1):Number(o.w)||1,factor=!townMode&&vkWildSpec?.type!=='property'?.9:1;
  if(!interior&&['biomeDecor','vkDecor'].includes(o.type)&&/tree|palm|pine|oak|acacia|bush|shrub|berries/.test(asset))return requested*1.15;
  if(/obelisk/i.test(asset))return requested*.5;
- if(o.type==='biomeDecor'&&asset==='tent')return Math.max(5.5,requested)*(townMode?1.1:factor);
+ if(o.type==='biomeDecor'&&asset==='tent')return 4.8*(townMode?1.1:factor);
  if(o.type==='biomeDecor'&&asset==='hut')return Math.max(5,requested)*factor;
  const record=window.parent.VaelkorGeneratorCatalog133?.assets[asset];
  if(record?.kind==='building')return Math.max(6,requested)*factor;
@@ -67,7 +67,7 @@ vkNewDecor=function(o){if(o.chest102&&lootOpened102[o.chest102])return;let im=o.
 
  else vkQualityDraw130(im,rect,o.x*T-width/2,o.y*T-height+(/laterne|lantern/.test(o.asset||'')?7:0),width,height,'decor:'+o.asset);ctx.restore();};
 const vkOldArtProp130=artProp;
-artProp=function(name,x,y,w,h){const im=ART[name];if(!im?.complete||!im.naturalWidth)return false;if(!interior&&/^(tree|forest_oak|pine|bush)$/.test(name)){w*=1.15;h*=1.15;}const b=name==='pine'?PINE_BOUNDS:[0,0,im.naturalWidth,im.naturalHeight];return vkQualityDraw130(im,[b[0],b[1],b[2]-b[0],b[3]-b[1]],x-w/2,y-h,w,h,'art:'+name);};
+artProp=function(name,x,y,w,h){const im=ART[name];if(!im?.complete||!im.naturalWidth)return false;if(!interior&&/^(tree|forest_oak|pine|bush)$/.test(name)){if(name==='bush'&&w<T*1.8){h*=T*1.8/w;w=T*1.8;}w*=1.15;h*=1.15;}const b=name==='pine'?PINE_BOUNDS:[0,0,im.naturalWidth,im.naturalHeight];return vkQualityDraw130(im,[b[0],b[1],b[2]-b[0],b[3]-b[1]],x-w/2,y-h,w,h,'art:'+name);};
 const vkOldPart130=vkDrawPart127;
 vkDrawPart127=function(id,x,y,w,h){const a=vkRecords127.get(id);if(!a)return;const sprite=vkCut127(a.set,a.rect,id);if(!sprite)return;const cv=sprite.canvas;cv.complete=true;cv.naturalWidth=cv.width;cv.naturalHeight=cv.height;if(a.category==='floor')ctx.drawImage(cv,Math.round(x*T),Math.round(y*T),Math.round(w*T),Math.round(h*T));else vkQualityDraw130(cv,[0,0,cv.width,cv.height],x*T,y*T,w*T,h*T,'part:'+id);};
 function vkDesertPath130(x,y){const X=x*T,Y=y*T;if(townMode){ctx.save();const pave=(a,b)=>cell(a,b)===types.PATH;ctx.beginPath();ctx.roundRect?ctx.roundRect(X,Y,T,T,(!pave(x-1,y)&&!pave(x,y-1))?2:0):ctx.rect(X,Y,T,T);ctx.clip();ctx.fillStyle='#cfad76';ctx.fillRect(X,Y,T,T);for(let j=0;j<T;j++){const gy=Y+j,row=Math.floor(gy/8);if(gy%8===7){ctx.fillStyle='#b99a67';ctx.fillRect(X,Y+j,T,1);continue;}for(let i=0;i<T;i++){const gx=X+i,offset=row%2?12:0,joint=(gx+offset)%24===23,n=hash(Math.floor((gx+offset)/24),row,1301);ctx.fillStyle=joint?'#b99a67':n>.6?'#d7b780':n<.25?'#ccaa74':'#d1b17a';ctx.fillRect(X+i,Y+j,1,1);}}ctx.restore();return;}

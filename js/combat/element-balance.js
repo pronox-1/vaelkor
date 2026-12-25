@@ -2,6 +2,7 @@
 (function(root){'use strict';if(root.VaelkorBalance?.cardVersion===2)return;
  const tiers=['common','uncommon','rare','epic','legendary'],rank=c=>Math.max(0,tiers.indexOf(c.rarity)),r=VaelkorStatRules;
  const {preferences,labels}=root.VaelkorBalanceCatalog;const catalogue=VaelkorBalanceCatalog.register(DD,VaelkorCards,VK_CARD_ELEMENTS228,VaelkorSynchro.catalog);
+ r.diversify(DD.CARDS);
  function starter(element){if(VK_ELEMENT_SCHEMA228.canonical(element)==='Neutral')return VK_ELEMENT_SCHEMA228.neutralStarter();const i=Math.max(0,VK_CARD_ELEMENTS228.indexOf(VK_ELEMENT_SCHEMA228.canonical(element)));return[...['0','0','1','2','6','7','8','11'].map(n=>'spell-neutral-'+n),`spell-${i}-0`,`spell-${i}-0`,`spell-${i}-1`,'spell-neutral-5'];}
  VK_PACKS.common.weights=[80,20,0,0,0];VK_PACKS.rare.weights=[25,45,30,0,0];VK_PACKS.epic.weights=[5,20,45,30,0];VK_PACKS.legendary.weights=[0,10,25,40,25];
  if(!VaelkorCards.effects.includes('root'))VaelkorCards.effects.push('root');VK_EFFECT_DE.root='Festsetzen';for(const c of DD.CARDS)if(c.effect==='pierce')c.desc='80 % des Schadens umgehen den Schild.';

@@ -1,0 +1,239 @@
+{
+  "release": 272,
+  "baseline": 271,
+  "startedUTC": "2026-12-25T10:13:26+00:00",
+  "completedUTC": "2026-12-25T16:56:01.280179+00:00",
+  "wallMinutesSinceStart": 402.6,
+  "verifiedTestsPassed": 1091,
+  "verifiedTestsFailed": 0,
+  "tests": {
+    "tests": 1091,
+    "pass": 1091,
+    "fail": 0,
+    "skipped": 0
+  },
+  "initialAudit": {
+    "tests": 1079,
+    "pass": 1077,
+    "fail": 2,
+    "skipped": 0
+  },
+  "resolvedInitialFindings": [
+    "Two stale movement-hash fixtures referred to pre271 cave-floor keys. Both unchanged fragments were verified against published271 before updating the fixtures."
+  ],
+  "changes": [
+    "Synchronize live team ordering through acknowledged authoritative actions while preserving active UIDs and queued switch targets.",
+    "Serialize shared world maps only after removing regenerable offscreen scene data.",
+    "Retain guest personal geography without cloning unrelated inventory and creatures.",
+    "Serialize authoritative duel state once per send instead of making a redundant JSON copy.",
+    "Fit escaped payloads into bounded transport frames; support complete near-limit reassembly.",
+    "Avoid replaying mutually acknowledged terminal trade receipts, redundant save calls and UI work on reconnect; preserve durable idempotency records.",
+    "Dispose pending payloads and native channel callbacks immediately on leave, drop and discarded offers.",
+    "Resolve a confirmed live round even when its authoritative tab is briefly hidden; solo battles retain background pause.",
+    "Interpolate remote stride and body together; settle interrupted movement on the stand pose and stop unnecessary redraws."
+  ],
+  "preserved": [
+    "All4162 artwork files and all approved local player, mount and NPC movement files.",
+    "Save data and personal loot; durable exactly-once creature trading.",
+    "Temporary test teleporters, progression, card balance and existing cave behavior.",
+    "Owner-private Site access."
+  ],
+  "soak": {
+    "world": {
+      "elapsedMs": 4200845,
+      "cycles": 3680,
+      "checks": 401298,
+      "sceneChanges": 322,
+      "draws": 40480,
+      "errors": []
+    },
+    "multiplayer": {
+      "elapsedMs": 3602263.564131,
+      "cycles": 1416,
+      "connections": 7080,
+      "reconnections": 1416,
+      "positions": 283200,
+      "trades": 2832,
+      "duels": 2832,
+      "teamOrders": 5664,
+      "duelActions": 50976,
+      "rounds": 8496,
+      "saveChecks": 7080,
+      "failures": [],
+      "sessionSHA256": "a9451ae3ee289d18cc68369f996fefdd2eb9228291062674833919538a96d871"
+    },
+    "gameplay": {
+      "elapsedMs": 1800242.4107020001,
+      "fights": 3303,
+      "rounds": 7639,
+      "wins": 1943,
+      "losses": 1360,
+      "timeouts": 0,
+      "saves": 3303,
+      "effects": [
+        "strike",
+        "dot",
+        "reflect",
+        "stun",
+        "pierce",
+        "drain",
+        "redraw",
+        "rally",
+        "sp_up",
+        "mend",
+        "standfast",
+        "speed_up",
+        "root",
+        "hand_permanent",
+        "renew",
+        "ward",
+        "energy_down",
+        "hk_up",
+        "cleanse",
+        "double_next",
+        "weave",
+        "expose",
+        "dodge",
+        "purge",
+        "handboost",
+        "weaken",
+        "draw"
+      ],
+      "failures": []
+    }
+  },
+  "graphics": {
+    "decodedAndUnchanged": 4162,
+    "nativeViews": 27,
+    "tenBiomes": true,
+    "missingImages": 0,
+    "newArtFiles": 0
+  },
+  "loading": {
+    "cases": 120,
+    "networks": [
+      "4g",
+      "3g"
+    ],
+    "maximumNewRequests": 18,
+    "maximumDecodedBytes": 31968308
+  },
+  "realWorldSnapshotProfile": {
+    "scope": "Actual100 generated maps and465 owned storage creatures. Production session code, VM/DOM adapters; serialization CPU only, not browser FPS or WiFi latency.",
+    "mapCount": 100,
+    "storageCreatures": 465,
+    "before": {
+      "medianCPUms": 30.96286200000003,
+      "p95CPUms": 47.42979700000001,
+      "snapshotBytes": 55889,
+      "retainedPersonalBaselineBytes": 1990909
+    },
+    "after": {
+      "medianCPUms": 1.3663189999997485,
+      "p95CPUms": 2.7411910000000717,
+      "snapshotBytes": 55889,
+      "retainedPersonalBaselineBytes": 1876715
+    }
+  },
+  "largeWorldRoute": {
+    "maps": 100,
+    "completed": true,
+    "lastSample": {
+      "level": 100,
+      "maps": 100,
+      "saveUTF16Bytes": 3752902,
+      "serializedBytes": 1876807,
+      "elapsedMs": 52068.824597
+    }
+  },
+  "recreatedWorldContexts": 165,
+  "worldCodePreservation": {
+    "allOtherEmbeddedWorldCodeIdentical": true,
+    "beforeSHA": "87ac3f488a51ba07531d0fd6b5fe6d273893fde6c42a9df86e724a9b271133d8",
+    "afterSHA": "87a95e94d9c2045adaa719a66ddd189050de1003900beb50b4a27c22ca40d85d",
+    "outsideMultiplayerSHA": "764f627eace7829204009759e54da089efa4f3bf887a9998631dd5ec74842060"
+  },
+  "reconnectWorkProfile": {
+    "scope": "Actual session code and500 mutually settled trade receipts; counters in DOM/save adapters.",
+    "rows": [
+      {
+        "label": "before",
+        "settledReceipts": 500,
+        "replayedPackets": 500,
+        "repeatedDecisions": 100,
+        "saveInvocations": 100,
+        "uiRenders": 100
+      },
+      {
+        "label": "after",
+        "settledReceipts": 500,
+        "replayedPackets": 0,
+        "repeatedDecisions": 100,
+        "saveInvocations": 0,
+        "uiRenders": 0
+      }
+    ]
+  },
+  "townMemoryChecks": {
+    "cases": 10,
+    "acceleratedDaysPerTown": 90,
+    "renderErrors": 0,
+    "note": "One retained town context per biome, accelerated NPC clocks; no real90-day device claim."
+  },
+  "worldSnapshotProfile": {
+    "scope": "Session snapshot serialization CPU and retained baseline bytes. VM adapters, synthetic map scenes; no device/network timing.",
+    "rows": [
+      {
+        "maps": 10,
+        "before": {
+          "medianMs": 0.6628089999999816,
+          "snapshotBytes": 9574,
+          "retainedBaselineBytes": 87420,
+          "personalFullBytes": 87420
+        },
+        "after": {
+          "medianMs": 0.08031099999999469,
+          "snapshotBytes": 9574,
+          "retainedBaselineBytes": 86198,
+          "personalFullBytes": 87419
+        }
+      },
+      {
+        "maps": 100,
+        "before": {
+          "medianMs": 13.98126400000001,
+          "snapshotBytes": 17854,
+          "retainedBaselineBytes": 861880,
+          "personalFullBytes": 861880
+        },
+        "after": {
+          "medianMs": 0.28785400000003847,
+          "snapshotBytes": 17854,
+          "retainedBaselineBytes": 860661,
+          "personalFullBytes": 861882
+        }
+      },
+      {
+        "maps": 300,
+        "before": {
+          "medianMs": 33.963432999999895,
+          "snapshotBytes": 37054,
+          "retainedBaselineBytes": 2583721,
+          "personalFullBytes": 2583721
+        },
+        "after": {
+          "medianMs": 1.7571179999999913,
+          "snapshotBytes": 37054,
+          "retainedBaselineBytes": 2582500,
+          "personalFullBytes": 2583720
+        }
+      }
+    ]
+  },
+  "verificationLimits": [
+    "The long-running test DOM uses transient anonymous nodes, matching browser garbage collection; earlier adapter retention was not classified as a real-game memory leak.",
+    "Native encrypted loopback WebRTC plus VM/DOM adapters. No physical WiFi router or two-phone test.",
+    "Native Canvas and actual file decoding, not measured browser/GPU/handset FPS.",
+    "Serialization CPU measurements use synthetic saved maps; they are not a claim about end-to-end network latency."
+  ]
+}

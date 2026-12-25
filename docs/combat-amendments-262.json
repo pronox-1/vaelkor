@@ -1,0 +1,8 @@
+{
+  "release": 262,
+  "reason": "Authorized new fight-only card effects, shared Synchro effect resolution, immediate redraw and balanced opponent offence. No world or actor movement changes.",
+  "files": {
+    "script-11.js": "2210c220e1e4425049314f3788260a7cf6ba0ba5a4eaa36230f4c57541c8a59f",
+    "script-15.js": "235fe610ccff37d573986ebacf43d744cf192f2f050cfe9f12c38fb100ea473e"
+  }
+}

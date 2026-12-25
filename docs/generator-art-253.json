@@ -1,0 +1,146 @@
+{
+  "gen133-interior-stove": {
+    "image": "assets/generator/indoor/household/stove.webp",
+    "sha256": "bed5c7e00974c5053f0638f78c41b3d61d368e8750d44f43cacdad273489ecb3"
+  },
+  "gen133-interior-kitchen-bench": {
+    "image": "assets/generator/indoor/household/kitchen-bench.webp",
+    "sha256": "565eb4af1520973ce1f57db9c6e46778bf2d46a9c4cf0e3e6077b7fe22412a23"
+  },
+  "gen133-interior-linen-shelf": {
+    "image": "assets/generator/indoor/household/linen-shelf.webp",
+    "sha256": "8cd9521d6fb5835dfc86b4c3dc50f67261751475c99555196f76e2b50467e954"
+  },
+  "gen133-interior-sewing-basket": {
+    "image": "assets/generator/indoor/household/sewing-basket.webp",
+    "sha256": "b2d388d9e4c4045b85fa0ab5e39003747126a25a2aad6d65b3ff1f40ae376200"
+  },
+  "gen133-interior-dining-table": {
+    "image": "assets/generator/indoor/household/dining-table.webp",
+    "sha256": "ad0132abcf63078cfa6145424a89cf0026e325986694841b6e5737810c95876a"
+  },
+  "gen133-interior-pantry": {
+    "image": "assets/generator/indoor/household/pantry.webp",
+    "sha256": "460a74175a421dcf95fad7dc988de84fd5eb8ed507353f96b812e9ffbc823834"
+  },
+  "gen133-interior-washstand": {
+    "image": "assets/generator/indoor/household/washstand.webp",
+    "sha256": "a14e8b513b6715dbc124d9b58f94cc896af96aa7d6de72cbdb93e1559f03f8fb"
+  },
+  "gen133-interior-writing-desk": {
+    "image": "assets/generator/indoor/household/writing-desk.webp",
+    "sha256": "b39cf6cc91bbd13386f9bf9bb925068b97fbc6f838bb378661ccf9e8fab5f112"
+  },
+  "gen133-interior-training-dummy": {
+    "image": "assets/generator/indoor/arena/training-dummy.webp",
+    "sha256": "b905918f90b3304c8c4401383c39f37e1275becc87931c28c061c1ec62750a17"
+  },
+  "gen133-interior-practice-rack": {
+    "image": "assets/generator/indoor/arena/practice-rack.webp",
+    "sha256": "583d2af5a181e9b9cce1238e92a561deaae605dc0e274f1c45a195b8e485a1b1"
+  },
+  "gen133-interior-archery-target": {
+    "image": "assets/generator/indoor/arena/archery-target.webp",
+    "sha256": "153dad5854df9f411d1a1430ce051daf8c690a5a65f54dc457323d500c9032ce"
+  },
+  "gen133-interior-trophy": {
+    "image": "assets/generator/indoor/arena/trophy.webp",
+    "sha256": "4527276f89921aa3a4dc096a2d6b8380f0c74cdb6fa0ef470a24a9a78bbd7841"
+  },
+  "gen133-town-cottage": {
+    "image": "assets/generator/outdoor/buildings/cottage.webp",
+    "sha256": "5601628d638cc84dd655f0f12e53d3c46ac9da1dfed09f09477c4b0f44989751"
+  },
+  "gen133-town-ranger-hut": {
+    "image": "assets/generator/outdoor/buildings/ranger-hut.webp",
+    "sha256": "fe9d6771e499dd311057bab20ff70aceade6aec49b34d04b9941ba071a6d20f9"
+  },
+  "gen133-town-chapel": {
+    "image": "assets/generator/outdoor/buildings/chapel.webp",
+    "sha256": "eaf9adbd5f0561ff97cda578ad74e88f8b50d63eaf1ab195cd8bcf160426bb5f"
+  },
+  "gen133-town-caravan": {
+    "image": "assets/generator/outdoor/buildings/caravan.webp",
+    "sha256": "91b9706eee33ee0f5447a27c722eec93d6e3ad5219436bea427612347ad8682e"
+  },
+  "gen133-town-noticeboard": {
+    "image": "assets/generator/outdoor/town/furniture/noticeboard.webp",
+    "sha256": "5f2c199d6cd3e3e29f85200ab5a8e736f5f813159173f8692f6001bab500e29f"
+  },
+  "gen133-town-trough": {
+    "image": "assets/generator/outdoor/town/furniture/trough.webp",
+    "sha256": "e355f584642ed883fbc95d421802bea45ca0eff5282e30e9a9557b0f7472b0be"
+  },
+  "gen133-town-produce-cart": {
+    "image": "assets/generator/outdoor/town/furniture/produce-cart.webp",
+    "sha256": "9fcade4ea7ba166c259cde43f9f7db741ef869fad647993808e2597245285bcb"
+  },
+  "gen133-town-planter": {
+    "image": "assets/generator/outdoor/town/furniture/planter.webp",
+    "sha256": "4326d6fe9f10a239e0ed99322cff07d9e6a58c32fc3cb9260f3f88bd09a539e4"
+  },
+  "gen133-town-stone-wall": {
+    "image": "assets/generator/outdoor/town/borders/stone-wall.webp",
+    "sha256": "fd5d0505582c086471122178b15f3e3306b4f47395084365d077560e4eb059c2"
+  },
+  "gen133-town-palisade": {
+    "image": "assets/generator/outdoor/town/borders/palisade.webp",
+    "sha256": "ee581ca5b5f16b2ecbbedae95f439ed59864f198b29f5358a8d9edd3ea6f5146"
+  },
+  "gen133-town-market-stall": {
+    "image": "assets/generator/outdoor/town/furniture/market-stall.webp",
+    "sha256": "b52441a820bb41d09080c4c19aeb86e5b73145c340a9f27c0eabede6cf9b190f"
+  },
+  "gen133-town-campfire": {
+    "image": "assets/generator/outdoor/town/furniture/campfire.webp",
+    "sha256": "48af9064255852b2308445b91c3e78bf9c45cdb7b13b47eeae9ac352ea5f728e"
+  },
+  "gen133-nature-fallen-log": {
+    "image": "assets/generator/outdoor/nature/fallen-log.webp",
+    "sha256": "418bf05c1552e931871fb57a467b07f8b6acb27c5320c72da656e061cae68ae7"
+  },
+  "gen133-nature-hollow-stump": {
+    "image": "assets/generator/outdoor/nature/hollow-stump.webp",
+    "sha256": "a77e83b3ec6a023539deed3ef2dbcb573781039fb4e3ace826e9efcf15779159"
+  },
+  "gen133-nature-fern-rocks": {
+    "image": "assets/generator/outdoor/nature/fern-rocks.webp",
+    "sha256": "001d72ecaebdf5acf4cf8e115e1408b8326c57b25990b9f064765df4d8ee450b"
+  },
+  "gen133-nature-berry-bush": {
+    "image": "assets/generator/outdoor/nature/berry-bush.webp",
+    "sha256": "93ffd0d8661f0b18843db260db92d44b38bf4cc67bc1da66c74a3a79c3f8a127"
+  },
+  "gen133-nature-broken-column": {
+    "image": "assets/generator/outdoor/ruins/broken-column.webp",
+    "sha256": "305478b5fa15ceeb8dcc85e73e8a969d900c741432d7aea36592b0cdf80991fe"
+  },
+  "gen133-nature-waystone": {
+    "image": "assets/generator/outdoor/ruins/waystone.webp",
+    "sha256": "974026fd29706e8cfd805525da665d544b1a9f4a58bbf2395a06d670eca615c4"
+  },
+  "gen133-nature-supply-cart": {
+    "image": "assets/generator/outdoor/camping/supply-cart.webp",
+    "sha256": "7e15b815161d7d6e5482399d857785ca0cfa607b33e68eec861a08ee794b760a"
+  },
+  "gen133-nature-bedroll": {
+    "image": "assets/generator/outdoor/camping/bedroll.webp",
+    "sha256": "c551d8681a95bb985abd246a505e6f5b242933ebae59437ed97346cd320d07fc"
+  },
+  "gen133-nature-reeds": {
+    "image": "assets/generator/outdoor/nature/reeds.webp",
+    "sha256": "cf624bbbdf1e63d5411a748f9753fedeae5dcbd18a9c31e13cc97a3aae84498a"
+  },
+  "gen133-nature-oasis-palm": {
+    "image": "assets/generator/outdoor/nature/oasis-palm.webp",
+    "sha256": "d1c3dbb9302ec3ce06b001fe550fafa88bf5909f8081202feca061491e7abe7d"
+  },
+  "gen133-nature-ruined-arch": {
+    "image": "assets/generator/outdoor/ruins/ruined-arch.webp",
+    "sha256": "2f54fca85f2d2edfdb4ef3593ef2284eec5db436eaf7ff558e5bb97f73202648"
+  },
+  "gen133-nature-woodland-shrine": {
+    "image": "assets/generator/outdoor/ruins/woodland-shrine.webp",
+    "sha256": "1b8fea6d1ce86f9def4418fde5cdb7c2e577bdef47b2e6410d8a534a76b3dcbf"
+  }
+}

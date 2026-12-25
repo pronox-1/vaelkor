@@ -1,0 +1,8 @@
+{
+  "release": 265,
+  "reason": "Additional epic 4-energy and legendary 5-energy cards with unchanged <=3-material Synchro recipes; preserve pending saved deck IDs; detailed cached lava painting and feathered banks. Existing artwork and movement unchanged.",
+  "files": {
+    "script-02.js": "adad945871186d29fdd18317c99d5c99dfcba10c785b0944c5a137cdf753a2ca",
+    "script-09.js": "ccee9e5424b1be65f8b831ef5909e20d9d78f82bf0f0f51fda3fe313219af653"
+  }
+}

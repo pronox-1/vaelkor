@@ -1,0 +1,5 @@
+{
+  "unchangedLifePrefix": "1886427d962d069135b6a935eb15285a99f870582428f6f56b500f07ced92a26",
+  "unchangedLifeSuffix": "dfea436a477c7288d138afc59841eab8ac8aee99917a19d31de22e23ee40c74a",
+  "changes": "Outdoor shader only; no actor pose, facing, collision, NPC behavior or walk-cycle changes. Camera is a compositor transform of the whole canvas."
+}

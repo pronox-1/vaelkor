@@ -1,0 +1,7 @@
+{
+  "release": 266,
+  "reason": "Size actor backing surface to visible actor bounds, reuse rounded capacity, and use a local prop mask for correct foreground occlusion. Art, physics, gait, map generation and gameplay unchanged.",
+  "files": {
+    "script-09.js": "12a00c3b274000b922903e8824adbfc266e960d6a3773bde8cec18f0bc816d0c"
+  }
+}

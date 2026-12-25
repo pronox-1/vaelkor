@@ -33,5 +33,15 @@
  // Existing plant/rock combinations gain the same root identity. Existing saves keep IDs.
  for(const c of synCatalog)if(['syn87-021','syn87-022','syn87-048'].includes(c.id))c.synergyEffects=['root'];
  for(const c of DD.CARDS)if(c.effect==='draw')c.desc='Zu Beginn deines nächsten Zuges '+c.power+' zusätzliche Karte(n) ziehen (max. 10 Handkarten).';
+ // A small additional high-energy selection; existing cards and ownership IDs stay intact.
+ const highNames={Feuer:['Inferno','Phönix'],Wasser:['Tiefsee','Ozean'],Natur:['Urwald','Weltenbaum'],Blitz:['Gewitter','Himmelsblitz'],Stein:['Gebirge','Titan'],Eis:['Polar','Ewigeis'],Dunkel:['Abgrund','Finsternis'],Licht:['Prisma','Firmament'],Geist:['Ahnen','Jenseits'],Luft:['Orkan','Himmelswind'],Gift:['Miasma','Toxin'],Stahl:['Mithril','Adamant'],Drache:['Urdrachen','Sternwyrm'],Psycho:['Astral','Kosmos'],Neutral:['Helden','Legenden']};
+ const highEffects={Feuer:'dot',Wasser:'drain',Natur:'pierce',Blitz:'stun',Stein:'pierce',Eis:'stun',Dunkel:'drain',Licht:'drain',Geist:'drain',Luft:'pierce',Gift:'dot',Stahl:'pierce',Drache:'pierce',Psycho:'stun',Neutral:'pierce'}; const highCards=[],highSyn=[];
+ for(const element of [null,...new Set(ELEMENTS.map(e=>e==='Erde'?'Stein':e).filter(e=>e!=='Neutral'))])for(const [i,rarity]of ['epic','legendary'].entries()){
+  const key=element||'Neutral',cost=4+i,prefix=highNames[key][i],card={id:`high265-${key}-${rarity}`,name:prefix+'-Fanal',kind:'spell',element,rarity,cost,power:5*cost-1,effect:highEffects[key],highEnergy265:true};
+  normalizer.normalize(card);highCards.push(card);
+  if(element){const source=synCatalog.find(c=>c.id===`syn-bal2-${ELEMENTS.indexOf(element)}-${3+i}`);if(source)highSyn.push({...source,id:`syn-high265-${key}-${rarity}`,name:prefix+'-Bund',cost,requirements:source.requirements.map(r=>({...r,types:r.types.slice()})),synergyEffects:source.synergyEffects.slice(),highEnergy265:true,desc:'Elementarsynchro · '+source.requirements.reduce((n,r)=>n+r.count,0)+' Opfer · '+cost+' Energie.'});}
+ }
+ DD.register(highCards);DD.register(highSyn);synCatalog.push(...highSyn);
+ globalThis.VaelkorEffectCatalog262?.register(DD,ELEMENTS);
  return{added:cards.length,addedSynchro:syn.length};}
  return{register,preferences,labels};});

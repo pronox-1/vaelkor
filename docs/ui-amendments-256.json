@@ -1,0 +1,7 @@
+{
+  "release": 256,
+  "reason": "Authorized multiplayer-only remote interpolation reset and idle redraw reduction. Local actor/mount paint and animation code unchanged.",
+  "files": {
+    "script-09.js": "dfdbcfe38853b7905b83b14ab93f7dc4cd717ecccd30fa02aa3afb7b5508fd7e"
+  }
+}
